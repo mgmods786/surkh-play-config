@@ -1,0 +1,42 @@
+name: WatanFlix Bots
+
+# Runs bots/bot.py (YouTube auto-upload, thumbnails, subtitles,
+# notifications, broken-link check) and commits config.json if it changed.
+# No secrets needed: YouTube RSS + oEmbed are public, stdlib only.
+
+on:
+  schedule:
+    - cron: "0 */6 * * *" # every 6 hours (UTC)
+  workflow_dispatch: {} # manual run from the Actions tab
+
+permissions:
+  contents: write # to commit config.json back to this repo
+
+concurrency:
+  group: watanflix-bots
+  cancel-in-progress: false
+
+jobs:
+  bots:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run bots
+        run: python3 bots/bot.py
+
+      - name: Commit config.json if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add config.json
+          if git diff --cached --quiet; then
+            echo "config.json unchanged, nothing to commit"
+          else
+            git commit -m "chore(bots): update config.json"
+            git push
+          fi
