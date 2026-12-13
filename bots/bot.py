@@ -73,6 +73,14 @@ YT = "{http://www.youtube.com/xml/schemas/2015}"
 MEDIA = "{http://search.yahoo.com/mrss/}"
 
 
+def is_protected(video):
+    """Pashto Dubbed movies are NEVER touched by any bot: no dedupe
+    removal (even duplicates), no title/thumbnail/category/metadata
+    change, no short/clip/fake filter, no broken-link auto-delete."""
+    return isinstance(video, dict) and \
+        str(video.get("playlist") or "").strip().lower() == "pashto dubbed"
+
+
 def log(msg):
     print(f"[bot] {msg}", flush=True)
 
@@ -850,7 +858,8 @@ def bot_metadata(config, changes, limit=METADATA_PER_RUN):
     today = datetime.now(timezone.utc).date()
     todo = []
     for video in config["videos"]:
-        if not isinstance(video, dict) or not youtube_video_id(video.get("url", "")):
+        if not isinstance(video, dict) or is_protected(video) or \
+                not youtube_video_id(video.get("url", "")):
             continue
         if video.get("metadataSource"):
             continue
@@ -925,7 +934,8 @@ def bot_metadata(config, changes, limit=METADATA_PER_RUN):
     seen, deduped = set(), []
     for video in config["videos"]:
         key = _norm_name(video.get("title", "")) if isinstance(video, dict) else ""
-        if key and youtube_video_id(video.get("url", "")) and key in seen:
+        if key and not is_protected(video) and \
+                youtube_video_id(video.get("url", "")) and key in seen:
             changes.append(f"dedupe: removed same movie {video.get('title')!r}")
             continue
         if key:
@@ -944,6 +954,9 @@ def bot_youtube_upload(config, changes):
     deduped, seen_keys, seen_titles = [], set(), set()
     for v in config["videos"]:
         if not isinstance(v, dict):
+            continue
+        if is_protected(v):
+            deduped.append(v)
             continue
         vid = youtube_video_id(v.get("url", ""))
         key = vid or str(v.get("url") or "").strip().lower()
@@ -1007,7 +1020,8 @@ def bot_youtube_upload(config, changes):
             before = len(config["videos"])
             config["videos"] = [
                 v for v in config["videos"]
-                if youtube_video_id(v.get("url", "")) not in filtered]
+                if is_protected(v)
+                or youtube_video_id(v.get("url", "")) not in filtered]
             removed_shorts = before - len(config["videos"])
             if removed_shorts:
                 changes.append(
@@ -1076,7 +1090,7 @@ def bot_youtube_upload(config, changes):
 def bot_thumbnails(config, changes):
     """Bot 2: fill missing thumbnails for YouTube videos."""
     for video in config["videos"]:
-        if not isinstance(video, dict):
+        if not isinstance(video, dict) or is_protected(video):
             continue
         if video.get("metadataSource") and \
                 str(video.get("thumbnail") or "").strip():
@@ -1093,7 +1107,7 @@ def bot_thumbnails(config, changes):
 def bot_subtitles(config, changes):
     """Bot 3: ensure subtitleUrl exists; note YouTube auto-captions."""
     for video in config["videos"]:
-        if not isinstance(video, dict):
+        if not isinstance(video, dict) or is_protected(video):
             continue
         if "subtitleUrl" not in video:
             video["subtitleUrl"] = ""
@@ -1114,7 +1128,8 @@ def bot_broken_links(config, changes):
     Timeouts/403/429/5xx are inconclusive and change nothing."""
     cache = {}
     yt_videos = [v for v in config["videos"]
-                 if isinstance(v, dict) and youtube_video_id(v.get("url", ""))]
+                 if isinstance(v, dict) and not is_protected(v)
+                 and youtube_video_id(v.get("url", ""))]
 
     def oembed_status(video):
         url = str(video.get("url") or "").strip()
@@ -1138,7 +1153,7 @@ def bot_broken_links(config, changes):
         if not isinstance(video, dict):
             kept.append(video)
             continue
-        if id(video) in dead_ids:
+        if id(video) in dead_ids and not is_protected(video):
             removed.append(video)
             continue
         title = video.get("title", "?")
