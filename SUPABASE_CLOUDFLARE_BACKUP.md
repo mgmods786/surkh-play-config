@@ -23,3 +23,19 @@ needs owner's Cloudflare account login.
 - Weekly: export config.json + Admin APK copy to Drive folder
   `WatanFlix Backup` (private). Keep Admin APK private, never public.
 - Repos stay private except this config repo (no secrets in it).
+
+## Admin publish table (run once in Supabase SQL editor)
+```sql
+create table public.watanflix_config (
+  id int primary key, data jsonb not null default '{}'::jsonb);
+alter table public.watanflix_config enable row level security;
+create policy "public read" on public.watanflix_config
+  for select using (true);
+create policy "admin write" on public.watanflix_config
+  for all using (auth.jwt() ->> 'email' = 'ADMIN_EMAIL_HERE')
+  with check (auth.jwt() ->> 'email' = 'ADMIN_EMAIL_HERE');
+insert into public.watanflix_config (id, data) values (1, '{}')
+  on conflict (id) do nothing;
+```
+Admin app login: Supabase email/password or Google (redirect
+`surkhplayadmin://login-callback` must be allowlisted too).
