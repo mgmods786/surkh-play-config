@@ -19,6 +19,7 @@ concurrency:
 jobs:
   bots:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
 
@@ -27,6 +28,11 @@ jobs:
           python-version: "3.12"
 
       - name: Run bots
+        env:
+          # Optional: lets the bot publish the merged catalogue to
+          # Supabase so bot videos appear in the app. Without it the
+          # bot only updates config.json in this repo.
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
         run: python3 bots/bot.py
 
       - name: Commit config.json if changed
