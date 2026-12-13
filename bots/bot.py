@@ -230,13 +230,13 @@ def clean_title(raw):
 
 
 _GENRES = [
-    ("Horror", r"horror|भूत|हॉरर|डरावन"),
-    ("Thriller", r"thriller|suspense|थ्रिलर|सस्पेंस"),
-    ("Comedy", r"comedy|कॉमेडी|मज़ेदार|मजेदार|हंसी"),
-    ("Romance", r"romantic|romance|love story|रोमैंटिक|रोमांटिक|प्रेम"),
+    ("Horror", r"horror|bhoot|भूत|हॉरर|डरावन"),
+    ("Thriller", r"thriller|suspense|murder mystery|थ्रिलर|सस्पेंस"),
+    ("Comedy", r"comedy|funny|कॉमेडी|मज़ेदार|मजेदार|हंसी"),
+    ("Romance", r"romantic|romance|love story|ishq|pyaar|mohabbat|रोमैंटिक|रोमांटिक|प्रेम"),
     ("Crime", r"crime|gangster|mafia|क्राइम|गैंगस्टर"),
-    ("Action", r"action|एक्शन|धमाकेदार|खतरनाक"),
-    ("Drama", r"drama|family|ड्रामा|परिवार"),
+    ("Action", r"action|fight|एक्शन|धमाकेदार|खतरनाक"),
+    ("Drama", r"drama|family|parivar|ड्रामा|परिवार"),
 ]
 
 
@@ -516,6 +516,11 @@ _GENRE_MAP = {
     "war": "War", "western": "Western", "history": "History",
     "biographical": "Biography", "biography": "Biography",
     "musical": "Musical", "sport": "Sport", "sports": "Sport",
+    "soundtrack": "Musical", "spy": "Thriller", "gangster": "Crime",
+    "heroic bloodshed": "Crime", "ghost": "Horror", "slasher": "Horror",
+    "masala": "Action", "political": "Drama", "epic": "Adventure",
+    "speculative fiction": "Sci-Fi", "children's": "Family",
+    "superhero": "Action", "martial arts": "Action",
     "psychological horror": "Horror", "psychological thriller": "Thriller",
     "romantic comedy": "Comedy", "romantic drama": "Romance",
     "action thriller": "Action", "action comedy": "Comedy",
