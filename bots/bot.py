@@ -260,6 +260,39 @@ def is_clip_title(raw):
     return bool(_CLIP_WORDS.search(str(raw or "")))
 
 
+_FAKE_WORDS = re.compile(
+    r"(\bfake\b|\bprank\b|\breaction\b|\breview\b|\brecap\b|"
+    r"explained|explanation|coming soon|\bannouncement\b|"
+    r"\bgameplay\b|\bwalkthrough\b|\bblank\b|\btest video\b|"
+    r"\bno audio\b|\bblack screen\b|\bwhite screen\b|"
+    r"\bdeleted scene\b|\bbehind the scenes\b|\bmaking of\b)", re.I)
+
+
+def is_real_movie_title(raw, cleaned=None):
+    """Never fake/blank: cleaned name must exist, contain letters
+    (or be a real numeric title like '96'), and not be a fake /
+    reaction / recap / announcement video."""
+    if _FAKE_WORDS.search(str(raw or "")):
+        return False
+    title = clean_title(cleaned if cleaned is not None else raw)
+    if not title:
+        return False
+    letters = re.sub(r"[^A-Za-z]", "", title)
+    if len(letters) >= 2:
+        return True
+    return bool(re.fullmatch(r"\d{1,4}", title.strip()))
+
+
+def playable_oembed(video_id):
+    """True only when YouTube oEmbed confirms the video exists and
+    is embeddable/playable (200). Dead/private (401/404/410) and
+    inconclusive answers both mean: do not add this run."""
+    url = f"https://www.youtube.com/watch?v={video_id}"
+    oembed = ("https://www.youtube.com/oembed?format=json&url="
+              + urllib.parse.quote(url, safe=""))
+    return check_url(oembed, {}) == 200
+
+
 def parse_duration(text):
     """'1:23:45'/'12:34' -> seconds, else None."""
     m = re.fullmatch(r"(?:(\d+):)?(\d{1,2}):(\d{2})", str(text or "").strip())
@@ -461,6 +494,10 @@ def bot_youtube_upload(config, changes):
             changes.append(f"dedupe: removed duplicate {v.get('title', key)!r}")
             continue
         seen_keys.add(key)
+        if vid and not is_real_movie_title(v.get("title", "")):
+            changes.append(
+                f"filter: removed fake/blank {v.get('title')!r}")
+            continue
         # Dedupe by real movie name too (Psycho x3 -> one Psycho).
         name_key = re.sub(r"[^a-z0-9]", "", clean_title(
             v.get("title", "")).lower())
@@ -531,6 +568,14 @@ def bot_youtube_upload(config, changes):
                 continue
             if name_key:
                 seen_titles.add(name_key)
+            if not is_real_movie_title(item["title"]):
+                changes.append(
+                    f"filter: skipped fake/blank {item['title']!r}")
+                continue
+            if not playable_oembed(item["video_id"]):
+                changes.append(
+                    f"filter: skipped not playable {item['title']!r}")
+                continue
             if len(added) >= MAX_NEW_PER_RUN:
                 log(f"youtube: hit MAX_NEW_PER_RUN={MAX_NEW_PER_RUN}, rest next run")
                 break
