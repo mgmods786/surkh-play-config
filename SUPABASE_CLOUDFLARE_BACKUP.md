@@ -25,17 +25,45 @@ needs owner's Cloudflare account login.
 - Repos stay private except this config repo (no secrets in it).
 
 ## Admin publish table (run once in Supabase SQL editor)
+Anti-SQL-injection: apps never build SQL. They call PostgREST with
+fixed filters (`id=eq.1`, `select=config`, `on_conflict=id`) passed via
+encoded query parameters and JSON bodies; PostgREST parameterizes
+everything. RLS below is the real boundary: public can only READ the
+single config row, only the verified admin email can write, and the
+row id/size are constrained so no extra rows or oversized payloads
+can be injected even with a stolen anon key.
 ```sql
 create table public.watanflix_config (
-  id int primary key, data jsonb not null default '{}'::jsonb);
+  id text primary key check (id = '1'),
+  config jsonb not null default '{}'::jsonb
+    check (jsonb_typeof(config) = 'object')
+    check (pg_column_size(config) <= 1048576),
+  updated_at timestamptz not null default now());
 alter table public.watanflix_config enable row level security;
-create policy "public read" on public.watanflix_config
-  for select using (true);
-create policy "admin write" on public.watanflix_config
-  for all using (auth.jwt() ->> 'email' = 'ADMIN_EMAIL_HERE')
-  with check (auth.jwt() ->> 'email' = 'ADMIN_EMAIL_HERE');
-insert into public.watanflix_config (id, data) values (1, '{}')
+alter table public.watanflix_config force row level security;
+revoke all on public.watanflix_config from anon, authenticated;
+grant select on public.watanflix_config to anon, authenticated;
+grant insert, update on public.watanflix_config to authenticated;
+create policy "public read one row" on public.watanflix_config
+  for select to anon, authenticated using (id = '1');
+create policy "admin insert" on public.watanflix_config
+  for insert to authenticated
+  with check (id = '1'
+    and lower(auth.jwt() ->> 'email') = lower('ADMIN_EMAIL_HERE')
+    and coalesce((auth.jwt() ->> 'email_verified')::boolean, false));
+create policy "admin update" on public.watanflix_config
+  for update to authenticated
+  using (id = '1'
+    and lower(auth.jwt() ->> 'email') = lower('ADMIN_EMAIL_HERE')
+    and coalesce((auth.jwt() ->> 'email_verified')::boolean, false))
+  with check (id = '1'
+    and lower(auth.jwt() ->> 'email') = lower('ADMIN_EMAIL_HERE')
+    and coalesce((auth.jwt() ->> 'email_verified')::boolean, false));
+-- No delete policy: nobody can delete the config row via the API.
+insert into public.watanflix_config (id, config) values ('1', '{}')
   on conflict (id) do nothing;
 ```
+Never expose service-role key; anon/publishable key is safe only
+because RLS above limits it to reading row id=1.
 Admin app login: Supabase email/password or Google (redirect
 `surkhplayadmin://login-callback` must be allowlisted too).

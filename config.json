@@ -1,13 +1,13 @@
 {
   "app": "WatanFlix",
-  "latestVersion": "1.4.1",
-  "latestVersionCode": 7,
-  "minVersionCode": 7,
+  "latestVersion": "1.4.2",
+  "latestVersionCode": 8,
+  "minVersionCode": 8,
   "forceUpdate": true,
   "updateMessage": "A new version of WatanFlix is available. Please update to continue.",
   "apkUrl": "https://drive.google.com/file/d/1uzRhy--EKaMxgFrUGMP5xF-yaMTVoexN/view?usp=drivesdk",
-  "supabaseUrl": "",
-  "supabaseAnonKey": "",
+  "supabaseUrl": "https://uofayxcdnbnzwbrsnrgu.supabase.co",
+  "supabaseAnonKey": "sb_publishable_pertcz2hPTxYURwIp5dBvw_dj6pk0NI",
   "videos": [],
   "youtubeChannels": [],
   "homeBanner": {
