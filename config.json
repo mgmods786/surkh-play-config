@@ -5,7 +5,7 @@
   "minVersionCode": 5,
   "forceUpdate": true,
   "updateMessage": "A new version of WatanFlix is available. Please update to continue.",
-  "apkUrl": "",
+  "apkUrl": "https://drive.google.com/file/d/1v39hgwdN0XuuUW6dZtnIqjDzXwU1adEt/view?usp=drivesdk",
   "supabaseUrl": "",
   "supabaseAnonKey": "",
   "videos": [],
