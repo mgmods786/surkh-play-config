@@ -139,7 +139,7 @@ def youtube_video_id(url):
 
 
 def youtube_thumbnail(video_id):
-    return f"https://i.ytimg.com/vi/{video_id}/maxresdefault.jpg"
+    return f"https://i.ytimg.com/vi/{video_id}/hqdefault.jpg"  # maxres 404s on some videos (e.g. Liger)
 
 
 def fetch_channel_videos(channel):
@@ -831,6 +831,8 @@ def tmdb_metadata(title, year):
 
 def fetch_metadata(title, year):
     """TMDB first (when key set), else free Wikipedia/Wikidata."""
+    title = re.sub(r"\b(Pashto|Urdu|Hindi|Dubbed)\b", " ",
+                   str(title or ""), flags=re.I)
     if os.environ.get("TMDB_API_KEY") or os.environ.get("TMDB_ACCESS_TOKEN"):
         try:
             meta = tmdb_metadata(title, year)
