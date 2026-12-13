@@ -189,7 +189,7 @@ def clean_title(raw):
     marketing tails. Returns '' if nothing English remains.
     """
     t = str(raw or "")
-    t = re.sub(r"#\S+", " ", t)                      # hashtags
+    t = re.sub(r"#(\w+)", r"\1", t)  # #Jackpot -> Jackpot (name!)
     # "Actor Birthday Special | Real Movie Name | ..." -> movie name
     parts = [x.strip() for x in t.split("|")]
     if len(parts) > 1 and re.search(r"birthday|special|presents", parts[0], re.I) \
@@ -248,6 +248,8 @@ def extract_year(raw):
 
 def title_with_year(title, year):
     title = clean_title(title)
+    if not title:
+        return ""
     if year and f"({year})" not in title:
         title = re.sub(rf"\b{year}\b", "", title).strip(" -")
         title = f"{title} ({year})"
