@@ -4,7 +4,7 @@ Admin app edits config.json; user app auto-updates from it.
 
 ## Bots
 
-`bots/bot.py` (Python 3, standard library only, no secrets/API keys) keeps
+`bots/bot.py` (Python 3, standard library only) keeps
 `config.json` fresh. GitHub Actions runs it **every 6 hours**
 (`.github/workflows/bots.yml`, cron `0 */6 * * *`) and on demand via
 **Actions → WatanFlix Bots → Run workflow**. If `config.json` changed, the
@@ -43,3 +43,22 @@ python3 bots/bot.py             # apply changes to config.json
 Options: `--config PATH` (default: `config.json` in the repo root),
 `--skip-link-check` (offline testing). The file is only rewritten when
 something actually changed.
+
+### Movie metadata bot (real poster / year / hero / category)
+
+For each movie the bot finds the real poster, release year, hero
+(lead actor + real actor picture), cast and genre, stored as
+`thumbnail`, `year`, `hero`, `heroImage`, `cast`, `category` on the
+video. The user app shows the hero picture/name in movie detail.
+
+- **With a free TMDB key (best match rate):** create a free account at
+  themoviedb.org → Settings → API, copy the API key, and add it as the
+  GitHub repo secret `TMDB_API_KEY` (or the v4 read token as
+  `TMDB_ACCESS_TOKEN`). Never commit the key to this repo/config.
+- **Without a key (current setup):** the bot uses the free no-key
+  Wikipedia + Wikidata APIs. Matching is conservative (exact name +
+  film + Indian/language context or year proximity); when no confident
+  match exists the YouTube title/thumbnail/genre stay as fallback and
+  the movie is retried after 30 days.
+- 200 movies are enriched per run; already-enriched movies
+  (`metadataSource` set) are never re-fetched.

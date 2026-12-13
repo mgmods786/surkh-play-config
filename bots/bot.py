@@ -1,5 +1,11 @@
 #!/usr/bin/env python3
-"""WatanFlix config bots (stdlib only, no secrets, no API keys).
+"""WatanFlix config bots (stdlib only).
+
+Metadata (real poster/year/hero/category) uses TMDB when a free key is
+provided via env TMDB_API_KEY or TMDB_ACCESS_TOKEN (GitHub secrets);
+with no key it falls back to the free no-key Wikipedia + Wikidata APIs,
+and when neither finds a confident match the YouTube title/thumbnail
+stay as-is. No key is ever stored in this repo or in config.json.
 
 Run by .github/workflows/bots.yml every 6 hours (and manually).
 It edits ../config.json in place, only writing when something changed.
@@ -49,6 +55,8 @@ MAX_NEW_PER_RUN = 10000   # backfill: all channel videos, not only new
 MAX_PAGES_PER_CHANNEL = 1500  # 30 videos/page, early-stops when known
 MIN_DURATION_SECONDS = 3600  # full movies only (>60 min); scenes/clips rejected
 MAX_NOTIFICATIONS = 20    # cap on config["notifications"]
+METADATA_PER_RUN = 200    # movies enriched per run (rest next runs)
+METADATA_RETRY_DAYS = 30  # re-try a no-match movie after this long
 HTTP_TIMEOUT = 10         # seconds, per request
 MAX_FEED_BYTES = 8_000_000
 USER_AGENT = "WatanFlixBot/1.0 (+https://github.com; config updater)"
@@ -477,6 +485,453 @@ def fetch_all_channel_videos(channel, known_ids=None):
     return items if items else fetch_channel_videos(channel)
 
 
+# ------------------------------------------------------------- metadata ---
+# Real poster / year / hero (lead actor) / genre for each movie.
+#   1. TMDB (https://www.themoviedb.org) when a free key is in env:
+#      TMDB_API_KEY (v3 key) or TMDB_ACCESS_TOKEN (v4 read token).
+#      Get one free: themoviedb.org -> Settings -> API. Store it only
+#      as a GitHub Actions secret; never in this repo/config.
+#   2. Free no-key fallback: Wikipedia search + Wikidata claims
+#      (poster from the article image, cast/genre/year from claims,
+#      hero picture from the actor's Wikidata image on Commons).
+#   3. No confident match -> keep the YouTube title/thumbnail/genre.
+# Matching is conservative: exact movie name + film + (Indian/language
+# context or matching year or a unique candidate), so e.g. the Tamil
+# "Psycho" (2020) never gets Hitchcock's 1960 poster/hero.
+
+_GENRE_MAP = {
+    "action": "Action", "comedy": "Comedy", "drama": "Drama",
+    "horror": "Horror", "thriller": "Thriller", "romance": "Romance",
+    "crime": "Crime", "adventure": "Adventure", "fantasy": "Fantasy",
+    "science fiction": "Sci-Fi", "sci-fi": "Sci-Fi",
+    "mystery": "Mystery", "family": "Family", "animation": "Animation",
+    "war": "War", "western": "Western", "history": "History",
+    "biographical": "Biography", "biography": "Biography",
+    "musical": "Musical", "sport": "Sport", "sports": "Sport",
+    "psychological horror": "Horror", "psychological thriller": "Thriller",
+    "romantic comedy": "Comedy", "romantic drama": "Romance",
+    "action thriller": "Action", "action comedy": "Comedy",
+    "crime thriller": "Crime", "crime drama": "Crime",
+    "comedy drama": "Comedy", "drama film": "Drama",
+}
+
+
+def map_genre(label):
+    g = re.sub(r"\s+film$", "", str(label or "").strip().lower())
+    if g in _GENRE_MAP:
+        return _GENRE_MAP[g]
+    for key, value in _GENRE_MAP.items():
+        if key in g:
+            return value
+    return g.title() if g else ""
+
+
+def _norm_name(name):
+    return re.sub(r"[^a-z0-9]", "", clean_title(name).lower())
+
+
+def _http_json(url, headers=None):
+    # Polite retry on 429/5xx (Wikipedia/Wikidata/TMDB rate limits).
+    for attempt in range(4):
+        req = urllib.request.Request(
+            url, headers=headers or {"User-Agent": USER_AGENT,
+                                     "Accept": "application/json"})
+        try:
+            with urllib.request.urlopen(req, timeout=HTTP_TIMEOUT) as resp:
+                return json.loads(
+                    resp.read(MAX_FEED_BYTES).decode("utf-8", "ignore"))
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 500, 502, 503) or attempt == 3:
+                raise
+            time.sleep(3 * (attempt + 1) ** 2)
+    raise RuntimeError("unreachable")
+
+
+def _claim_values(entity, prop):
+    out = []
+    for claim in (entity.get("claims") or {}).get(prop) or []:
+        value = ((claim.get("mainsnak") or {}).get("datavalue") or {}).get("value")
+        if value is not None:
+            ordinal = None
+            for qual in (claim.get("qualifiers") or {}).get("P1545") or []:
+                ordinal = ((qual.get("datavalue") or {}).get("value"))
+            out.append((ordinal, value))
+    return out
+
+
+def _wd_entities(ids, props="claims|labels|descriptions"):
+    ids = [i for i in dict.fromkeys(ids) if i][:50]
+    if not ids:
+        return {}
+    url = ("https://www.wikidata.org/w/api.php?action=wbgetentities"
+           "&format=json&languages=en&props=" + props +
+           "&ids=" + "|".join(ids))
+    return _http_json(url).get("entities") or {}
+
+
+def _wd_label(entity):
+    return str(((entity.get("labels") or {}).get("en") or {}).get("value") or "")
+
+
+def _commons_image(filename, width=400):
+    """Direct upload.wikimedia.org URL for a Commons/Wikipedia file."""
+    if not filename:
+        return ""
+    name = str(filename).replace(" ", "_")
+    for host in ("en.wikipedia.org", "commons.wikimedia.org"):
+        try:
+            url = (f"https://{host}/w/api.php?action=query&format=json"
+                   "&prop=imageinfo&iiprop=url&iiurlwidth=" + str(width) +
+                   "&titles=" + urllib.parse.quote("File:" + name))
+            pages = (_http_json(url).get("query") or {}).get("pages") or {}
+            for page in pages.values():
+                info = (page.get("imageinfo") or [{}])[0]
+                thumb = str(info.get("thumburl") or info.get("url") or "")
+                if thumb.startswith(("https://upload.wikimedia.org/",
+                                     "https://thumb.wikimedia.org/")):
+                    return thumb.split("?")[0]
+        except Exception:
+            continue
+    return ""
+
+
+_INDIAN_CONTEXT = re.compile(
+    r"\b(indian|india|tamil|telugu|hindi|kannada|malayalam|bengali|"
+    r"punjabi|marathi|gujarati|odia|assamese|bollywood|kollywood|"
+    r"tollywood|sandalwood|mollywood)\b", re.I)
+
+
+
+def _infobox_cast(page_title):
+    """Lead cast in billing order from the article infobox
+    `starring =` field (Wikidata P161 order is unreliable)."""
+    try:
+        url = ("https://en.wikipedia.org/w/api.php?action=parse&format=json"
+               "&prop=wikitext&section=0&page=" +
+               urllib.parse.quote(page_title))
+        wikitext = (_http_json(url).get("parse") or {}).get("wikitext") or {}
+        text = str(wikitext.get("*") or "")
+    except Exception:
+        return []
+    m = re.search(r"\|\s*starring\s*=\s*(.+?)(?:\n\||\n\}\})",
+                  text, re.S | re.I)
+    if not m:
+        return []
+    raw = m.group(1)
+    raw = re.sub(r"\{\{\s*(?:plainlist|ubl|unbulleted list)\s*\|?",
+                 "", raw, flags=re.I)
+    # Protect [[target|display]] links from the | split below.
+    raw = re.sub(r"\[\[([^\]|]+)(?:\|([^\]]+))?\]\]",
+                 lambda mm: "\x00" + (mm.group(2) or mm.group(1)) + "\x00",
+                 raw)
+    names = []
+    for part in re.split(r"<br\s*/?>|\n|\|", raw):
+        part = part.strip(" *\t{}")
+        link = re.search(r"\x00([^\x00]+)\x00", part)
+        if link:
+            name = link.group(1).strip()
+        else:
+            name = re.sub(r"\{\{[^}]*\}\}", "", part).strip()
+        name = re.sub(r"\s+", " ", name).strip(" ,")
+        if name and len(name) <= 60 and name not in names and \
+                not re.search(r"\d{4}|ref|http", name, re.I):
+            names.append(name)
+    return names[:5]
+
+
+def _actor_image(name):
+    """Real actor picture: Wikipedia page image for the actor."""
+    if not name:
+        return ""
+    try:
+        url = ("https://en.wikipedia.org/w/api.php?action=query&format=json"
+               "&prop=pageimages&piprop=thumbnail&pithumbsize=300&titles=" +
+               urllib.parse.quote(name))
+        pages = (_http_json(url).get("query") or {}).get("pages") or {}
+        for page in pages.values():
+            thumb = str((page.get("thumbnail") or {}).get("source") or "")
+            if thumb.startswith(("https://upload.wikimedia.org/",
+                                 "https://thumb.wikimedia.org/")):
+                return thumb.split("?")[0]
+    except Exception:
+        pass
+    return ""
+
+
+def wikidata_metadata(title, year):
+    """Free no-key lookup. Returns dict or None (no confident match)."""
+    name = clean_title(title)
+    if not name:
+        return None
+    queries = [f"{name} film"]
+    if year:
+        queries.insert(0, f"{name} {year} film")
+    candidates = {}
+    for query in queries:
+        url = ("https://en.wikipedia.org/w/api.php?action=query&format=json"
+               "&list=search&srlimit=8&srsearch=" +
+               urllib.parse.quote(query))
+        for hit in (_http_json(url).get("query") or {}).get("search") or []:
+            page_title = str(hit.get("title") or "")
+            base = re.sub(r"\s*\([^)]*\)\s*$", "", page_title)
+            if _norm_name(base) != _norm_name(name):
+                continue
+            candidates.setdefault(page_title, hit)
+    if not candidates:
+        return None
+    # Page props: wikibase item + poster file + short description.
+    url = ("https://en.wikipedia.org/w/api.php?action=query&format=json"
+           "&prop=pageprops&titles=" +
+           urllib.parse.quote("|".join(list(candidates)[:20])))
+    pages = (_http_json(url).get("query") or {}).get("pages") or {}
+    scored = []
+    for page in pages.values():
+        props = page.get("pageprops") or {}
+        page_title = str(page.get("title") or "")
+        desc = str(props.get("wikibase-shortdesc") or "")
+        snippet = re.sub(r"<[^>]+>", " ",
+                         str((candidates.get(page_title) or {})
+                             .get("snippet") or ""))
+        desc = desc + " " + snippet
+        if "film" not in desc.lower() and "film" not in page_title.lower():
+            continue
+        score = 0
+        if _INDIAN_CONTEXT.search(desc):
+            score += 4
+        page_year = extract_year(page_title) or extract_year(desc)
+        if year and page_year:
+            diff = abs(page_year - year)
+            # Dubbed-release years in titles are unreliable, but a
+            # same-name film decades away is a different movie.
+            score += 4 if diff <= 1 else 3 if diff <= 3 else \
+                1 if diff <= 5 else -6 if diff > 8 else 0
+        if "(" not in page_title:
+            score += 1
+        scored.append((score, page_year, page_title, props))
+    if not scored:
+        return None
+    scored.sort(key=lambda s: -s[0])
+    best = scored[0]
+    # Confident only: clear winner (Indian/language context and/or
+    # year proximity), or a single exact-film candidate overall.
+    if len(scored) > 1 and (best[0] < 4 or best[0] <= scored[1][0]):
+        return None
+    _, page_year, page_title, props = best
+    qid = str(props.get("wikibase_item") or "")
+    meta = {"source": "wikidata", "id": qid or page_title,
+            "title": clean_title(page_title), "year": page_year,
+            "poster": _commons_image(props.get("page_image"), 500)}
+    if qid:
+        entity = _wd_entities([qid]).get(qid) or {}
+        years = [extract_year(str(v.get("time") or ""))
+                 for _, v in _claim_values(entity, "P577")
+                 if isinstance(v, dict)]
+        years = [y for y in years if y]
+        if years:
+            meta["year"] = min(years)
+        genre_ids = [v.get("id") for _, v in _claim_values(entity, "P136")
+                     if isinstance(v, dict) and v.get("id")]
+        cast_claims = [(o, v.get("id")) for o, v in
+                       _claim_values(entity, "P161")
+                       if isinstance(v, dict) and v.get("id")]
+        cast_claims.sort(key=lambda c: (int(c[0]) if str(c[0]).isdigit()
+                                        else 999))
+        cast_ids = [cid for _, cid in cast_claims[:5]]
+        related = _wd_entities(genre_ids[:3] + cast_ids)
+        genres = [map_genre(_wd_label(related[g])) for g in genre_ids[:3]
+                  if g in related]
+        meta["genre"] = next((g for g in genres if g), "")
+        cast = [_wd_label(related[c]) for c in cast_ids if c in related]
+        meta["cast"] = [c for c in cast if c]
+        if meta["cast"]:
+            meta["hero"] = meta["cast"][0]
+            hero_entity = related.get(cast_ids[0]) or {}
+            images = [v for _, v in _claim_values(hero_entity, "P18")
+                      if isinstance(v, str)]
+            if images:
+                meta["heroImage"] = _commons_image(images[0], 300)
+        if not meta["poster"]:
+            images = [v for _, v in _claim_values(entity, "P18")
+                      if isinstance(v, str)]
+            if images:
+                meta["poster"] = _commons_image(images[0], 500)
+    infobox_cast = _infobox_cast(page_title)
+    if infobox_cast:
+        if meta.get("hero") != infobox_cast[0]:
+            meta.pop("heroImage", None)
+        meta["cast"] = infobox_cast
+        meta["hero"] = infobox_cast[0]
+    if meta.get("hero") and not meta.get("heroImage"):
+        meta["heroImage"] = _actor_image(meta["hero"])
+    return meta
+
+
+def tmdb_metadata(title, year):
+    """TMDB lookup; only called when TMDB_API_KEY/TMDB_ACCESS_TOKEN set."""
+    name = clean_title(title)
+    api_key = os.environ.get("TMDB_API_KEY", "").strip()
+    token = os.environ.get("TMDB_ACCESS_TOKEN", "").strip()
+    if not name or not (api_key or token):
+        return None
+    headers = {"User-Agent": USER_AGENT, "Accept": "application/json"}
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+
+    def api(path, params):
+        if api_key and not token:
+            params = {**params, "api_key": api_key}
+        return _http_json("https://api.themoviedb.org/3" + path + "?" +
+                          urllib.parse.urlencode(params), headers)
+
+    params = {"query": name, "include_adult": "false"}
+    if year:
+        params["year"] = year
+    results = api("/search/movie", params).get("results") or []
+    if not results and year:  # dubbed year may differ from release year
+        results = api("/search/movie",
+                      {"query": name}).get("results") or []
+    best, best_score = None, -1
+    for r in results[:10]:
+        score = 0
+        if _norm_name(r.get("title")) == _norm_name(name) or \
+                _norm_name(r.get("original_title")) == _norm_name(name):
+            score += 4
+        r_year = extract_year(r.get("release_date"))
+        if year and r_year == year:
+            score += 3
+        elif year and r_year:
+            score -= 1
+        if str(r.get("original_language") or "") in (
+                "hi", "ta", "te", "kn", "ml", "bn", "pa", "mr"):
+            score += 2
+        if score > best_score:
+            best, best_score = r, score
+    if not best or best_score < 4:
+        return None
+    detail = api(f"/movie/{best['id']}",
+                 {"append_to_response": "credits"})
+    cast = [c for c in (detail.get("credits") or {}).get("cast") or []
+            if c.get("name")][:5]
+    meta = {
+        "source": "tmdb", "id": str(detail.get("id") or best["id"]),
+        "title": clean_title(detail.get("title") or name),
+        "year": extract_year(detail.get("release_date")),
+        "poster": ("https://image.tmdb.org/t/p/w500" + detail["poster_path"]
+                   if detail.get("poster_path") else ""),
+        "genre": map_genre(((detail.get("genres") or [{}])[0]).get("name")),
+        "cast": [str(c["name"]) for c in cast],
+    }
+    if cast:
+        meta["hero"] = str(cast[0]["name"])
+        if cast[0].get("profile_path"):
+            meta["heroImage"] = ("https://image.tmdb.org/t/p/w185" +
+                                 cast[0]["profile_path"])
+    return meta
+
+
+def fetch_metadata(title, year):
+    """TMDB first (when key set), else free Wikipedia/Wikidata."""
+    if os.environ.get("TMDB_API_KEY") or os.environ.get("TMDB_ACCESS_TOKEN"):
+        try:
+            meta = tmdb_metadata(title, year)
+            if meta:
+                return meta
+        except Exception as e:
+            log(f"WARN metadata: TMDB failed for {title!r}: {e}")
+    return wikidata_metadata(title, year)
+
+
+def bot_metadata(config, changes, limit=METADATA_PER_RUN):
+    """Bot 6: real poster/year/hero/category. Fallback = YouTube data
+    already on the video. Enriched movies are marked metadataSource so
+    they are never re-fetched; no-match movies retry after 30 days."""
+    today = datetime.now(timezone.utc).date()
+    todo = []
+    for video in config["videos"]:
+        if not isinstance(video, dict) or not youtube_video_id(video.get("url", "")):
+            continue
+        if video.get("metadataSource"):
+            continue
+        checked = str(video.get("metadataCheckedAt") or "")[:10]
+        try:
+            checked_date = datetime.strptime(checked, "%Y-%m-%d").date()
+            if (today - checked_date).days < METADATA_RETRY_DAYS:
+                continue
+        except ValueError:
+            pass
+        todo.append(video)
+        if len(todo) >= limit:
+            break
+    if not todo:
+        log("metadata: nothing to enrich")
+        return
+    source = "TMDB" if (os.environ.get("TMDB_API_KEY") or
+                        os.environ.get("TMDB_ACCESS_TOKEN")) \
+        else "Wikipedia/Wikidata (free, no key)"
+    log(f"metadata: enriching {len(todo)} movie(s) via {source}")
+
+    def work(video):
+        year = video.get("year") or extract_year(video.get("title", ""))
+        try:
+            return video, fetch_metadata(video.get("title", ""), year), False
+        except Exception as e:
+            log(f"WARN metadata: {video.get('title')!r} failed: {e}")
+            return video, None, True  # transient: retry next run
+
+    enriched = 0
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        for video, meta, failed in pool.map(work, todo):
+            if failed:
+                continue
+            if not meta or not (meta.get("hero") or meta.get("genre")):
+                # No hero and no genre: too weak to trust (wrong-film
+                # risk) - keep YouTube data, retry in 30 days.
+                video["metadataCheckedAt"] = today.isoformat()
+                continue
+            enriched += 1
+            video["metadataSource"] = meta["source"]
+            video["metadataId"] = meta.get("id", "")
+            video.pop("metadataCheckedAt", None)
+            if meta.get("year"):
+                video["year"] = int(meta["year"])
+            title = title_with_year(meta.get("title") or video["title"],
+                                    video.get("year"))
+            if title:
+                video["title"] = title
+            if meta.get("poster"):
+                video["thumbnail"] = meta["poster"]
+            if meta.get("genre"):
+                video["category"] = meta["genre"]
+                cats = config.get("categories")
+                if isinstance(cats, list) and meta["genre"] not in cats:
+                    cats.append(meta["genre"])
+            if meta.get("hero"):
+                video["hero"] = meta["hero"]
+            if meta.get("heroImage"):
+                video["heroImage"] = meta["heroImage"]
+            if meta.get("cast"):
+                video["cast"] = meta["cast"]
+            changes.append(
+                f"metadata[{meta['source']}]: {video['title']!r} "
+                f"hero={video.get('hero', '-')} "
+                f"genre={video.get('category', '-')} "
+                f"poster={'yes' if meta.get('poster') else 'youtube'}")
+    log(f"metadata: enriched {enriched}/{len(todo)} "
+        f"(rest keep YouTube title/thumbnail)")
+    # Real names can reveal duplicates the raw titles hid
+    # (e.g. 'Seethakaathi (2022)' + 'Seethakaathi' -> one movie).
+    seen, deduped = set(), []
+    for video in config["videos"]:
+        key = _norm_name(video.get("title", "")) if isinstance(video, dict) else ""
+        if key and youtube_video_id(video.get("url", "")) and key in seen:
+            changes.append(f"dedupe: removed same movie {video.get('title')!r}")
+            continue
+        if key:
+            seen.add(key)
+        deduped.append(video)
+    config["videos"] = deduped
+
+
 # ----------------------------------------------------------------- bots ---
 
 def bot_youtube_upload(config, changes):
@@ -518,14 +973,15 @@ def bot_youtube_upload(config, changes):
             if cleaned and cleaned != v.get("title"):
                 changes.append(f"title: {v.get('title')!r} -> {cleaned!r}")
                 v["title"] = cleaned
-            genre = detect_genre(v.get("title", ""), "")
-            if genre and genre != v.get("category"):
-                v["category"] = genre
-                changes.append(f"genre: {v.get('title')!r} -> {genre}")
-            thumb = youtube_thumbnail(vid)
-            if v.get("thumbnail") != thumb:
-                v["thumbnail"] = thumb
-                changes.append(f"thumbnail: maxres for {v.get('title')!r}")
+            if not v.get("metadataSource"):
+                genre = detect_genre(v.get("title", ""), "")
+                if genre and genre != v.get("category"):
+                    v["category"] = genre
+                    changes.append(f"genre: {v.get('title')!r} -> {genre}")
+                thumb = youtube_thumbnail(vid)
+                if v.get("thumbnail") != thumb:
+                    v["thumbnail"] = thumb
+                    changes.append(f"thumbnail: maxres for {v.get('title')!r}")
         deduped.append(v)
     config["videos"] = deduped
     videos = config["videos"]
@@ -620,6 +1076,9 @@ def bot_thumbnails(config, changes):
     for video in config["videos"]:
         if not isinstance(video, dict):
             continue
+        if video.get("metadataSource") and \
+                str(video.get("thumbnail") or "").strip():
+            continue  # real poster from TMDB/Wikidata, never overwrite
         if str(video.get("thumbnail") or "").strip() and \
                 "hqdefault" not in str(video.get("thumbnail")):
             continue
@@ -815,6 +1274,10 @@ def main(argv=None):
                         help="path to config.json (default: repo root config.json)")
     parser.add_argument("--skip-link-check", action="store_true",
                         help="skip the broken-link checker (offline testing)")
+    parser.add_argument("--metadata-limit", type=int,
+                        default=METADATA_PER_RUN,
+                        help="movies to enrich with real poster/year/hero "
+                             "per run (0 = skip metadata bot)")
     args = parser.parse_args(argv)
 
     try:
@@ -837,6 +1300,8 @@ def main(argv=None):
         changes.append("schema: added empty notifications[]")
     merge_supabase_catalogue(config, changes)
     added = bot_youtube_upload(config, changes)      # 1
+    if args.metadata_limit > 0:
+        bot_metadata(config, changes, args.metadata_limit)  # 6
     bot_thumbnails(config, changes)                  # 2
     bot_subtitles(config, changes)                   # 3
     if args.skip_link_check:

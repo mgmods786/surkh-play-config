@@ -2,7 +2,8 @@ name: WatanFlix Bots
 
 # Runs bots/bot.py (YouTube auto-upload, thumbnails, subtitles,
 # notifications, broken-link check) and commits config.json if it changed.
-# No secrets needed: YouTube RSS + oEmbed are public, stdlib only.
+# YouTube/Wikipedia/Wikidata are public no-key; TMDB + Supabase
+# publish use optional GitHub secrets (see env below). Stdlib only.
 
 on:
   schedule:
@@ -33,6 +34,12 @@ jobs:
           # Supabase so bot videos appear in the app. Without it the
           # bot only updates config.json in this repo.
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          # Optional free TMDB key for real poster/year/hero/category.
+          # Without it the bot uses free no-key Wikipedia/Wikidata.
+          # Get a free key: themoviedb.org -> Settings -> API, then add
+          # it as repo secret TMDB_API_KEY (or TMDB_ACCESS_TOKEN).
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+          TMDB_ACCESS_TOKEN: ${{ secrets.TMDB_ACCESS_TOKEN }}
         run: python3 bots/bot.py
 
       - name: Commit config.json if changed
