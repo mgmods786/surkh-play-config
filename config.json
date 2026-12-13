@@ -1,8 +1,8 @@
 {
   "app": "WatanFlix",
-  "latestVersion": "1.2.0",
-  "latestVersionCode": 4,
-  "minVersionCode": 4,
+  "latestVersion": "1.3.0",
+  "latestVersionCode": 5,
+  "minVersionCode": 5,
   "forceUpdate": true,
   "updateMessage": "A new version of WatanFlix is available. Please update to continue.",
   "apkUrl": "",
@@ -10,7 +10,30 @@
   "supabaseAnonKey": "",
   "videos": [],
   "youtubeChannels": [],
-  "homeBanner": {"enabled": false, "title": "", "image": "", "videoUrl": "", "linkText": "Watch Now"},
-  "ads": {"bannerEnabled": false, "bannerImage": "", "bannerLink": "", "bannerText": "", "interstitialEnabled": false, "interstitialImage": "", "interstitialLink": "", "interstitialText": "", "interstitialEveryMinutes": 5},
-  "about": {"facebook": "https://facebook.com/watanflix", "telegram": "https://t.me/watanflix", "website": "", "email": "", "developer": "MG Mods"}
+  "homeBanner": {
+    "enabled": false,
+    "title": "",
+    "image": "",
+    "videoUrl": "",
+    "linkText": "Watch Now"
+  },
+  "ads": {
+    "bannerEnabled": false,
+    "bannerImage": "",
+    "bannerLink": "",
+    "bannerText": "",
+    "interstitialEnabled": false,
+    "interstitialImage": "",
+    "interstitialLink": "",
+    "interstitialText": "",
+    "interstitialEveryMinutes": 5
+  },
+  "about": {
+    "facebook": "https://facebook.com/watanflix",
+    "telegram": "https://t.me/watanflix",
+    "website": "",
+    "email": "",
+    "developer": "MG Mods"
+  },
+  "notifications": []
 }
