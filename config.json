@@ -1,0 +1,10 @@
+{
+  "app": "SurkhPlay",
+  "latestVersion": "1.2.0",
+  "latestVersionCode": 4,
+  "minVersionCode": 4,
+  "forceUpdate": true,
+  "updateMessage": "A new version of SurkhPlay is available. Please update to continue.",
+  "apkUrl": "",
+  "videos": []
+}
