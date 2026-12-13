@@ -10,6 +10,115 @@
   "supabaseAnonKey": "sb_publishable_pertcz2hPTxYURwIp5dBvw_dj6pk0NI",
   "videos": [
     {
+      "title": "Brahmanandam",
+      "url": "https://www.youtube.com/watch?v=HiipCf2MYC8",
+      "thumbnail": "https://i.ytimg.com/vi/HiipCf2MYC8/maxresdefault.jpg",
+      "category": "Action",
+      "playlist": "HINDI",
+      "featured": false,
+      "subtitleUrl": "",
+      "subtitles": "auto"
+    },
+    {
+      "title": "Seethakaathi (2022)",
+      "url": "https://www.youtube.com/watch?v=34xDhvMDRz0",
+      "thumbnail": "https://i.ytimg.com/vi/34xDhvMDRz0/maxresdefault.jpg",
+      "category": "Action",
+      "playlist": "HINDI",
+      "featured": false,
+      "subtitleUrl": "",
+      "year": 2022,
+      "subtitles": "auto"
+    },
+    {
+      "title": " (2022)",
+      "url": "https://www.youtube.com/watch?v=9ZR3S3GAKIE",
+      "thumbnail": "https://i.ytimg.com/vi/9ZR3S3GAKIE/maxresdefault.jpg",
+      "category": "Action",
+      "playlist": "HINDI",
+      "featured": false,
+      "subtitleUrl": "",
+      "year": 2022,
+      "subtitles": "auto"
+    },
+    {
+      "title": "Vilayati Hero 2 (2021)",
+      "url": "https://www.youtube.com/watch?v=C2RrpXkpCD4",
+      "thumbnail": "https://i.ytimg.com/vi/C2RrpXkpCD4/maxresdefault.jpg",
+      "category": "Action",
+      "playlist": "HINDI",
+      "featured": false,
+      "subtitleUrl": "",
+      "year": 2021,
+      "subtitles": "auto"
+    },
+    {
+      "title": "Thadaka Returns (2021)",
+      "url": "https://www.youtube.com/watch?v=WoYNliyfTWo",
+      "thumbnail": "https://i.ytimg.com/vi/WoYNliyfTWo/maxresdefault.jpg",
+      "category": "Action",
+      "playlist": "HINDI",
+      "featured": false,
+      "subtitleUrl": "",
+      "year": 2021,
+      "subtitles": "auto"
+    },
+    {
+      "title": "My Name Is Lucky (2021)",
+      "url": "https://www.youtube.com/watch?v=7ATidG-Dw-c",
+      "thumbnail": "https://i.ytimg.com/vi/7ATidG-Dw-c/maxresdefault.jpg",
+      "category": "Action",
+      "playlist": "HINDI",
+      "featured": false,
+      "subtitleUrl": "",
+      "year": 2021,
+      "subtitles": "auto"
+    },
+    {
+      "title": "Jaanu (2021)",
+      "url": "https://www.youtube.com/watch?v=DbSpMI17xiQ",
+      "thumbnail": "https://i.ytimg.com/vi/DbSpMI17xiQ/maxresdefault.jpg",
+      "category": "Action",
+      "playlist": "HINDI",
+      "featured": false,
+      "subtitleUrl": "",
+      "year": 2021,
+      "subtitles": "auto"
+    },
+    {
+      "title": "World Famous Lover (2021)",
+      "url": "https://www.youtube.com/watch?v=1odS6ynbWNo",
+      "thumbnail": "https://i.ytimg.com/vi/1odS6ynbWNo/maxresdefault.jpg",
+      "category": "Action",
+      "playlist": "HINDI",
+      "featured": false,
+      "subtitleUrl": "",
+      "year": 2021,
+      "subtitles": "auto"
+    },
+    {
+      "title": "Sixer (2020)",
+      "url": "https://www.youtube.com/watch?v=EOmj5RTcTRE",
+      "thumbnail": "https://i.ytimg.com/vi/EOmj5RTcTRE/maxresdefault.jpg",
+      "category": "Action",
+      "playlist": "HINDI",
+      "featured": false,
+      "subtitleUrl": "",
+      "year": 2020,
+      "subtitles": "auto"
+    },
+    {
+      "title": "Har Din Diwali (2020)",
+      "url": "https://www.youtube.com/watch?v=LwlZk_qZybc",
+      "thumbnail": "https://i.ytimg.com/vi/LwlZk_qZybc/maxresdefault.jpg",
+      "category": "Action",
+      "playlist": "HINDI",
+      "featured": false,
+      "subtitleUrl": "",
+      "year": 2020,
+      "subtitles": "auto"
+    },
+    {
       "title": "Nikhil, Kajal Aggarwal",
       "url": "https://www.youtube.com/watch?v=L3v_3wmzsLQ",
       "thumbnail": "https://i.ytimg.com/vi/L3v_3wmzsLQ/maxresdefault.jpg",
@@ -53,7 +162,7 @@
       "title": "Jungbaaz",
       "url": "https://www.youtube.com/watch?v=NS5D2dEDiX4",
       "thumbnail": "https://i.ytimg.com/vi/NS5D2dEDiX4/maxresdefault.jpg",
-      "category": "Comedy",
+      "category": "Action",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
@@ -7029,7 +7138,7 @@
       "subtitles": "auto"
     },
     {
-      "title": ": The Evil Returns (1920)",
+      "title": "The Evil Returns (1920)",
       "url": "https://www.youtube.com/watch?v=rh5ar7E3hB4",
       "thumbnail": "https://i.ytimg.com/vi/rh5ar7E3hB4/maxresdefault.jpg",
       "category": "Action",
@@ -8528,6 +8637,11 @@
     "developer": "MG Mods"
   },
   "notifications": [
+    {
+      "title": "New videos on WatanFlix",
+      "body": "10 new videos added: Brahmanandam, Seethakaathi (2022),  (2022), and 7 more",
+      "date": "2026-12-13T15:28:37Z"
+    },
     {
       "title": "New videos on WatanFlix",
       "body": "5 new videos added: Nikhil, Kajal Aggarwal, Allu Arjun, Pooja Hegde, Race Gurram, and 2 more",
