@@ -70,3 +70,34 @@ Never expose service-role key; anon/publishable key is safe only
 because RLS above limits it to reading row id=1.
 Admin app login: Supabase email/password or Google (redirect
 `surkhplayadmin://login-callback` must be allowlisted too).
+
+## App users presence (Admin: total / online / today) — run once
+User app sends an anonymous heartbeat (random device id only, no
+name/email/location) every 2 minutes. Admin Settings shows Total /
+Online now (last 5 min) / Today. Run once in Supabase SQL editor:
+```sql
+create table public.watanflix_presence (
+  device_id text primary key
+    check (device_id ~ '^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$'),
+  first_seen timestamptz not null default now(),
+  last_seen timestamptz not null default now(),
+  app_version text not null default '' check (char_length(app_version) <= 20),
+  logged_in boolean not null default false);
+alter table public.watanflix_presence enable row level security;
+alter table public.watanflix_presence force row level security;
+revoke all on public.watanflix_presence from anon, authenticated;
+grant insert, update on public.watanflix_presence to anon, authenticated;
+grant select on public.watanflix_presence to authenticated;
+create policy "presence heartbeat insert" on public.watanflix_presence
+  for insert to anon, authenticated with check (true);
+create policy "presence heartbeat update" on public.watanflix_presence
+  for update to anon, authenticated using (true) with check (true);
+create policy "admin read presence" on public.watanflix_presence
+  for select to authenticated
+  using (lower(auth.jwt() ->> 'email') = lower('craxpro313@gmail.com')
+    and coalesce((auth.jwt() ->> 'email_verified')::boolean, false));
+create index watanflix_presence_last_seen_idx
+  on public.watanflix_presence (last_seen desc);
+```
+Counts are device counts (one phone = one user). Rows are never
+deleted automatically; total = all devices ever seen.
