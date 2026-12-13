@@ -1,15 +1,18 @@
 # WatanFlix — Supabase, Cloudflare cache, Drive backup
 
 ## Supabase (Google + email login)
-App code is ready (Supabase Auth REST, Google OAuth via
-`surkhplay://login-callback`). To go live, account owner must:
-1. Create Supabase project `watanflix` (free plan).
-2. Authentication > Providers: enable Email; enable Google with a
-   Google Cloud OAuth client (Web) — add Supabase callback URL there.
-3. Authentication > URL Configuration: add redirect
-   `surkhplay://login-callback`.
-4. Put project URL + anon (publishable) key into `config.json`
-   fields `supabaseUrl` / `supabaseAnonKey` and publish.
+LIVE: project `watanflix` created, Email auth enabled, redirects
+`surkhplay://login-callback` + `surkhplayadmin://login-callback`
+allowlisted, `supabaseUrl`/`supabaseAnonKey` (publishable) in
+config.json, table `watanflix_config` + RLS created.
+Admin account: craxpro313@gmail.com — RLS write policies MUST use
+this email (earlier policies used mgmods786@gmail.com; re-run the
+policy SQL below in Supabase SQL editor to fix publish).
+Google provider: needs Google Cloud OAuth Web client ID/secret in
+Auth > Providers > Google (callback
+https://uofayxcdnbnzwbrsnrgu.supabase.co/auth/v1/callback).
+Site URL must not be localhost:3000; set to surkhplay://login-callback
+so email confirmation returns to the app.
 Never put service-role key in config/app.
 
 ## Cloudflare cache
@@ -49,15 +52,15 @@ create policy "public read one row" on public.watanflix_config
 create policy "admin insert" on public.watanflix_config
   for insert to authenticated
   with check (id = '1'
-    and lower(auth.jwt() ->> 'email') = lower('ADMIN_EMAIL_HERE')
+    and lower(auth.jwt() ->> 'email') = lower('craxpro313@gmail.com')
     and coalesce((auth.jwt() ->> 'email_verified')::boolean, false));
 create policy "admin update" on public.watanflix_config
   for update to authenticated
   using (id = '1'
-    and lower(auth.jwt() ->> 'email') = lower('ADMIN_EMAIL_HERE')
+    and lower(auth.jwt() ->> 'email') = lower('craxpro313@gmail.com')
     and coalesce((auth.jwt() ->> 'email_verified')::boolean, false))
   with check (id = '1'
-    and lower(auth.jwt() ->> 'email') = lower('ADMIN_EMAIL_HERE')
+    and lower(auth.jwt() ->> 'email') = lower('craxpro313@gmail.com')
     and coalesce((auth.jwt() ->> 'email_verified')::boolean, false));
 -- No delete policy: nobody can delete the config row via the API.
 insert into public.watanflix_config (id, config) values ('1', '{}')
