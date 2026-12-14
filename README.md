@@ -168,11 +168,22 @@ Add at: **Repo → Settings → Secrets and variables → Actions → New reposi
 - Goldmines
 - Box Movies
 - South Dub Movies
+- Pen Movies (latest 2025/2026 only)
+- Ultra Movie Parlour (latest 2025/2026 only)
+- Shemaroo Movies (latest 2025/2026 only)
+- Goldmines Bollywood (latest 2025/2026 only)
+- Rajshri (latest 2025/2026 only)
+- RDC South Dubbed (latest 2025/2026 only)
+
+> **No fake year:** a claimed 2025/2026 year is hidden until TMDB/Wikidata verifies the real film year. Real 2026 movies are shown first.
 
 ### <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="24" height="24" alt="hollywood"/> Hollywood Hindi Dubbed playlist
 - Hollywood English Movies Dubbed in Hindi
 - Hollywood Express
 - Hollywood Express - New
+- Majestic Movies Hindi (newest premieres)
+- Rising Nova Hindi (newest premieres)
+- Rising Nova Premiere (newest premieres)
 
 ### <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3ad/512.gif" width="24" height="24" alt="korean drama"/> Korean Drama seasons
 - Korean drama channels

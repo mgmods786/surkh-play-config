@@ -58,6 +58,63 @@ MAX_NEW_PER_RUN = 10000   # backfill: all channel videos, not only new
 MAX_PAGES_PER_CHANNEL = 1500  # 30 videos/page, early-stops when known
 MIN_DURATION_SECONDS = 3600  # full movies only (>60 min); scenes/clips rejected
 MAX_NOTIFICATIONS = 20    # cap on config["notifications"]
+CURRENT_YEAR = datetime.now(timezone.utc).year
+# "Latest" = this year + last year (2026 + 2025). Channels label old
+# renamed movies "2026"/"New" all the time, so a claimed latest year
+# is NEVER shown until TMDB/Wikidata verifies the real film year;
+# until then it is kept only as hidden claimedYear (search hint).
+LATEST_YEAR_MIN = CURRENT_YEAR - 1
+
+# Official latest-movie channels (Bollywood + Hollywood Hindi dubbed).
+# latestOnly: only the newest pages are scanned and, except for the
+# Hollywood premiere channels (every upload is a new Hindi-dubbed
+# premiere, titles carry no year), only full movies claiming a
+# 2025/2026 year are accepted - so the old back catalogue of these
+# studio channels never floods the app. The claimed year is stripped
+# from the displayed title until metadata verifies it (no fake year);
+# real 2026 movies get their year back from TMDB and, via the app's
+# latest-banner year sort, are shown first.
+LATEST_MOVIE_CHANNELS = [
+    # Bollywood / Hindi (official studio/rights-holder channels)
+    {"name": "Pen Movies", "url": "https://www.youtube.com/@penmovies",
+     "channelId": "UC3ar28GS6o1p0m_wabfk2zw", "category": "Action",
+     "playlist": "HINDI", "latestOnly": True, "maxPages": 12},
+    {"name": "Ultra Movie Parlour",
+     "url": "https://www.youtube.com/@ultramovieparlour",
+     "channelId": "UCYauDsl-rswjQGpA0_-Z9Pw", "category": "Action",
+     "playlist": "HINDI", "latestOnly": True, "maxPages": 8},
+    {"name": "Shemaroo Movies",
+     "url": "https://www.youtube.com/@shemaroomovies",
+     "channelId": "UCBOmfqgTZi7yDp4-3Lr_3lA", "category": "Action",
+     "playlist": "HINDI", "latestOnly": True, "maxPages": 6},
+    {"name": "Goldmines Bollywood",
+     "url": "https://www.youtube.com/@goldminesbollywood",
+     "channelId": "UCOF23vGxkbhN4wl7ROrgXsA", "category": "Action",
+     "playlist": "HINDI", "latestOnly": True, "maxPages": 6},
+    {"name": "Rajshri", "url": "https://www.youtube.com/@rajshri",
+     "channelId": "UCEKWXRsfUHkan-D_ljU8Asw", "category": "Drama",
+     "playlist": "HINDI", "latestOnly": True, "maxPages": 6},
+    {"name": "RDC South Dubbed",
+     "url": "https://www.youtube.com/@rdcsouthdubbed",
+     "channelId": "UCOOiD1QMZG8fwH9oGdGIuUQ", "category": "Action",
+     "playlist": "HINDI", "latestOnly": True, "maxPages": 8},
+    # Hollywood Hindi dubbed (licensed premiere channels)
+    {"name": "Majestic Movies Hindi",
+     "url": "https://www.youtube.com/@MajesticMoviesHindiOfficial",
+     "channelId": "UCoW5h3YgntXgSi0S7hivtDA", "category": "Action",
+     "playlist": "Hollywood Hindi Dubbed", "latestOnly": True,
+     "premiere": True, "maxPages": 1},
+    {"name": "Rising Nova Hindi",
+     "url": "https://www.youtube.com/@RisingNovaHindi",
+     "channelId": "UCZfLDmS1E0cq9_bhsg8X7Iw", "category": "Action",
+     "playlist": "Hollywood Hindi Dubbed", "latestOnly": True,
+     "premiere": True, "maxPages": 1},
+    {"name": "Rising Nova Premiere",
+     "url": "https://www.youtube.com/@RisingNovaPremiere",
+     "channelId": "UCSAwCF_1A2p9IWq-4U1-D0w", "category": "Action",
+     "playlist": "Hollywood Hindi Dubbed", "latestOnly": True,
+     "premiere": True, "maxPages": 1},
+]
 METADATA_PER_RUN = 1500   # whole catalogue per run (TMDB key set)
 METADATA_RETRY_DAYS = 30  # re-try a no-match movie after this long
 HTTP_TIMEOUT = 10         # seconds, per request
@@ -279,6 +336,35 @@ def is_clip_title(raw):
     return bool(_CLIP_WORDS.search(str(raw or "")))
 
 
+_GENERIC_TITLE_WORDS = {
+    "indian", "south", "hollywood", "bollywood", "action", "thriller",
+    "thrilller", "thirller", "suspense", "horror", "comedy", "drama",
+    "romantic", "romance", "mystery", "family", "mass", "blockbuster",
+    "superhit", "movie", "movies", "full", "new", "latest", "release",
+    "released", "in", "the", "a", "an", "2025", "2026", "2027",
+}
+
+
+def clean_latest_title(title):
+    """Cleaned title for a claimed-latest movie: bare claimed year and
+    trailing genre/marketing words removed ('Surrender SUSPENSE
+    THRILLER' -> 'Surrender', 'Will 2026 Indian' -> 'Will').
+    Returns '' for generic-only titles with no real movie name
+    ('2026 SUSPENSE THRILLER', 'Indian', 'Latest')."""
+    t = clean_title(title)
+    t = re.sub(r"\b(2025|2026|2027)\b", " ", t)
+    t = re.sub(r"\s+", " ", t).strip(" -–—:|.,")
+    words = t.split()
+    while len(words) > 1 and \
+            words[-1].lower().strip(".,'") in _GENERIC_TITLE_WORDS:
+        words.pop()
+    t = " ".join(words).strip(" -–—:|.,")
+    if not t or all(w.lower().strip(".,'") in _GENERIC_TITLE_WORDS
+                    for w in t.split()):
+        return ""
+    return t
+
+
 _FAKE_WORDS = re.compile(
     r"(\bfake\b|\bprank\b|\breaction\b|\breview\b|\brecap\b|"
     r"explained|explanation|coming soon|\bannouncement\b|"
@@ -411,11 +497,15 @@ def fetch_all_channel_videos(channel, known_ids=None):
         client_ver = ver_m.group(1) if ver_m else "2.20250101.00.00"
     except Exception as e:
         log(f"WARN youtube: all-videos page failed ({e}); RSS fallback")
-        return fetch_channel_videos(channel)
+        return [] if channel.get("latestOnly") else \
+            fetch_channel_videos(channel)
 
     items, seen_ids = [], set()
     filtered_ids = set()
     known_ids = set(known_ids or ())
+    latest_only = bool(channel.get("latestOnly"))
+    premiere = bool(channel.get("premiere"))
+    max_pages = int(channel.get("maxPages") or MAX_PAGES_PER_CHANNEL)
 
     def collect(page_data):
         added = unknown = 0
@@ -435,8 +525,25 @@ def fetch_all_channel_videos(channel, known_ids=None):
             if has_non_english_name(item["title"]):
                 filtered_ids.add(vid)      # no real English movie name
                 continue
-            year = extract_year(item["title"])
-            title = title_with_year(item["title"], year)
+            claimed_year = extract_year(item["title"])
+            if latest_only and not premiere and not (
+                    claimed_year and claimed_year >= LATEST_YEAR_MIN):
+                # Not a claimed 2025/2026 movie: skip, but never mark
+                # filtered (the same film may already be in the
+                # catalogue from another channel and must stay).
+                continue
+            if claimed_year and claimed_year >= LATEST_YEAR_MIN:
+                # No fake year: hide the claimed latest year until
+                # TMDB/Wikidata verifies the real film year.
+                year, title = None, clean_latest_title(item["title"])
+            elif latest_only:
+                year = claimed_year
+                title = clean_latest_title(item["title"])
+                if year and title:
+                    title = f"{title} ({year})"
+            else:
+                year = claimed_year
+                title = title_with_year(item["title"], year)
             if not title:
                 filtered_ids.add(vid)
                 continue
@@ -444,6 +551,9 @@ def fetch_all_channel_videos(channel, known_ids=None):
                 "video_id": vid,
                 "title": title,
                 "year": year,
+                **({"claimedYear": claimed_year}
+                   if claimed_year and claimed_year >= LATEST_YEAR_MIN
+                   else {}),
                 "genre": detect_genre(item["title"],
                                       str(channel.get("category") or "Action")),
                 "url": f"https://www.youtube.com/watch?v={vid}",
@@ -456,7 +566,7 @@ def fetch_all_channel_videos(channel, known_ids=None):
     token = _continuation_token(data)
     pages = 1
     known_pages = 0
-    while token and api_key and pages < MAX_PAGES_PER_CHANNEL:
+    while token and api_key and pages < max_pages:
         body = json.dumps({
             "context": {"client": {"clientName": "WEB",
                                    "clientVersion": client_ver,
@@ -493,6 +603,8 @@ def fetch_all_channel_videos(channel, known_ids=None):
         f"(shorts/clips filtered, deduped)")
     # Remember filtered ids so already-uploaded shorts/clips are removed.
     channel["_filteredIds"] = sorted(filtered_ids)
+    if latest_only:
+        return items  # RSS fallback has no duration filter; never use it
     return items if items else fetch_channel_videos(channel)
 
 
@@ -918,7 +1030,10 @@ def bot_metadata(config, changes, limit=METADATA_PER_RUN):
     log(f"metadata: enriching {len(todo)} movie(s) via {source}")
 
     def work(video):
-        year = video.get("year") or extract_year(video.get("title", ""))
+        # claimedYear is only a search hint; the verified meta year
+        # (real film year) is what gets displayed.
+        year = video.get("year") or video.get("claimedYear") or \
+            extract_year(video.get("title", ""))
         try:
             return video, fetch_metadata(video.get("title", ""), year), False
         except Exception as e:
@@ -945,6 +1060,7 @@ def bot_metadata(config, changes, limit=METADATA_PER_RUN):
             video.pop("metadataCheckedAt", None)
             if meta.get("year"):
                 video["year"] = int(meta["year"])
+                video.pop("claimedYear", None)
             title = title_with_year(meta.get("title") or video["title"],
                                     video.get("year"))
             if title:
@@ -1678,8 +1794,28 @@ def bot_drama_category(config, changes, spec):
 
 # ----------------------------------------------------------------- bots ---
 
+def ensure_latest_movie_channels(config, changes):
+    """Official Bollywood + Hollywood latest-movie channels are always
+    present (Admin/Supabase merges can never drop them)."""
+    channels = config.setdefault("youtubeChannels", [])
+    by_id = {str(c.get("channelId")): c for c in channels
+             if isinstance(c, dict)}
+    for spec in LATEST_MOVIE_CHANNELS:
+        existing = by_id.get(spec["channelId"])
+        if existing is None:
+            channels.append(dict(spec))
+            changes.append(
+                f"youtube: added latest channel {spec['name']!r} "
+                f"({spec['playlist']})")
+        else:
+            for key in ("latestOnly", "premiere", "maxPages", "playlist"):
+                if key in spec and existing.get(key) != spec[key]:
+                    existing[key] = spec[key]
+
+
 def bot_youtube_upload(config, changes):
     """Bot 1: add new channel uploads. Returns the list of added videos."""
+    ensure_latest_movie_channels(config, changes)
     # Strict dedupe + fix already-uploaded entries first: never keep
     # the same video twice, clean titles to the real English movie
     # name, upgrade thumbnails to maxres, drop shorts/clips.
@@ -1714,9 +1850,23 @@ def bot_youtube_upload(config, changes):
             continue
         if vid:
             year = v.get("year") or extract_year(v.get("title", ""))
+            if year and int(year) >= LATEST_YEAR_MIN and \
+                    v.get("metadataSource") not in ("tmdb", "wikidata"):
+                # No fake year: a claimed 2025/2026 (or future) year
+                # with no TMDB/Wikidata verification is hidden until
+                # the metadata bot confirms the real film year.
+                v["claimedYear"] = int(year)
+                v.pop("year", None)
+                year = None
+                changes.append(
+                    f"year: hid unverified {v['claimedYear']} on "
+                    f"{v.get('title')!r} (no fake year)")
             if year:
                 v["year"] = int(year)
-            cleaned = title_with_year(v.get("title", ""), year)
+            cleaned = (clean_latest_title(v.get("title", ""))
+                       or title_with_year(v.get("title", ""), None)) \
+                if v.get("claimedYear") else \
+                title_with_year(v.get("title", ""), year)
             if cleaned and cleaned != v.get("title"):
                 changes.append(f"title: {v.get('title')!r} -> {cleaned!r}")
                 v["title"] = cleaned
@@ -1793,6 +1943,8 @@ def bot_youtube_upload(config, changes):
                 "featured": False,
                 "subtitleUrl": "",
                 **({"year": item["year"]} if item.get("year") else {}),
+                **({"claimedYear": item["claimedYear"]}
+                   if item.get("claimedYear") else {}),
             }
             added.append(video)
             known_urls.add(item["url"])
@@ -1800,6 +1952,11 @@ def bot_youtube_upload(config, changes):
             changes.append(f"youtube: added {item['title']!r} ({name})")
 
     if added:
+        # 2026 real-latest priority: claimed/verified 2026 first,
+        # then 2025, then no-year premieres (stable within a year).
+        added.sort(key=lambda v: int(v.get("claimedYear")
+                                     or v.get("year") or 0),
+                   reverse=True)
         cats = config.get("categories")
         if isinstance(cats, list):
             for v in added:

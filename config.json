@@ -20406,6 +20406,90 @@
       "category": "Action",
       "playlist": "Hollywood Hindi Dubbed",
       "channelId": "UCrTAd2qs2KdTOxZePG7v1Vw"
+    },
+    {
+      "name": "Pen Movies",
+      "url": "https://www.youtube.com/@penmovies",
+      "channelId": "UC3ar28GS6o1p0m_wabfk2zw",
+      "category": "Action",
+      "playlist": "HINDI",
+      "latestOnly": true,
+      "maxPages": 12
+    },
+    {
+      "name": "Ultra Movie Parlour",
+      "url": "https://www.youtube.com/@ultramovieparlour",
+      "channelId": "UCYauDsl-rswjQGpA0_-Z9Pw",
+      "category": "Action",
+      "playlist": "HINDI",
+      "latestOnly": true,
+      "maxPages": 8
+    },
+    {
+      "name": "Shemaroo Movies",
+      "url": "https://www.youtube.com/@shemaroomovies",
+      "channelId": "UCBOmfqgTZi7yDp4-3Lr_3lA",
+      "category": "Action",
+      "playlist": "HINDI",
+      "latestOnly": true,
+      "maxPages": 6
+    },
+    {
+      "name": "Goldmines Bollywood",
+      "url": "https://www.youtube.com/@goldminesbollywood",
+      "channelId": "UCOF23vGxkbhN4wl7ROrgXsA",
+      "category": "Action",
+      "playlist": "HINDI",
+      "latestOnly": true,
+      "maxPages": 6
+    },
+    {
+      "name": "Rajshri",
+      "url": "https://www.youtube.com/@rajshri",
+      "channelId": "UCEKWXRsfUHkan-D_ljU8Asw",
+      "category": "Drama",
+      "playlist": "HINDI",
+      "latestOnly": true,
+      "maxPages": 6
+    },
+    {
+      "name": "RDC South Dubbed",
+      "url": "https://www.youtube.com/@rdcsouthdubbed",
+      "channelId": "UCOOiD1QMZG8fwH9oGdGIuUQ",
+      "category": "Action",
+      "playlist": "HINDI",
+      "latestOnly": true,
+      "maxPages": 8
+    },
+    {
+      "name": "Majestic Movies Hindi",
+      "url": "https://www.youtube.com/@MajesticMoviesHindiOfficial",
+      "channelId": "UCoW5h3YgntXgSi0S7hivtDA",
+      "category": "Action",
+      "playlist": "Hollywood Hindi Dubbed",
+      "latestOnly": true,
+      "premiere": true,
+      "maxPages": 1
+    },
+    {
+      "name": "Rising Nova Hindi",
+      "url": "https://www.youtube.com/@RisingNovaHindi",
+      "channelId": "UCZfLDmS1E0cq9_bhsg8X7Iw",
+      "category": "Action",
+      "playlist": "Hollywood Hindi Dubbed",
+      "latestOnly": true,
+      "premiere": true,
+      "maxPages": 1
+    },
+    {
+      "name": "Rising Nova Premiere",
+      "url": "https://www.youtube.com/@RisingNovaPremiere",
+      "channelId": "UCSAwCF_1A2p9IWq-4U1-D0w",
+      "category": "Action",
+      "playlist": "Hollywood Hindi Dubbed",
+      "latestOnly": true,
+      "premiere": true,
+      "maxPages": 1
     }
   ],
   "homeBanner": {
