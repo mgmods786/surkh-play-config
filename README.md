@@ -17,7 +17,7 @@
 </div>
 
 <a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=900&color=E50914&center=true&vCenter=true&width=760&lines=Full+movies+only+%E2%80%94+never+shorts;Real+poster+%E2%80%A2+real+hero+%E2%80%A2+real+year;Korean+drama+seasons%2C+auto-grouped;Runs+every+6+hours+%E2%80%94+even+when+you+are+offline" alt="Animated typing text"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=900&color=E50914&center=true&vCenter=true&width=520&lines=Full+movies+only+%E2%80%94+never+shorts;Real+poster+%E2%80%A2+real+hero+%E2%80%A2+real+year;Korean+drama+seasons%2C+auto-grouped;Runs+every+6+hours+%E2%80%94+even+when+you+are+offline" alt="Animated typing text"/>
 </a>
 
 <br/>
@@ -46,10 +46,6 @@ Only a clean list of public video links — kept fresh by a bot.
 
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f31f/512.gif" width="30" height="30" alt="star"/> What is this?
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
 ### <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f916/512.gif" width="30" height="30" alt="robot"/> The Bot
 One Python file: **`bots/bot.py`**  
 Python 3, standard library only — nothing extra to install.
@@ -57,9 +53,6 @@ Python 3, standard library only — nothing extra to install.
 GitHub Actions runs it:
 - <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/23f0/512.gif" width="24" height="24" alt="clock"/> **Every 6 hours** automatically
 - <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f37f/512.gif" width="24" height="24" alt="play"/> Or by hand: **Actions → WatanFlix Bots → Run workflow**
-
-</td>
-<td width="50%" valign="top">
 
 ### <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4bb/512.gif" width="30" height="30" alt="app"/> The App
 The WatanFlix app reads **`config.json`** and shows the movies.
@@ -70,14 +63,10 @@ The WatanFlix app reads **`config.json`** and shows the movies.
 > It saves only the public YouTube link.  
 > Playback happens from YouTube.
 
-</td>
-</tr>
-</table>
-
 <div align="center">
 
 ```mermaid
-flowchart LR
+flowchart TB
     A["YouTube Channels"] --> B["WatanFlix Bot"]
     B --> C["Clean Name + Year"]
     B --> D["TMDB Poster + Hero"]
@@ -94,28 +83,22 @@ flowchart LR
 
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f9e0/512.gif" width="30" height="30" alt="bots"/> Meet the bots
 
-| | Bot | What it does |
-|:--:|---|---|
-| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4fa/512.gif" width="30" height="30" alt="tv"/> | **YouTube auto-upload** | Reads **all** videos from every channel and adds the full movies automatically. |
-| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/270d/512.gif" width="30" height="30" alt="write"/> | **Clean name** | `Psycho (Hindi) \| Actors \| Watch Now #Goldmines` → **`Psycho`** |
-| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/23f3/512.gif" width="30" height="30" alt="year"/> | **Real year** | Shows the year with the name — `Liger Pashto (2022)`. Never invented. |
-| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4f8/512.gif" width="30" height="30" alt="poster"/> | **Real poster** | Real TMDB poster first, YouTube thumbnail as fallback. |
-| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f31f/512.gif" width="30" height="30" alt="star"/> | **Hero / cast** | Hero name, real actor picture, cast — searchable in the app. |
-| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3af/512.gif" width="30" height="30" alt="category"/> | **Real category** | Action, Comedy, Drama, Thriller, Horror, Romance, Crime… |
-| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3ad/512.gif" width="30" height="30" alt="korean drama"/> | **Korean Drama** | Hindi/Urdu dubbed full episodes → drama → season → episode, in order. |
-| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f39e/512.gif" width="30" height="30" alt="seasons"/> | **All seasons** | Anime, drama and movie parts grouped into perfect seasons. |
-| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4ac/512.gif" width="30" height="30" alt="subtitle"/> | **Subtitle** | Every video gets a subtitle setting (YouTube auto-captions). |
-| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f514/512.gif" width="30" height="30" alt="bell"/> | **Notification** | New movies → one notification entry for app users. |
-| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26d3/512.gif" width="30" height="30" alt="link"/> | **Broken-link checker** | Deleted/private on YouTube → **removed from app automatically**. |
-| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/274c/512.gif" width="30" height="30" alt="no"/> | **Duplicate remover** | The same movie can **never** appear two times. |
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4fa/512.gif" width="30" height="30" alt="tv"/> **YouTube auto-upload** — Reads **all** videos from every channel and adds the full movies automatically.
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/270d/512.gif" width="30" height="30" alt="write"/> **Clean name** — “Psycho (Hindi) | Actors | Watch Now #Goldmines” → **Psycho**
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/23f3/512.gif" width="30" height="30" alt="year"/> **Real year** — Shows the year with the name — `Liger Pashto (2022)`. Never invented.
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4f8/512.gif" width="30" height="30" alt="poster"/> **Real poster** — Real TMDB poster first, YouTube thumbnail as fallback.
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f31f/512.gif" width="30" height="30" alt="star"/> **Hero / cast** — Hero name, real actor picture, cast — searchable in the app.
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3af/512.gif" width="30" height="30" alt="category"/> **Real category** — Action, Comedy, Drama, Thriller, Horror, Romance, Crime…
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3ad/512.gif" width="30" height="30" alt="korean drama"/> **Korean Drama** — Hindi/Urdu dubbed full episodes → drama → season → episode, in order.
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f39e/512.gif" width="30" height="30" alt="seasons"/> **All seasons** — Anime, drama and movie parts grouped into perfect seasons.
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4ac/512.gif" width="30" height="30" alt="subtitle"/> **Subtitle** — Every video gets a subtitle setting (YouTube auto-captions).
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f514/512.gif" width="30" height="30" alt="bell"/> **Notification** — New movies → one notification entry for app users.
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26d3/512.gif" width="30" height="30" alt="link"/> **Broken-link checker** — Deleted/private on YouTube → **removed from app automatically**.
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/274c/512.gif" width="30" height="30" alt="no"/> **Duplicate remover** — The same movie can **never** appear two times.
 
 ---
 
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4da/512.gif" width="30" height="30" alt="rules"/> The rules
-
-<table>
-<tr>
-<td width="50%" valign="top">
 
 ### <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2705/512.gif" width="30" height="30" alt="yes"/> Adds only
 - <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3ac/512.gif" width="24" height="24" alt="movie"/> **Full movies** — longer than **60 minutes**
@@ -123,19 +106,12 @@ flowchart LR
 - <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f37f/512.gif" width="24" height="24" alt="play"/> Videos YouTube confirms are **playable**
 - <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/270d/512.gif" width="24" height="24" alt="english"/> Movies with a **clean English name**
 
-</td>
-<td width="50%" valign="top">
-
 ### <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/274c/512.gif" width="30" height="30" alt="no"/> Never adds
 - <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/274c/512.gif" width="24" height="24" alt="no"/> Shorts, clips, scenes, songs
 - <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/274c/512.gif" width="24" height="24" alt="no"/> Trailers, teasers, reviews, recaps
 - <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/274c/512.gif" width="24" height="24" alt="no"/> Fake, blank or picture-only videos
 - <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/274c/512.gif" width="24" height="24" alt="no"/> 7–8 minute “movies”
 - <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/274c/512.gif" width="24" height="24" alt="no"/> The same movie a second time
-
-</td>
-</tr>
-</table>
 
 > ### <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f512/512.gif" width="24" height="24" alt="shield"/> Special protection
 > - <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2764/512.gif" width="24" height="24" alt="pashto"/> **Pashto Dubbed is never touched** — not deleted, not renamed, not deduped. Only the admin controls it.
@@ -146,15 +122,11 @@ flowchart LR
 
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/274c/512.gif" width="30" height="30" alt="no"/> No duplicates — 3 checks
 
-<div align="center">
-
-| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f31e/512.gif" width="24" height="24" alt="one"/> Video ID | <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="24" height="24" alt="two"/> Link (URL) | <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="24" height="24" alt="three"/> Real movie name |
-|:---:|:---:|:---:|
-| Same video = once | Same link = once | Same movie, any channel = once |
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f31e/512.gif" width="24" height="24" alt="one"/> **Video ID** — same video = once
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="24" height="24" alt="two"/> **Link (URL)** — same link = once
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="24" height="24" alt="three"/> **Real movie name** — same movie, any channel = once
 
 **Three channels upload “Psycho” → app shows ONE Psycho.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2705/512.gif" width="24" height="24" alt="yes"/>
-
-</div>
 
 ---
 
@@ -178,11 +150,9 @@ flowchart LR
 
 <br/>
 
-| Secret name | What it is | Required? |
-|---|---|---|
-| `TMDB_API_KEY` | Free TMDB API key (v3) | One of these two |
-| `TMDB_ACCESS_TOKEN` | Free TMDB read token (v4) | One of these two |
-| `SUPABASE_SERVICE_ROLE_KEY` | Publish list to Supabase too | Optional |
+- `TMDB_API_KEY` — free TMDB API key (v3). **One of these two.**
+- `TMDB_ACCESS_TOKEN` — free TMDB read token (v4). **One of these two.**
+- `SUPABASE_SERVICE_ROLE_KEY` — publish list to Supabase too. **Optional.**
 
 Add at: **Repo → Settings → Secrets and variables → Actions → New repository secret**  
 <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26a0/512.gif" width="24" height="24" alt="warning"/> Never paste a key into chat, code, or `config.json`.
@@ -193,28 +163,25 @@ Add at: **Repo → Settings → Secrets and variables → Actions → New reposi
 
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4fa/512.gif" width="30" height="30" alt="tv"/> Channels the bot watches
 
-<div align="center">
+### <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3ac/512.gif" width="24" height="24" alt="movie"/> HINDI playlist
+- Goldmines
+- Box Movies
+- South Dub Movies
 
-| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3ac/512.gif" width="24" height="24" alt="movie"/> Channel | <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4e6/512.gif" width="24" height="24" alt="playlist"/> Playlist in app |
-|---|---|
-| Goldmines | **HINDI** |
-| Box Movies | **HINDI** |
-| South Dub Movies | **HINDI** |
-| Hollywood English Movies Dubbed in Hindi | **Hollywood Hindi Dubbed** |
-| Hollywood Express | **Hollywood Hindi Dubbed** |
-| Hollywood Express - New | **Hollywood Hindi Dubbed** |
-| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3ad/512.gif" width="24" height="24" alt="korean drama"/> Korean drama channels | **Korean Drama** seasons |
-| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f39e/512.gif" width="24" height="24" alt="seasons"/> Anime seasons (Admin) | **Animation** only |
+### <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="24" height="24" alt="hollywood"/> Hollywood Hindi Dubbed playlist
+- Hollywood English Movies Dubbed in Hindi
+- Hollywood Express
+- Hollywood Express - New
 
-</div>
+### <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3ad/512.gif" width="24" height="24" alt="korean drama"/> Korean Drama seasons
+- Korean drama channels
+
+### <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f39e/512.gif" width="24" height="24" alt="seasons"/> Animation only
+- Anime seasons (Admin)
 
 ---
 
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2795/512.gif" width="30" height="30" alt="add"/> Add a new channel
-
-<table>
-<tr>
-<td width="50%" valign="top">
 
 ### <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4bb/512.gif" width="30" height="30" alt="app"/> Easy way — Admin app
 1. Open **WatanFlix Admin**
@@ -224,9 +191,6 @@ Add at: **Repo → Settings → Secrets and variables → Actions → New reposi
 4. **Save & Publish**
 
 <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f916/512.gif" width="24" height="24" alt="robot"/> Bot adds all full movies on the next run.
-
-</td>
-<td width="50%" valign="top">
 
 ### <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/270d/512.gif" width="30" height="30" alt="write"/> By hand — `config.json`
 
@@ -241,10 +205,6 @@ Add at: **Repo → Settings → Secrets and variables → Actions → New reposi
 ```
 
 Then **Actions → Run workflow**, or wait ≤ 6 hours.
-
-</td>
-</tr>
-</table>
 
 ---
 
@@ -270,14 +230,12 @@ Then **Actions → Run workflow**, or wait ≤ 6 hours.
 
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4e6/512.gif" width="30" height="30" alt="files"/> Files in this repo
 
-| File | What it is |
-|---|---|
-| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4da/512.gif" width="24" height="24" alt="file"/> `config.json` | Live list the app reads |
-| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f916/512.gif" width="24" height="24" alt="robot"/> `bots/bot.py` | The bot — all bots in one file |
-| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/23f0/512.gif" width="24" height="24" alt="clock"/> `.github/workflows/bots.yml` | Runs every 6 hours |
-| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2601/512.gif" width="24" height="24" alt="cloud"/> `cloudflare/` | Optional cache so the app loads fast |
-| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/270d/512.gif" width="24" height="24" alt="notes"/> `SUPABASE_CLOUDFLARE_BACKUP.md` | Setup notes |
-| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4da/512.gif" width="24" height="24" alt="guide"/> `README.md` | This guide |
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4da/512.gif" width="24" height="24" alt="file"/> `config.json` — Live list the app reads
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f916/512.gif" width="24" height="24" alt="robot"/> `bots/bot.py` — The bot — all bots in one file
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/23f0/512.gif" width="24" height="24" alt="clock"/> `.github/workflows/bots.yml` — Runs every 6 hours
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2601/512.gif" width="24" height="24" alt="cloud"/> `cloudflare/` — Optional cache so the app loads fast
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/270d/512.gif" width="24" height="24" alt="notes"/> `SUPABASE_CLOUDFLARE_BACKUP.md` — Setup notes
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4da/512.gif" width="24" height="24" alt="guide"/> `README.md` — This guide
 
 ---
 
