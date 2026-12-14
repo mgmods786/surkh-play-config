@@ -10,105 +10,6 @@
   "supabaseAnonKey": "sb_publishable_pertcz2hPTxYURwIp5dBvw_dj6pk0NI",
   "videos": [
     {
-      "title": "DJ Action",
-      "url": "https://www.youtube.com/watch?v=BzTFg0m1l_8",
-      "thumbnail": "https://i.ytimg.com/vi/BzTFg0m1l_8/hqdefault.jpg",
-      "category": "Action",
-      "playlist": "HINDI",
-      "featured": false,
-      "subtitleUrl": "",
-      "subtitles": "auto"
-    },
-    {
-      "title": "Seethakaathi (2022)",
-      "url": "https://www.youtube.com/watch?v=34xDhvMDRz0",
-      "thumbnail": "https://i.ytimg.com/vi/34xDhvMDRz0/hqdefault.jpg",
-      "category": "Action",
-      "playlist": "HINDI",
-      "featured": false,
-      "subtitleUrl": "",
-      "year": 2022,
-      "subtitles": "auto"
-    },
-    {
-      "title": "BAGHEERA Indian Action In (2026)",
-      "url": "https://www.youtube.com/watch?v=f0xvXnFPtHY",
-      "thumbnail": "https://i.ytimg.com/vi/f0xvXnFPtHY/hqdefault.jpg",
-      "category": "Action",
-      "playlist": "HINDI",
-      "featured": false,
-      "subtitleUrl": "",
-      "year": 2026,
-      "subtitles": "auto"
-    },
-    {
-      "title": "ODELA RAILWAY STATION (2025)",
-      "url": "https://www.youtube.com/watch?v=C3JR24c0liw",
-      "thumbnail": "https://i.ytimg.com/vi/C3JR24c0liw/hqdefault.jpg",
-      "category": "Action",
-      "playlist": "HINDI",
-      "featured": false,
-      "subtitleUrl": "",
-      "year": 2025,
-      "subtitles": "auto"
-    },
-    {
-      "title": "Mahesh Babu (2024)",
-      "url": "https://www.youtube.com/watch?v=UIQAAhMHG3c",
-      "thumbnail": "https://i.ytimg.com/vi/UIQAAhMHG3c/hqdefault.jpg",
-      "category": "Action",
-      "playlist": "HINDI",
-      "featured": false,
-      "subtitleUrl": "",
-      "year": 2024,
-      "subtitles": "auto"
-    },
-    {
-      "title": "Upendra (2021)",
-      "url": "https://www.youtube.com/watch?v=yac16NRj2CE",
-      "thumbnail": "https://i.ytimg.com/vi/yac16NRj2CE/hqdefault.jpg",
-      "category": "Action",
-      "playlist": "HINDI",
-      "featured": false,
-      "subtitleUrl": "",
-      "year": 2021,
-      "subtitles": "auto"
-    },
-    {
-      "title": "MCA Nani",
-      "url": "https://www.youtube.com/watch?v=-CXaOIKIeQg",
-      "thumbnail": "https://i.ytimg.com/vi/-CXaOIKIeQg/hqdefault.jpg",
-      "category": "Action",
-      "playlist": "HINDI",
-      "featured": false,
-      "subtitleUrl": "",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb",
-      "subtitles": "auto"
-    },
-    {
-      "title": "DJ Tillu (2022)",
-      "url": "https://www.youtube.com/watch?v=FUQW_tTNeuk",
-      "thumbnail": "https://image.tmdb.org/t/p/w500/u2PY7lj58h9JngHgoVgSuqswgPH.jpg",
-      "category": "Romance",
-      "playlist": "HINDI",
-      "featured": false,
-      "subtitleUrl": "",
-      "metadataSource": "tmdb",
-      "metadataId": "937036",
-      "year": 2022,
-      "hero": "Siddhu Jonnalagadda",
-      "heroImage": "https://image.tmdb.org/t/p/w185/6B8PzdF7BkyABUoWJZZgn8IuZkn.jpg",
-      "cast": [
-        "Siddhu Jonnalagadda",
-        "Neha Shetty",
-        "Prince Cecil",
-        "Brahmaji",
-        "Muralidhar Goud"
-      ],
-      "subtitles": "auto"
-    },
-    {
       "title": "BAGHEERA Indian Action In (2026)",
       "url": "https://www.youtube.com/watch?v=vzCL4naM9Xg",
       "thumbnail": "https://i.ytimg.com/vi/vzCL4naM9Xg/hqdefault.jpg",
@@ -176,6 +77,60 @@
         "Raveena Tandon",
         "Arun Govil"
       ],
+      "subtitles": "auto"
+    },
+    {
+      "title": "DJ Tillu (2022)",
+      "url": "https://www.youtube.com/watch?v=BzTFg0m1l_8",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u2PY7lj58h9JngHgoVgSuqswgPH.jpg",
+      "category": "Romance",
+      "playlist": "HINDI",
+      "featured": false,
+      "subtitleUrl": "",
+      "subtitles": "auto",
+      "metadataSource": "tmdb",
+      "metadataId": "937036",
+      "year": 2022,
+      "hero": "Siddhu Jonnalagadda",
+      "heroImage": "https://image.tmdb.org/t/p/w185/6B8PzdF7BkyABUoWJZZgn8IuZkn.jpg",
+      "cast": [
+        "Siddhu Jonnalagadda",
+        "Neha Shetty",
+        "Prince Cecil",
+        "Brahmaji",
+        "Muralidhar Goud"
+      ]
+    },
+    {
+      "title": "Seethakaathi (2018)",
+      "url": "https://www.youtube.com/watch?v=34xDhvMDRz0",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/en/4/47/Seethakaathi_poster.jpg",
+      "category": "Comedy",
+      "playlist": "HINDI",
+      "featured": false,
+      "subtitleUrl": "",
+      "year": 2018,
+      "subtitles": "auto",
+      "metadataSource": "wikidata",
+      "metadataId": "Q29468079",
+      "hero": "Vijay Sethupathi",
+      "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Vijay_Sethupathi_at_the_premiere_of_Merry_Christmas_%28cropped%29.jpg/330px-Vijay_Sethupathi_at_the_premiere_of_Merry_Christmas_%28cropped%29.jpg",
+      "cast": [
+        "Vijay Sethupathi",
+        "Mouli",
+        "Archana"
+      ]
+    },
+    {
+      "title": "MCA Nani",
+      "url": "https://www.youtube.com/watch?v=-CXaOIKIeQg",
+      "thumbnail": "https://i.ytimg.com/vi/-CXaOIKIeQg/hqdefault.jpg",
+      "category": "Action",
+      "playlist": "HINDI",
+      "featured": false,
+      "subtitleUrl": "",
+      "metadataCheckedAt": "2026-12-14",
+      "metadataCheckedSource": "tmdb",
       "subtitles": "auto"
     },
     {
@@ -20403,101 +20358,6 @@
       "subtitles": "auto",
       "year": 2022,
       "metadataCheckedAt": "2026-12-13"
-    },
-    {
-      "id": 1797181285348,
-      "tag": "",
-      "url": "https://www.youtube.com/watch?v=hIyM3LVX-Ec",
-      "cast": [
-        "Vijay Antony",
-        "Mahima Nambiar",
-        "Nandita Swetha",
-        "Remya Nambessan"
-      ],
-      "hero": "Vijay Antony",
-      "type": "youtube",
-      "year": 2023,
-      "title": "Raththam (2023)",
-      "category": "Action",
-      "featured": false,
-      "playlist": "HINDI",
-      "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Vijay_Antony_and_Arjun_at_the_%E2%80%98Kolaigaran%E2%80%99_Press_Meet_%28cropped%29.jpg/330px-Vijay_Antony_and_Arjun_at_the_%E2%80%98Kolaigaran%E2%80%99_Press_Meet_%28cropped%29.jpg",
-      "sourceUrl": "https://www.youtube.com/watch?v=hIyM3LVX-Ec",
-      "subtitles": "auto",
-      "thumbnail": "https://upload.wikimedia.org/wikipedia/en/0/0d/Raththam.jpg",
-      "metadataId": "Q122968206",
-      "sourceType": "youtube",
-      "description": "",
-      "subtitleUrl": "",
-      "metadataSource": "wikidata"
-    },
-    {
-      "id": 1797181285348,
-      "tag": "",
-      "url": "https://www.youtube.com/watch?v=8FQK0sZ7SfM",
-      "type": "youtube",
-      "title": "Arya Indian",
-      "category": "Action",
-      "featured": false,
-      "playlist": "HINDI",
-      "sourceUrl": "https://www.youtube.com/watch?v=8FQK0sZ7SfM",
-      "subtitles": "auto",
-      "thumbnail": "https://i.ytimg.com/vi/8FQK0sZ7SfM/hqdefault.jpg",
-      "sourceType": "youtube",
-      "description": "",
-      "subtitleUrl": "",
-      "metadataCheckedAt": "2026-12-13"
-    },
-    {
-      "id": 1797181285349,
-      "tag": "",
-      "url": "https://www.youtube.com/watch?v=9MkVPHi6Nrs",
-      "type": "youtube",
-      "title": "Master Mind Action",
-      "category": "Action",
-      "featured": false,
-      "playlist": "HINDI",
-      "sourceUrl": "https://www.youtube.com/watch?v=9MkVPHi6Nrs",
-      "subtitles": "auto",
-      "thumbnail": "https://i.ytimg.com/vi/9MkVPHi6Nrs/hqdefault.jpg",
-      "sourceType": "youtube",
-      "description": "",
-      "subtitleUrl": "",
-      "metadataCheckedAt": "2026-12-13"
-    },
-    {
-      "id": 1797181285349,
-      "tag": "",
-      "url": "https://www.youtube.com/watch?v=mU5_cGNXXZU",
-      "type": "youtube",
-      "title": "Pogaru Dub",
-      "category": "Action",
-      "featured": false,
-      "playlist": "HINDI",
-      "sourceUrl": "https://www.youtube.com/watch?v=mU5_cGNXXZU",
-      "subtitles": "auto",
-      "thumbnail": "https://i.ytimg.com/vi/mU5_cGNXXZU/hqdefault.jpg",
-      "sourceType": "youtube",
-      "description": "",
-      "subtitleUrl": "",
-      "metadataCheckedAt": "2026-12-13"
-    },
-    {
-      "id": 1797181285351,
-      "tag": "",
-      "url": "https://www.youtube.com/watch?v=HntqNeGjcvQ",
-      "type": "youtube",
-      "title": "Dhruva Action",
-      "category": "Action",
-      "featured": false,
-      "playlist": "HINDI",
-      "sourceUrl": "https://www.youtube.com/watch?v=HntqNeGjcvQ",
-      "subtitles": "auto",
-      "thumbnail": "https://i.ytimg.com/vi/HntqNeGjcvQ/hqdefault.jpg",
-      "sourceType": "youtube",
-      "description": "",
-      "subtitleUrl": "",
-      "metadataCheckedAt": "2026-12-13"
     }
   ],
   "youtubeChannels": [
@@ -20570,6 +20430,11 @@
     "developer": "MG Mods"
   },
   "notifications": [
+    {
+      "title": "New videos on WatanFlix",
+      "body": "4 new videos added: BAGHEERA Indian Action In (2026), Odela Railway Station (2022), Mahesh Babu (2023), and 1 more",
+      "date": "2026-12-14T02:51:16Z"
+    },
     {
       "title": "New videos on WatanFlix",
       "body": "6 new videos added: DJ Action, Seethakaathi (2022), BAGHEERA Indian Action In (2026), and 3 more",
@@ -20800,7 +20665,7 @@
     {
       "name": "Clean with Passion for Now",
       "season": 1,
-      "picture": "https://i.ytimg.com/vi/gwfucgIejRc/hqdefault.jpg",
+      "picture": "https://image.tmdb.org/t/p/w500/6ig2QeFmZuiHi07wpD4OULQiUmx.jpg",
       "episodes": [
         {
           "url": "https://www.youtube.com/watch?v=gwfucgIejRc",
@@ -20897,7 +20762,7 @@
     {
       "name": "Crazy Love",
       "season": 1,
-      "picture": "https://i.ytimg.com/vi/lkJR0G0rlm4/hqdefault.jpg",
+      "picture": "https://image.tmdb.org/t/p/w500/wQmABWWAGsifRGn2nltTJRLEF3Y.jpg",
       "episodes": [
         {
           "url": "https://www.youtube.com/watch?v=lkJR0G0rlm4",
@@ -20994,7 +20859,7 @@
     {
       "name": "Destined With You",
       "season": 1,
-      "picture": "https://i.ytimg.com/vi/HD7Ex065cDw/hqdefault.jpg",
+      "picture": "https://image.tmdb.org/t/p/w500/e21UFBbQStpqSkU4iyWwVJsb8DZ.jpg",
       "episodes": [
         {
           "url": "https://www.youtube.com/watch?v=HD7Ex065cDw",
@@ -21196,7 +21061,7 @@
     {
       "name": "My Love From The Star",
       "season": 1,
-      "picture": "https://i.ytimg.com/vi/iT5xsC7N5FM/hqdefault.jpg",
+      "picture": "https://image.tmdb.org/t/p/w500/q0zmSFniW3ME3nOTuMxzw44fN1R.jpg",
       "episodes": [
         {
           "url": "https://www.youtube.com/watch?v=iT5xsC7N5FM",
@@ -21458,7 +21323,7 @@
     {
       "name": "Rain or Shine",
       "season": 1,
-      "picture": "https://i.ytimg.com/vi/IGYF8ZG_gpI/hqdefault.jpg",
+      "picture": "https://image.tmdb.org/t/p/w500/oy4X6KG3lRY0NuWjtiUAl1SKcM9.jpg",
       "episodes": [
         {
           "url": "https://www.youtube.com/watch?v=IGYF8ZG_gpI",
@@ -21745,7 +21610,7 @@
     {
       "name": "Welcome to Waikiki",
       "season": 1,
-      "picture": "https://i.ytimg.com/vi/3Tg7CgwL9MU/hqdefault.jpg",
+      "picture": "https://image.tmdb.org/t/p/w500/pggzZamoLNTiRgoYz8WVCISMCqv.jpg",
       "episodes": [
         {
           "url": "https://www.youtube.com/watch?v=3Tg7CgwL9MU",
