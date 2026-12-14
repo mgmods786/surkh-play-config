@@ -1704,6 +1704,16 @@ def bot_telegram(config, added, changes, dry_run=False):
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
     seen = set(posted)
     fresh = [v for v in added if _telegram_id(v) and _telegram_id(v) not in seen][:MAX_TELEGRAM_PER_RUN]
+    # One-time test: config flag posts exactly ONE existing movie,
+    # then the flag removes itself after a successful post.
+    test_id = None
+    if config.get("telegramTestPostOnce"):
+        for v in config.get("videos") or []:
+            if isinstance(v, dict) and str(v.get("thumbnail") or "").startswith("https://"):
+                test_id = _telegram_id(v)
+                if all(_telegram_id(x) != test_id for x in fresh):
+                    fresh = [v] + fresh
+                break
     if not fresh:
         return
     if dry_run or not token:
@@ -1714,7 +1724,8 @@ def bot_telegram(config, added, changes, dry_run=False):
         title = _html.escape(str(v.get("title") or "New Movie"))
         year = v.get("year") or ""
         cat = _html.escape(str(v.get("category") or v.get("playlist") or "Movie"))
-        caption = f"🎬 <b>{title}</b>" + (f" ({year})" if year else "") + f"\n📂 {cat}\n▶️ Watch on WatanFlix: {TELEGRAM_APP_LINK}"
+        year_txt = f" ({year})" if year and not title.endswith(f"({year})") else ""
+        caption = f"🎬 <b>{title}</b>{year_txt}\n📂 {cat}\n▶️ Watch on WatanFlix: {TELEGRAM_APP_LINK}"
         photo = str(v.get("thumbnail") or "")
         ok = False
         for method, payload in (("sendPhoto", {"chat_id": TELEGRAM_CHANNEL, "photo": photo, "caption": caption, "parse_mode": "HTML"}) if photo.startswith("https://") else (None, None),
@@ -1732,7 +1743,11 @@ def bot_telegram(config, added, changes, dry_run=False):
                 break
         if ok:
             seen.add(_telegram_id(v))
-            changes.append(f"telegram: posted {v.get('title')!r} to {TELEGRAM_CHANNEL}")
+            if test_id and _telegram_id(v) == test_id:
+                config.pop("telegramTestPostOnce", None)
+                changes.append(f"telegram: TEST posted {v.get('title')!r} to {TELEGRAM_CHANNEL}, flag removed")
+            else:
+                changes.append(f"telegram: posted {v.get('title')!r} to {TELEGRAM_CHANNEL}")
     config["telegramPostedIds"] = sorted(seen)
 
 
