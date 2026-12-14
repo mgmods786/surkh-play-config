@@ -288,3 +288,14 @@ The file is rewritten only when something actually changed.
 Only **new** movies are posted automatically to [@watanflixaf](https://t.me/watanflixaf) — poster, name, year, category and the WatanFlix app link. Old movies are never posted (first run marks the existing catalogue as already posted, and posted IDs are tracked so nothing repeats).
 
 Setup: create a bot with @BotFather, add it as admin to the channel, and add its token as the GitHub secret `TELEGRAM_BOT_TOKEN` (never put the token in the repo or chat).
+
+## Facebook auto-post
+
+One **new/latest** movie is posted automatically to the WatanFlix Facebook Page **5 times a day** (09:00, 12:00, 15:00, 18:00, 21:00 Asia/Kabul) — poster, name, year, category and the download link https://watanflix.pages.dev/. No hashtags. Posted movie IDs are tracked in `config.json` (`facebookPostedIds`) so nothing repeats, max 1 post per run.
+
+Setup: add these GitHub repo secrets (Settings → Secrets and variables → Actions), never put them in the repo or chat:
+
+- `FACEBOOK_PAGE_TOKEN` — Facebook Page access token
+- `FACEBOOK_PAGE_ID` — numeric Facebook Page ID
+
+Without the secrets the Facebook workflow skips safely and posts nothing. Preview locally: `python3 bots/facebook_bot.py --dry-run`

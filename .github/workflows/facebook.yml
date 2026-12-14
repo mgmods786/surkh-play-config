@@ -1,0 +1,56 @@
+name: WatanFlix Facebook Bot
+
+# Posts ONE new/latest movie per run to the WatanFlix Facebook Page
+# (WatanflixOffiicial): poster + name/year/category + download link.
+# No hashtags. Dedupe via facebookPostedIds in config.json.
+#
+# Required GitHub repo secrets (Settings -> Secrets -> Actions):
+#   FACEBOOK_PAGE_TOKEN  Page access token (never put it in chat/code)
+#   FACEBOOK_PAGE_ID     numeric Facebook Page ID
+# Without them the bot skips safely and posts nothing.
+
+on:
+  schedule:
+    # 09:00, 12:00, 15:00, 18:00, 21:00 Asia/Kabul (UTC+4:30)
+    - cron: "30 4 * * *"
+    - cron: "30 7 * * *"
+    - cron: "30 10 * * *"
+    - cron: "30 13 * * *"
+    - cron: "30 16 * * *"
+  workflow_dispatch: {} # manual run from the Actions tab
+
+permissions:
+  contents: write # to commit facebookPostedIds back to config.json
+
+concurrency:
+  group: watanflix-bots # same group as bots.yml: never edit config.json at once
+  cancel-in-progress: false
+
+jobs:
+  facebook:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Post one movie to Facebook Page
+        env:
+          FACEBOOK_PAGE_TOKEN: ${{ secrets.FACEBOOK_PAGE_TOKEN }}
+          FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
+        run: python3 bots/facebook_bot.py
+
+      - name: Commit config.json if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add config.json
+          if git diff --cached --quiet; then
+            echo "config.json unchanged, nothing to commit"
+          else
+            git commit -m "chore(facebook): mark movie as posted"
+            git push
+          fi
