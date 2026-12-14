@@ -1078,11 +1078,15 @@ def parse_drama_episode(title):
     return None
 
 
-def fetch_channel_raw(channel, known_ids):
+def fetch_channel_raw(channel, known_ids, max_pages=MAX_PAGES_PER_CHANNEL):
     """All channel videos (id/title/duration), paginated like the
     movie backfill, no movie filters applied."""
     channel_id = str(channel.get("channelId", "")).strip()
-    page_url = f"https://www.youtube.com/channel/{channel_id}/videos"
+    handle = str(channel.get("handle", "")).strip()
+    if channel_id:
+        page_url = f"https://www.youtube.com/channel/{channel_id}/videos"
+    else:
+        page_url = f"https://www.youtube.com/{handle}/videos"
     html = fetch_bytes(page_url, headers=BROWSER_HEADERS).decode(
         "utf-8", "ignore")
     m = re.search(r"var ytInitialData = (\{.*?\});</script>", html, re.S)
@@ -1110,7 +1114,7 @@ def fetch_channel_raw(channel, known_ids):
     collect(data)
     token = _continuation_token(data)
     pages, known_pages = 1, 0
-    while token and api_key and pages < MAX_PAGES_PER_CHANNEL:
+    while token and api_key and pages < max_pages:
         body = json.dumps({
             "context": {"client": {"clientName": "WEB",
                                    "clientVersion": client_ver,
@@ -1431,6 +1435,241 @@ def bot_korean_drama(config, changes):
     log(f"korean drama: {total} episodes, {len(out)} season(s): " +
         ", ".join(f"{s['name']} S{s['season']} ({len(s['episodes'])})"
                   for s in out[:10]))
+
+
+
+# ------------------------------------------- Pakistan/Turkish/Indian --
+# Official broadcaster channels only. Every drama is its own season
+# card, episodes sorted, new episodes auto-join their own drama on
+# every run. Full episodes only: shorts/promos/teasers/trailers/
+# highlights/best scenes/recaps/OST/clips are rejected by title AND
+# by minimum duration.
+DRAMA_CATEGORIES = [
+    {"playlist": "Pakistan Drama", "field": "pakistanDramaSeasons",
+     "channelsField": "pakistanDramaChannels", "minDuration": 1200,
+     "maxPages": 60,
+     "channels": [
+         {"name": "HUM TV", "handle": "@HUMTV"},
+         {"name": "HAR PAL GEO", "handle": "@HarPalGeoOfficial"},
+         {"name": "ARY Digital HD", "handle": "@ARYDigitalasia"},
+         {"name": "Green TV Entertainment",
+          "handle": "@GreenEntertainmentTV"},
+         {"name": "Express TV", "handle": "@ExpressEntertainment"},
+         {"name": "A Plus Entertainment",
+          "handle": "@aplusentertainmenttv"},
+     ]},
+    {"playlist": "Turkish Drama", "field": "turkishDramaSeasons",
+     "channelsField": "turkishDramaChannels", "minDuration": 1200,
+     "maxPages": 60,
+     "channels": [
+         {"name": "Urdu1", "handle": "@urdu1officialchannel"},
+         {"name": "Arafta Hindi Dub", "handle": "@Arafta-hindidub"},
+     ]},
+    {"playlist": "Pashto Drama", "field": "pashtoDramaSeasons",
+     "channelsField": "pashtoDramaChannels", "minDuration": 1200,
+     "maxPages": 60, "single": True,
+     "channels": [
+         {"name": "HUM PASHTO 1",
+          "channelId": "UCogdh6tiqIiH9rjiM0arEMg"},
+         {"name": "Qarar Production",
+          "channelId": "UCN2HTXa3XHqATG3sCjA-Gsw"},
+     ]},
+    {"playlist": "Indian Drama", "field": "indianDramaSeasons",
+     "channelsField": "indianDramaChannels", "minDuration": 900,
+     "maxPages": 60,
+     "channels": [
+         {"name": "StarPlus", "handle": "@StarPlus"},
+         {"name": "Colors TV", "handle": "@ColorsTV"},
+         {"name": "Zee TV", "handle": "@ZeeTV"},
+         {"name": "Sony SAB",
+          "channelId": "UC6-F5tO8uklgE9Zy8IvbdFw"},
+     ]},
+]
+_DRAMA_BAD = re.compile(
+    r"#shorts|\b(shorts?|promo|teaser|trailer|highlights?|best\s+"
+    r"(moment|scene)s?|recap|ost|song|clip|webisode|sneak\s*peek|"
+    r"behind\s+the\s+scenes|coming\s+soon|announcement|review|"
+    r"explained|part\s*0?[12]\b|mega\s+episode|marathon|"
+    r"full\s+movie|telefilm|members\s+only)\b", re.I)
+_DRAMA_NAME_DROP = re.compile(
+    r"\b(eng(lish)?\s*sub(titles?)?|subtitles?|hindi\s+dubbed|"
+    r"urdu\s+dubbed|turkish\s+drama|latest\s+pakistani\s+drama|"
+    r"new\s+pakistani\s+drama(\s+\d{4})?|pakistani\s+drama|"
+    r"digitally\s+presented\s+by.*|presented\s+by.*|"
+    r"sponsored\s+by.*|ft\..*|feat\..*)\b", re.I)
+
+
+def _clean_drama_name(raw):
+    name = re.sub(r"\[[^\]]*\]|\([^)]*\)", " ", str(raw or ""))
+    name = re.sub(r"#\w+", " ", name)
+    name = _DRAMA_NAME_DROP.sub(" ", name)
+    name = re.sub(r"[^\w\s'&.:-]", " ", name, flags=re.UNICODE)
+    name = re.sub(r"\s+", " ", name).strip(" -–—:|\"'")
+    name = re.sub(r"\b(season|s)\s*\d+\s*$", "", name, flags=re.I)
+    name = name.strip(" -–—:|\"'")
+    if len(name) < 2 or len(name) > 70:
+        return ""
+    if has_non_english_name(name):
+        return ""
+    if re.search(r"\b(episode|ep|promo|teaser|full|streaming|"
+                 r"jiohotstar|hotstar|brands?)\b", name, re.I):
+        return ""
+    if name[0].isdigit():
+        return ""
+    return name.title() if name.isupper() else name
+
+
+def parse_general_drama_episode(title):
+    """(drama name, season, episode) for a full-episode title from an
+    official Pakistan/Turkish/Indian drama channel, else None."""
+    t = str(title or "").strip()
+    if not t or _DRAMA_BAD.search(t):
+        return None
+    if re.search(r"\b(?:episode|ep\.?)\s*[-:]?\s*\d+\s*(?:&|-|to)\s*\d+\b",
+                 t, re.I):
+        return None  # combined episodes
+    season = 1
+    sm = re.search(r"\bseason\s*(\d+)\b|\bs(\d+)\s*(?:episode|ep\.?)\b",
+                   t, re.I)
+    if sm:
+        season = int(sm.group(1) or sm.group(2) or 1)
+    # StarPlus style: "... | Full Ep. 590 | Pandya Store"
+    m = re.search(r"\bfull\s+(?:episode|ep\.?)\s*[-:]?\s*(\d+)\b"
+                   r"\s*(?:\||-|–)\s*([^|]+)$", t, re.I)
+    if m:
+        name = _clean_drama_name(m.group(2))
+        if name:
+            return name, season, int(m.group(1))
+    # SAB style: "Ep 2968 - Full Episode" with name before/after |
+    # General: "Name - Episode 12 ...", "Name | Ep. 110 | ...",
+    # "Name Episode 56 (Subtitles) date | actors | channel"
+    segments = t.split("|")
+    for i, segment in enumerate(segments):
+        seg = segment.strip(" -–—")
+        bare = re.match(r"^(?:full\s+)?(?:episode|ep\.?)\s*[-:]?\s*(\d+)\b",
+                        seg, re.I)
+        if bare and i > 0:
+            name = _clean_drama_name(segments[i - 1])
+            if name:
+                return name, season, int(bare.group(1))
+        m = re.match(
+            r"^(.+?)\s*[-–—:]?\s*(?:last\s+)?(?:full\s+)?"
+            r"(?:episode|ep\.?)\s*[-:]?\s*(\d+)\b", seg, re.I)
+        if not m:
+            # "Name Ep 15" without separator handled above; also
+            # "Name - Ep - 318" (Zee)
+            m = re.match(r"^(.+?)\s*[-–—]\s*(?:episode|ep\.?)\s*"
+                         r"[-:]?\s*(\d+)\b", seg, re.I)
+        if not m:
+            continue
+        name = _clean_drama_name(m.group(1))
+        if name:
+            return name, season, int(m.group(2))
+    return None
+
+
+def bot_drama_category(config, changes, spec):
+    playlist, field = spec["playlist"], spec["field"]
+    channels = config.setdefault(
+        spec["channelsField"], [dict(c) for c in spec["channels"]])
+    have = {(c.get("channelId") or c.get("handle", "").lower())
+            for c in channels if isinstance(c, dict)}
+    for c in spec["channels"]:
+        key = c.get("channelId") or c.get("handle", "").lower()
+        if key not in have:
+            channels.append(dict(c))
+    seasons, known_ids = {}, set()
+    for s in config.get(field) or []:
+        if not isinstance(s, dict):
+            continue
+        key = (str(s.get("name", "")).lower(),
+               int(s.get("season") or 1))
+        eps = {}
+        for e in s.get("episodes") or []:
+            vid = youtube_video_id(e.get("url", ""))
+            if vid:
+                known_ids.add(vid)
+            eps[_episode_number(e, len(eps))] = e
+        seasons[key] = {"name": s.get("name", ""), "season": key[1],
+                        "picture": s.get("picture", ""),
+                        "episodes": eps}
+    before = sum(len(s["episodes"]) for s in seasons.values())
+    for channel in channels:
+        if not isinstance(channel, dict):
+            continue
+        try:
+            # First run backfills deep; later runs only scan the
+            # newest pages, where new episodes appear.
+            pages = spec["maxPages"] if before == 0 else 12
+            items = fetch_channel_raw(channel, known_ids,
+                                      max_pages=pages)
+        except Exception as e:
+            log(f"WARN {playlist}: {channel.get('name')} failed: {e}")
+            continue
+        added = 0
+        for item in items:
+            if (item["duration"] is not None
+                    and item["duration"] < spec["minDuration"]):
+                continue
+            parsed = parse_general_drama_episode(item["title"])
+            if not parsed and spec.get("single") \
+                    and "pashto" in item["title"].lower() \
+                    and (item["duration"] or 0) >= 1800:
+                # Qarar-style single full drama (no episode number):
+                # its own drama card, Episode 1.
+                first = re.split(r"\|\|?", item["title"])[0]
+                nm = _clean_drama_name(first)
+                if nm:
+                    parsed = (nm, 1, 1)
+            if not parsed:
+                continue
+            name, season, episode = parsed
+            if episode <= 0 or episode > 9999:
+                continue
+            key = (name.lower(), season)
+            entry = seasons.setdefault(key, {
+                "name": name, "season": season, "picture": "",
+                "episodes": {}})
+            if episode in entry["episodes"]:
+                continue
+            entry["episodes"][episode] = {
+                "url": "https://www.youtube.com/watch?v="
+                       + item["video_id"],
+                "title": f"Episode {episode}",
+                "episode": episode,
+                "thumbnail": youtube_thumbnail(item["video_id"]),
+            }
+            known_ids.add(item["video_id"])
+            added += 1
+        log(f"{playlist}: {channel.get('name')} +{added} episode(s)")
+    out = []
+    for key in sorted(seasons):
+        s = seasons[key]
+        eps = [s["episodes"][n] for n in sorted(s["episodes"]) if n > 0]
+        if not eps:
+            continue
+        picture = s["picture"] or eps[0].get("thumbnail", "")
+        out.append({"name": s["name"], "season": s["season"],
+                    "picture": picture, "episodes": eps})
+    # Keep the biggest dramas if a category ever floods.
+    if len(out) > 200:
+        out = sorted(out, key=lambda s: -len(s["episodes"]))[:200]
+        out.sort(key=lambda s: (s["name"].lower(), s["season"]))
+    config[field] = out
+    total = sum(len(s["episodes"]) for s in out)
+    if out:
+        images = config.setdefault("playlistImages", {})
+        if isinstance(images, dict) and not images.get(playlist):
+            images[playlist] = out[0]["picture"]
+        cats = config.setdefault("categories", [])
+        if isinstance(cats, list) and playlist not in cats:
+            cats.append(playlist)
+    if total != before:
+        changes.append(f"{playlist.lower()}: {total} episodes in "
+                       f"{len(out)} drama(s)")
+    log(f"{playlist}: {total} episodes, {len(out)} drama(s): " +
+        ", ".join(f"{s['name']} S{s['season']} ({len(s['episodes'])})"
+                  for s in out[:15]))
 
 
 # ----------------------------------------------------------------- bots ---
@@ -1894,6 +2133,9 @@ def main(argv=None):
     if args.metadata_limit > 0:
         bot_metadata(config, changes, args.metadata_limit)  # 6
     bot_korean_drama(config, changes)  # 7 Korean Drama seasons
+    for _spec in DRAMA_CATEGORIES:  # Pakistan / Turkish / Indian
+        if _spec["playlist"].lower() not in _deleted:
+            bot_drama_category(config, changes, _spec)
     if not (_deleted & {"anime", "animation"}):
         bot_season_playlists(config, changes)  # 8 all season playlists
     bot_thumbnails(config, changes)                  # 2
