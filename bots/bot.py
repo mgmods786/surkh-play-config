@@ -989,10 +989,19 @@ KOREAN_DRAMA_CHANNELS = [
      "channelId": "UCSZSqj-HrTxRKrj-lNkVWcw"},
     {"name": "F Now Officials", "handle": "@fnowofficials",
      "channelId": "UCYFIQNsPhE2v2HtuKd4VyuQ"},
+    {"name": "Korean Drama World", "handle": "@KoreanDramaWorld-b5k",
+     "channelId": "UCR4yxnIoyD8b5YRvKP1phcA"},
+    {"name": "Korean Web Drama", "handle": "@KoreanWebDrama",
+     "channelId": "UCBPS7qaQi0Qq_3RPYTTf0YA"},
+    {"name": "KahaniVerse", "handle": "@KahaniVerse-g8i",
+     "channelId": "UC1EIdVXSjmoaYZuifze_5KA"},
+    {"name": "KdramaCove", "handle": "@KdramaCove1",
+     "channelId": "UCI4NL9PK6YttxQtMc9lHtKQ"},
 ]
 _EP_BAD = re.compile(
     r"#shorts|\b(shorts?|trailer|teaser|review|ost|behind|moments?|"
-    r"funny|clip|scene|song|promo|announcement|coming soon|live stream)\b",
+    r"funny|clip|scene|song|promo|announcement|coming soon|live stream|"
+    r"explained|explanation|recap|chinese|novel|audiobook)\b",
     re.I)
 _EP_RE = re.compile(
     r"^(.+?)\s+(?:season\s*(\d+)\s*)?(?:episode|ep\.?)\s*[-:]?\s*(\d+)\b",
@@ -1008,12 +1017,15 @@ def parse_drama_episode(title):
         return None
     if not re.search(r"\b(hindi|urdu)\b", t, re.I):
         return None
+    if re.search(r"\b(?:episode|ep\.?)\s*\d+\s*(?:&|-|to)\s*\d+\b", t, re.I):
+        return None  # combined episodes are not a single full episode
     for segment in t.split("|"):
         seg = re.sub(r"#\w+", " ", segment).strip(" -–—")
         m = _EP_RE.match(seg) or _SXE_RE.match(seg)
         if not m:
             continue
-        name = m.group(1).strip(" -–—:\"'")
+        name = re.sub(r"[^\w\s'&.:-]", " ", m.group(1), flags=re.UNICODE)
+        name = re.sub(r"\s+", " ", name).strip(" -–—:\"'")
         name = re.sub(r"\b(new|latest)\s+(chinese|korean)\s+drama\b", "",
                       name, flags=re.I).strip(" -–—")
         if len(name) < 2 or has_non_english_name(name):
@@ -1123,6 +1135,10 @@ def bot_korean_drama(config, changes):
     poster, else first episode thumbnail)."""
     channels = config.setdefault("koreanDramaChannels",
                                  [dict(c) for c in KOREAN_DRAMA_CHANNELS])
+    have = {c.get("channelId") for c in channels if isinstance(c, dict)}
+    for c in KOREAN_DRAMA_CHANNELS:
+        if c["channelId"] not in have:
+            channels.append(dict(c))
     seasons = {}
     known_ids = set()
     for s in config.get("koreanDramaSeasons") or []:
