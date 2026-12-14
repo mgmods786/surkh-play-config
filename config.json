@@ -10,26 +10,29 @@
   "supabaseAnonKey": "sb_publishable_pertcz2hPTxYURwIp5dBvw_dj6pk0NI",
   "videos": [
     {
-      "title": "Chandi",
-      "url": "https://www.youtube.com/watch?v=ZKYQhq5XK_g",
-      "thumbnail": "https://i.ytimg.com/vi/ZKYQhq5XK_g/hqdefault.jpg",
-      "category": "Action",
+      "title": "Seethakaathi (2018)",
+      "url": "https://www.youtube.com/watch?v=L7Z33XZbz4A",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/en/4/47/Seethakaathi_poster.jpg",
+      "category": "Comedy",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
-      "metadataSource": "tmdb",
-      "metadataId": "1172064",
-      "hero": "Rani Chatterjee",
-      "heroImage": "https://image.tmdb.org/t/p/w185/3tdqho1XLAVq2OQl2fJRHaR1Evt.jpg",
+      "year": 2018,
+      "metadataSource": "wikidata",
+      "metadataId": "Q29468079",
+      "hero": "Vijay Sethupathi",
+      "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Vijay_Sethupathi_at_the_premiere_of_Merry_Christmas_%28cropped%29.jpg/330px-Vijay_Sethupathi_at_the_premiere_of_Merry_Christmas_%28cropped%29.jpg",
       "cast": [
-        "Rani Chatterjee"
+        "Vijay Sethupathi",
+        "Mouli",
+        "Archana"
       ],
       "subtitles": "auto"
     },
     {
       "title": "BAGHEERA Indian Action In (2026)",
-      "url": "https://www.youtube.com/watch?v=vzCL4naM9Xg",
-      "thumbnail": "https://i.ytimg.com/vi/vzCL4naM9Xg/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=f0xvXnFPtHY",
+      "thumbnail": "https://i.ytimg.com/vi/f0xvXnFPtHY/hqdefault.jpg",
       "category": "Action",
       "playlist": "HINDI",
       "featured": false,
@@ -41,7 +44,7 @@
     },
     {
       "title": "Odela Railway Station (2022)",
-      "url": "https://www.youtube.com/watch?v=N1LSgJ3DCxI",
+      "url": "https://www.youtube.com/watch?v=C3JR24c0liw",
       "thumbnail": "https://image.tmdb.org/t/p/w500/3gjt6oKDHccysnj30dj5nik8wem.jpg",
       "category": "Action",
       "playlist": "HINDI",
@@ -62,21 +65,21 @@
       "subtitles": "auto"
     },
     {
-      "title": "Mahesh Babu (2023)",
-      "url": "https://www.youtube.com/watch?v=khUQ0DaV_vc",
-      "thumbnail": "https://i.ytimg.com/vi/khUQ0DaV_vc/hqdefault.jpg",
+      "title": "Mahesh Babu (2024)",
+      "url": "https://www.youtube.com/watch?v=UIQAAhMHG3c",
+      "thumbnail": "https://i.ytimg.com/vi/UIQAAhMHG3c/hqdefault.jpg",
       "category": "Action",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
-      "year": 2023,
+      "year": 2024,
       "metadataCheckedAt": "2026-12-14",
       "metadataCheckedSource": "wikidata",
       "subtitles": "auto"
     },
     {
       "title": "Upendra (1999)",
-      "url": "https://www.youtube.com/watch?v=VFTntoqY3vM",
+      "url": "https://www.youtube.com/watch?v=yac16NRj2CE",
       "thumbnail": "https://image.tmdb.org/t/p/w500/1ZINEcYPJp8XOlsw2emyFuKgEOb.jpg",
       "category": "Thriller",
       "playlist": "HINDI",
@@ -93,6 +96,23 @@
         "Prema",
         "Raveena Tandon",
         "Arun Govil"
+      ],
+      "subtitles": "auto"
+    },
+    {
+      "title": "Chandi",
+      "url": "https://www.youtube.com/watch?v=ZKYQhq5XK_g",
+      "thumbnail": "https://i.ytimg.com/vi/ZKYQhq5XK_g/hqdefault.jpg",
+      "category": "Action",
+      "playlist": "HINDI",
+      "featured": false,
+      "subtitleUrl": "",
+      "metadataSource": "tmdb",
+      "metadataId": "1172064",
+      "hero": "Rani Chatterjee",
+      "heroImage": "https://image.tmdb.org/t/p/w185/3tdqho1XLAVq2OQl2fJRHaR1Evt.jpg",
+      "cast": [
+        "Rani Chatterjee"
       ],
       "subtitles": "auto"
     },
@@ -119,17 +139,27 @@
       "subtitles": "auto"
     },
     {
-      "title": "Arya Indian (2025)",
+      "title": "Arya (2025)",
       "url": "https://www.youtube.com/watch?v=hYpvfIK5-RY",
       "thumbnail": "https://i.ytimg.com/vi/hYpvfIK5-RY/hqdefault.jpg",
-      "category": "Action",
+      "category": "Drama",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "year": 2025,
-      "metadataCheckedAt": "2026-12-14",
       "subtitles": "auto",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "1746843",
+      "hero": "Sayani Gupta",
+      "heroImage": "https://image.tmdb.org/t/p/w185/ZswP4g0UHDYvZLI2HlWzEcbvEN.jpg",
+      "cast": [
+        "Sayani Gupta",
+        "Ross Butler",
+        "Marc Evan Jackson",
+        "Adi Roy",
+        "Kyra Leroux"
+      ]
     },
     {
       "title": "Indian 2: Zero Tolerance (2024)",
@@ -1272,16 +1302,27 @@
       "metadataCheckedSource": "tmdb"
     },
     {
-      "title": "BIMBISARA Action",
+      "title": "Bimbisara (2022)",
       "url": "https://www.youtube.com/watch?v=cx2D_v3br1w",
-      "thumbnail": "https://i.ytimg.com/vi/cx2D_v3br1w/hqdefault.jpg",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/imy0RTW2xGZNF0SCY3jf672VQmP.jpg",
       "category": "Action",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "891445",
+      "year": 2022,
+      "hero": "Nandamuri Kalyanram",
+      "heroImage": "https://image.tmdb.org/t/p/w185/awI6PFXlXu59xHEYKONSr0v0SHZ.jpg",
+      "cast": [
+        "Nandamuri Kalyanram",
+        "Sridevi",
+        "Vivan Bhatena",
+        "Ayyappa P. Sharma",
+        "Prakash Raj"
+      ]
     },
     {
       "title": "Officer Karthi",
@@ -1296,28 +1337,50 @@
       "metadataCheckedSource": "tmdb"
     },
     {
-      "title": "Bhairavam Action",
+      "title": "Bhairavam (2025)",
       "url": "https://www.youtube.com/watch?v=CNa9yHf7fQg",
-      "thumbnail": "https://i.ytimg.com/vi/CNa9yHf7fQg/hqdefault.jpg",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dT4zhRKIgRLcoSOWbxsA6vMWLxx.jpg",
       "category": "Action",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "1388451",
+      "year": 2025,
+      "hero": "Bellamkonda Srinivas",
+      "heroImage": "https://image.tmdb.org/t/p/w185/8EiUDObdAq4txMfaGVsev28Ss7y.jpg",
+      "cast": [
+        "Bellamkonda Srinivas",
+        "Manchu Manoj",
+        "Aditi Shankar",
+        "Jayasudha",
+        "Nara Rohith"
+      ]
     },
     {
-      "title": "Maaman Action",
+      "title": "Maaman (2025)",
       "url": "https://www.youtube.com/watch?v=gznO1UcTV4w",
-      "thumbnail": "https://i.ytimg.com/vi/gznO1UcTV4w/hqdefault.jpg",
-      "category": "Action",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ewKKzF4bJyICBYWzuf5uDtmNFBu.jpg",
+      "category": "Family",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "1403039",
+      "year": 2025,
+      "hero": "Soori",
+      "heroImage": "https://image.tmdb.org/t/p/w185/AncGjHZaaNcpEu6JosiV25IwSSg.jpg",
+      "cast": [
+        "Soori",
+        "Aishwarya Lekshmi",
+        "Swasika",
+        "Rajkiran",
+        "Balasaravanan"
+      ]
     },
     {
       "title": "45 (2026)",
@@ -1573,16 +1636,27 @@
       "metadataCheckedSource": "wikidata"
     },
     {
-      "title": "Darshan's ROBERRT",
+      "title": "Roberrt (2021)",
       "url": "https://www.youtube.com/watch?v=mVmwrOvZqSo",
-      "thumbnail": "https://i.ytimg.com/vi/mVmwrOvZqSo/hqdefault.jpg",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gBCkf1rk9KyJt9o6wC866BM6WWi.jpg",
       "category": "Action",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "673779",
+      "year": 2021,
+      "hero": "Darshan Thoogudeepa Srinivas",
+      "heroImage": "https://image.tmdb.org/t/p/w185/9kfjzl9jFDEU4ZE0KJfrZVg6mFC.jpg",
+      "cast": [
+        "Darshan Thoogudeepa Srinivas",
+        "Jagapati Babu",
+        "Vinod Prabhakar",
+        "P. Ravi Shankar",
+        "Devaraj"
+      ]
     },
     {
       "title": "Tatsar",
@@ -1893,17 +1967,23 @@
       "metadataCheckedSource": "tmdb"
     },
     {
-      "title": "Vishnu Vishal's FIR (2026)",
+      "title": "Maheep Singh: FIR (2026)",
       "url": "https://www.youtube.com/watch?v=qXp_5fXvPh0",
-      "thumbnail": "https://i.ytimg.com/vi/qXp_5fXvPh0/hqdefault.jpg",
-      "category": "Action",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/g0z4ApJv1E4JzcY7uFZlw9TrlCN.jpg",
+      "category": "Comedy",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "year": 2026,
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "1777209",
+      "hero": "Maheep Singh",
+      "heroImage": "https://image.tmdb.org/t/p/w185/80MN0Zs5FeviYDnII4Yao9hUIDP.jpg",
+      "cast": [
+        "Maheep Singh"
+      ]
     },
     {
       "title": "Bihari Chief Minister Mahesh Babu (2026)",
@@ -3358,16 +3438,27 @@
       ]
     },
     {
-      "title": "Sivakartikeyan's DON",
+      "title": "Don (2006)",
       "url": "https://www.youtube.com/watch?v=3QhyOXEEli8",
-      "thumbnail": "https://i.ytimg.com/vi/3QhyOXEEli8/hqdefault.jpg",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/1d52h7aDRlc5IPUFno24XPNT6hA.jpg",
       "category": "Action",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "17501",
+      "year": 2006,
+      "hero": "Shah Rukh Khan",
+      "heroImage": "https://image.tmdb.org/t/p/w185/tKeQhSyXyzlzxNtxFq24iIvzXrC.jpg",
+      "cast": [
+        "Shah Rukh Khan",
+        "Priyanka Chopra Jonas",
+        "Arjun Rampal",
+        "Boman Irani",
+        "Om Puri"
+      ]
     },
     {
       "title": "Missing (2018)",
@@ -3427,17 +3518,27 @@
       "metadataCheckedSource": "tmdb"
     },
     {
-      "title": "Dhurandhar Action (2025)",
+      "title": "Dhurandhar (2025)",
       "url": "https://www.youtube.com/watch?v=-EXhCffK8qA",
-      "thumbnail": "https://i.ytimg.com/vi/-EXhCffK8qA/hqdefault.jpg",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8FHOtUpNIk5ZPEay2N2EY5lrxkv.jpg",
       "category": "Action",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "year": 2025,
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "1291608",
+      "hero": "Ranveer Singh",
+      "heroImage": "https://image.tmdb.org/t/p/w185/sRiwLmhduFghJo8U2coUafnDD4C.jpg",
+      "cast": [
+        "Ranveer Singh",
+        "Akshaye Khanna",
+        "R. Madhavan",
+        "Arjun Rampal",
+        "Sanjay Dutt"
+      ]
     },
     {
       "title": "'Bhaukal Mandala'",
@@ -3523,29 +3624,50 @@
       "metadataCheckedSource": "tmdb"
     },
     {
-      "title": "Sudheer Babu's HAROM HARA",
+      "title": "Harom Hara (2024)",
       "url": "https://www.youtube.com/watch?v=THANnz0Bkoo",
-      "thumbnail": "https://i.ytimg.com/vi/THANnz0Bkoo/hqdefault.jpg",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/f023tEDQ1eOqPMrVO1vjOVj358f.jpg",
       "category": "Action",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "1040718",
+      "year": 2024,
+      "hero": "Sudheer Babu",
+      "heroImage": "https://image.tmdb.org/t/p/w185/y6e3q1EiYZz8eJTkBzOCoHVfLvC.jpg",
+      "cast": [
+        "Sudheer Babu",
+        "Sunil Varma",
+        "Malvika Sharma",
+        "Akshara Gowda",
+        "Jayaprakash"
+      ]
     },
     {
-      "title": "Vijay Sethupathi's SINDHUBAADH (2025)",
+      "title": "Sindhubaadh (2019)",
       "url": "https://www.youtube.com/watch?v=aRdO-MkKquk",
-      "thumbnail": "https://i.ytimg.com/vi/aRdO-MkKquk/hqdefault.jpg",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/efTeAJefK3cdBrstAGfbKG4h8k5.jpg",
       "category": "Action",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
-      "year": 2025,
+      "year": 2019,
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "576988",
+      "hero": "Vijay Sethupathi",
+      "heroImage": "https://image.tmdb.org/t/p/w185/a3HWdfCAbplrvoMNEJCjnkbqqOo.jpg",
+      "cast": [
+        "Vijay Sethupathi",
+        "Anjali",
+        "Vivek Prasanna",
+        "Linga",
+        "Surya Sethupathi"
+      ]
     },
     {
       "title": "ROCKY RATNA",
@@ -3630,16 +3752,27 @@
       "metadataCheckedSource": "tmdb"
     },
     {
-      "title": "Secret Agent Thriller",
+      "title": "Secret Agent (1936)",
       "url": "https://www.youtube.com/watch?v=AcKOm6WrZKQ",
-      "thumbnail": "https://i.ytimg.com/vi/AcKOm6WrZKQ/hqdefault.jpg",
-      "category": "Thriller",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/vHfEuqttHs2fXLGgkSxC5nh7AHz.jpg",
+      "category": "Crime",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "2761",
+      "year": 1936,
+      "hero": "John Gielgud",
+      "heroImage": "https://image.tmdb.org/t/p/w185/rSyG2ypOnMVOuGtDJMYt5VV1bMr.jpg",
+      "cast": [
+        "John Gielgud",
+        "Peter Lorre",
+        "Madeleine Carroll",
+        "Robert Young",
+        "Percy Marmont"
+      ]
     },
     {
       "title": "Jamai No.1 Romantic",
@@ -3666,28 +3799,50 @@
       "metadataCheckedSource": "tmdb"
     },
     {
-      "title": "Prabhudeva's Action Thriller",
+      "title": "Action (1980)",
       "url": "https://www.youtube.com/watch?v=9mqX7rpRBGo",
-      "thumbnail": "https://i.ytimg.com/vi/9mqX7rpRBGo/hqdefault.jpg",
-      "category": "Thriller",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nVAsvxV2FcWTOLClnfjqS92bYoy.jpg",
+      "category": "Drama",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "137599",
+      "year": 1980,
+      "hero": "Luc Merenda",
+      "heroImage": "https://image.tmdb.org/t/p/w185/9i9moFaHJlDzlUjhUH67f091ZWt.jpg",
+      "cast": [
+        "Luc Merenda",
+        "Adriana Asti",
+        "Susanna Javicoli",
+        "Paola Senatore",
+        "Alberto Lupo"
+      ]
     },
     {
-      "title": "Badava Rascal Action",
+      "title": "Badava Rascal (2021)",
       "url": "https://www.youtube.com/watch?v=acc9XRmmuys",
-      "thumbnail": "https://i.ytimg.com/vi/acc9XRmmuys/hqdefault.jpg",
-      "category": "Action",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dzupoaiww3vkobMF8d74aOHeYEE.jpg",
+      "category": "Comedy",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "676223",
+      "year": 2021,
+      "hero": "Dhananjay",
+      "heroImage": "https://image.tmdb.org/t/p/w185/iP416IUdOjeFSVLWKiYoGBvY2Fu.jpg",
+      "cast": [
+        "Dhananjay",
+        "Amrutha Iyengar",
+        "Nagabhushana N S",
+        "Poornachandra Mysuru",
+        "Rangayana Raghu"
+      ]
     },
     {
       "title": "Meenakshi Horror Thriller",
@@ -4214,28 +4369,6 @@
         "Prakash Raj",
         "Tabu"
       ]
-    },
-    {
-      "title": "Roberrt (2021)",
-      "url": "https://www.youtube.com/watch?v=4y6t3HSUoqs",
-      "thumbnail": "https://image.tmdb.org/t/p/w500/gBCkf1rk9KyJt9o6wC866BM6WWi.jpg",
-      "category": "Action",
-      "playlist": "HINDI",
-      "featured": false,
-      "subtitleUrl": "",
-      "subtitles": "auto",
-      "metadataSource": "tmdb",
-      "metadataId": "673779",
-      "year": 2021,
-      "hero": "Darshan Thoogudeepa Srinivas",
-      "cast": [
-        "Darshan Thoogudeepa Srinivas",
-        "Jagapati Babu",
-        "Vinod Prabhakar",
-        "P. Ravi Shankar",
-        "Devaraj"
-      ],
-      "heroImage": "https://image.tmdb.org/t/p/w185/9kfjzl9jFDEU4ZE0KJfrZVg6mFC.jpg"
     },
     {
       "title": "Shourya (2016)",
@@ -5131,16 +5264,27 @@
       "metadataCheckedSource": "tmdb"
     },
     {
-      "title": "The Breaking News Action",
+      "title": "The Breaking News (2026)",
       "url": "https://www.youtube.com/watch?v=PjRo8esQHe0",
       "thumbnail": "https://i.ytimg.com/vi/PjRo8esQHe0/hqdefault.jpg",
-      "category": "Action",
+      "category": "Thriller",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "1848093",
+      "year": 2026,
+      "hero": "Murali Mohan",
+      "heroImage": "https://image.tmdb.org/t/p/w185/otex9PxT1wXvvR4ATVG5lZH5UDV.jpg",
+      "cast": [
+        "Murali Mohan",
+        "Ananya Nagalla",
+        "Sonia Naidu",
+        "Ravi Prakash",
+        "Prem Krishna"
+      ]
     },
     {
       "title": "Mental Aashiq",
@@ -5264,16 +5408,27 @@
       "metadataCheckedSource": "tmdb"
     },
     {
-      "title": "Yodha Indian",
+      "title": "Yodha (2024)",
       "url": "https://www.youtube.com/watch?v=XR3IzyORTp4",
-      "thumbnail": "https://i.ytimg.com/vi/XR3IzyORTp4/hqdefault.jpg",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ZbqGdBVXGkBXlXOvYnsK86SgSW.jpg",
       "category": "Action",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "899718",
+      "year": 2024,
+      "hero": "Sidharth Malhotra",
+      "heroImage": "https://image.tmdb.org/t/p/w185/uFFPFah8J17qYkc6xBq75RIkDmN.jpg",
+      "cast": [
+        "Sidharth Malhotra",
+        "Raashii Khanna",
+        "Disha Patani",
+        "Sunny Hinduja",
+        "Tanuj Virwani"
+      ]
     },
     {
       "title": "Desh Ka Rakshak Action Dub (2024)",
@@ -5340,17 +5495,27 @@
       "metadataCheckedSource": "tmdb"
     },
     {
-      "title": "Pagal Premi Action (2024)",
+      "title": "Pagal Premi (2007)",
       "url": "https://www.youtube.com/watch?v=nPCwIiwwmlA",
-      "thumbnail": "https://i.ytimg.com/vi/nPCwIiwwmlA/hqdefault.jpg",
-      "category": "Action",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/d58siLCbsV33m78UorSqhZHDGD9.jpg",
+      "category": "Romance",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
-      "year": 2024,
+      "year": 2007,
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "476978",
+      "hero": "Ritwick Chakraborty",
+      "heroImage": "https://image.tmdb.org/t/p/w185/dLF3tHNCmBpDO5aUkLDRJkL5vqI.jpg",
+      "cast": [
+        "Ritwick Chakraborty",
+        "Yash Dasgupta",
+        "Rajesh Sharma",
+        "Arpita Mukherjee",
+        "Chaitali Dutta Barman"
+      ]
     },
     {
       "title": "Choron Ka Raja Indian (2024)",
@@ -5998,34 +6163,32 @@
       "metadataCheckedSource": "tmdb"
     },
     {
-      "title": "Bachchan Indian (2022)",
+      "title": "Bachchhan Paandey (2022)",
       "url": "https://www.youtube.com/watch?v=Ih_WsTZwqfA",
-      "thumbnail": "https://i.ytimg.com/vi/Ih_WsTZwqfA/hqdefault.jpg",
-      "category": "Action",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/nuUtbT376pIhgTxJuEVGFx9sBvz.jpg",
+      "category": "Comedy",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "year": 2022,
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "715765",
+      "hero": "Akshay Kumar",
+      "heroImage": "https://image.tmdb.org/t/p/w185/sR8nASRtTpiwXqkFHjG2jdRBZ7a.jpg",
+      "cast": [
+        "Akshay Kumar",
+        "Kriti Sanon",
+        "Jacqueline Fernandez",
+        "Arshad Warsi",
+        "Pankaj Tripathi"
+      ]
     },
     {
       "title": "Bellamkonda Sreenivas and Kajal Aggarwal's Warrior Vijay in",
       "url": "https://www.youtube.com/watch?v=--W-6F98wc0",
       "thumbnail": "https://i.ytimg.com/vi/--W-6F98wc0/hqdefault.jpg",
-      "category": "Action",
-      "playlist": "HINDI",
-      "featured": false,
-      "subtitleUrl": "",
-      "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
-    },
-    {
-      "title": "Master Mind Action",
-      "url": "https://www.youtube.com/watch?v=9MkVPHi6Nrs",
-      "thumbnail": "https://i.ytimg.com/vi/9MkVPHi6Nrs/hqdefault.jpg",
       "category": "Action",
       "playlist": "HINDI",
       "featured": false,
@@ -6132,16 +6295,27 @@
       "metadataCheckedSource": "tmdb"
     },
     {
-      "title": "Fauji Indian",
+      "title": "Fauji (1995)",
       "url": "https://www.youtube.com/watch?v=G5s3yK2cbhg",
-      "thumbnail": "https://i.ytimg.com/vi/G5s3yK2cbhg/hqdefault.jpg",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/otYJL1su9ZKyQrbdVlp9QVp0nft.jpg",
       "category": "Action",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "504389",
+      "year": 1995,
+      "hero": "Dharmendra",
+      "heroImage": "https://image.tmdb.org/t/p/w185/aagrv7LIDWq0GxZelUPqubCg7sH.jpg",
+      "cast": [
+        "Dharmendra",
+        "Raj Babbar",
+        "Farha Naaz",
+        "Kiran Kumar",
+        "Raza Murad"
+      ]
     },
     {
       "title": "Santhanam Indian (2021)",
@@ -6157,16 +6331,27 @@
       "metadataCheckedSource": "tmdb"
     },
     {
-      "title": "Black Money Indian",
+      "title": "Black Money (2015)",
       "url": "https://www.youtube.com/watch?v=iqUiPiH-MzE",
-      "thumbnail": "https://i.ytimg.com/vi/iqUiPiH-MzE/hqdefault.jpg",
-      "category": "Action",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9gYhyrZICsJxlXCcxZGrj3mLlZL.jpg",
+      "category": "Crime",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "537283",
+      "year": 2015,
+      "hero": "Symon Sadik",
+      "heroImage": "https://image.tmdb.org/t/p/w185/cfqhC0UjWPFvSQgmslsXAHfTEi9.jpg",
+      "cast": [
+        "Symon Sadik",
+        "Mousumi Hamid",
+        "Sadek Bachchu",
+        "Misha Sawdagor",
+        "Masum Parvez Rubel"
+      ]
     },
     {
       "title": "Junglee Aashiq",
@@ -6227,16 +6412,27 @@
       "metadataCheckedSource": "tmdb"
     },
     {
-      "title": "Enemmy Indian",
+      "title": "Enemmy (2013)",
       "url": "https://www.youtube.com/watch?v=-XnYBYTm74A",
-      "thumbnail": "https://i.ytimg.com/vi/-XnYBYTm74A/hqdefault.jpg",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/9RJ80byc1dABjiGZgo4BPwp2KrP.jpg",
       "category": "Action",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "253709",
+      "year": 2013,
+      "hero": "Suniel Shetty",
+      "heroImage": "https://image.tmdb.org/t/p/w185/7N2gTXit5GMfgUhkZ3QsjTnoMH6.jpg",
+      "cast": [
+        "Suniel Shetty",
+        "Mithun Chakraborty",
+        "Kay Kay Menon",
+        "Johny Lever",
+        "Zakhir Hussain"
+      ]
     },
     {
       "title": "Gangster 2",
@@ -6287,16 +6483,27 @@
       "metadataCheckedSource": "tmdb"
     },
     {
-      "title": "Shakti Indian",
+      "title": "Shakti (1982)",
       "url": "https://www.youtube.com/watch?v=Y8c4hSGDmSo",
-      "thumbnail": "https://i.ytimg.com/vi/Y8c4hSGDmSo/hqdefault.jpg",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/2Gz21c2XNYIOWty9JaFMc3h825E.jpg",
       "category": "Action",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "159487",
+      "year": 1982,
+      "hero": "Dilip Kumar",
+      "heroImage": "https://image.tmdb.org/t/p/w185/4qnST3lxsD0kPHCbxfDgmcBDSuC.jpg",
+      "cast": [
+        "Dilip Kumar",
+        "Amitabh Bachchan",
+        "Rakhee Gulzar",
+        "Smita Patil",
+        "Kulbhushan Kharbanda"
+      ]
     },
     {
       "title": "Talwaar 2 Indian",
@@ -6393,28 +6600,27 @@
       "metadataCheckedSource": "tmdb"
     },
     {
-      "title": "Pogaru Dub",
-      "url": "https://www.youtube.com/watch?v=mU5_cGNXXZU",
-      "thumbnail": "https://i.ytimg.com/vi/mU5_cGNXXZU/hqdefault.jpg",
-      "category": "Action",
-      "playlist": "HINDI",
-      "featured": false,
-      "subtitleUrl": "",
-      "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
-    },
-    {
-      "title": "Alag Indian",
+      "title": "Alag (2006)",
       "url": "https://www.youtube.com/watch?v=l-peSx901gY",
-      "thumbnail": "https://i.ytimg.com/vi/l-peSx901gY/hqdefault.jpg",
-      "category": "Action",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/kmrla9Y9mCr3O4gMkZ0GzT3EgLZ.jpg",
+      "category": "Sci-Fi",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "53590",
+      "year": 2006,
+      "hero": "Akshay Kapoor",
+      "heroImage": "https://image.tmdb.org/t/p/w185/nmwpij9YpZzJWA9GikIYTTo6z0I.jpg",
+      "cast": [
+        "Akshay Kapoor",
+        "Dia Mirza",
+        "Yatin Karyekar",
+        "Jayant Kripalani",
+        "Mukesh Tiwari"
+      ]
     },
     {
       "title": "Evil Indian",
@@ -6453,16 +6659,27 @@
       "metadataCheckedSource": "tmdb"
     },
     {
-      "title": "Takkar Indian",
+      "title": "Takkar (2023)",
       "url": "https://www.youtube.com/watch?v=AUE-MckhRaw",
-      "thumbnail": "https://i.ytimg.com/vi/AUE-MckhRaw/hqdefault.jpg",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jEnH2OP8ram32kTaeShZGgkd6zP.jpg",
       "category": "Action",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "657731",
+      "year": 2023,
+      "hero": "Siddharth",
+      "heroImage": "https://image.tmdb.org/t/p/w185/9XrTuJp9lnB1rsBPzTaoXdp1ig8.jpg",
+      "cast": [
+        "Siddharth",
+        "Divyansha Kaushik",
+        "Abhimanyu Singh",
+        "Yogi Babu",
+        "Munishkanth"
+      ]
     },
     {
       "title": "Jung The War Indian",
@@ -6477,40 +6694,73 @@
       "metadataCheckedSource": "tmdb"
     },
     {
-      "title": "Boxer Action",
+      "title": "Boxer (2015)",
       "url": "https://www.youtube.com/watch?v=fu5488kggYs",
-      "thumbnail": "https://i.ytimg.com/vi/fu5488kggYs/hqdefault.jpg",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/jIyaQjAhbQ0KlV6DGbeq0U06ZJ0.jpg",
       "category": "Action",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "403322",
+      "year": 2015,
+      "hero": "Dhananjay",
+      "heroImage": "https://image.tmdb.org/t/p/w185/iP416IUdOjeFSVLWKiYoGBvY2Fu.jpg",
+      "cast": [
+        "Dhananjay",
+        "Kruthika Jayakumar",
+        "Rangayana Raghu",
+        "Charandeep",
+        "Sumithra"
+      ]
     },
     {
-      "title": "Baazigar Indian",
+      "title": "Baazigar (1993)",
       "url": "https://www.youtube.com/watch?v=Cv9ymchVZU4",
-      "thumbnail": "https://i.ytimg.com/vi/Cv9ymchVZU4/hqdefault.jpg",
-      "category": "Action",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/ndQQ2bTV0JLSRxUBchE4eD3qhDb.jpg",
+      "category": "Crime",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "19657",
+      "year": 1993,
+      "hero": "Shah Rukh Khan",
+      "heroImage": "https://image.tmdb.org/t/p/w185/tKeQhSyXyzlzxNtxFq24iIvzXrC.jpg",
+      "cast": [
+        "Shah Rukh Khan",
+        "Kajol",
+        "Shilpa Shetty Kundra",
+        "Rakhee Gulzar",
+        "Dalip Tahil"
+      ]
     },
     {
-      "title": "Attack Indian",
+      "title": "Attack (2022)",
       "url": "https://www.youtube.com/watch?v=fDjyEwWfPQg",
-      "thumbnail": "https://i.ytimg.com/vi/fDjyEwWfPQg/hqdefault.jpg",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/A9FjibQFfkPVrfQcM3dlY6fkYpJ.jpg",
       "category": "Action",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "799155",
+      "year": 2022,
+      "hero": "John Abraham",
+      "heroImage": "https://image.tmdb.org/t/p/w185/zrT0TBw2U4J1gmsAo2cvhaDVFML.jpg",
+      "cast": [
+        "John Abraham",
+        "Serena Walia",
+        "Rakul Preet Singh",
+        "Prakash Raj",
+        "Ratna Pathak Shah"
+      ]
     },
     {
       "title": "Ahenkaar Indian",
@@ -6525,16 +6775,27 @@
       "metadataCheckedSource": "tmdb"
     },
     {
-      "title": "Avtaar Indian",
+      "title": "Avtaar (1983)",
       "url": "https://www.youtube.com/watch?v=2LkbHwLl5vk",
-      "thumbnail": "https://i.ytimg.com/vi/2LkbHwLl5vk/hqdefault.jpg",
-      "category": "Action",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/czNlKKQywcyr8pzus90K4vp66w9.jpg",
+      "category": "Drama",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "258677",
+      "year": 1983,
+      "hero": "Rajesh Khanna",
+      "heroImage": "https://image.tmdb.org/t/p/w185/e32HlV5NRNKeEh654OKgMQJfU2r.jpg",
+      "cast": [
+        "Rajesh Khanna",
+        "Shabana Azmi",
+        "A.K. Hangal",
+        "Gulshan Grover",
+        "Sachin Pilgaonkar"
+      ]
     },
     {
       "title": "Hakeekat Indian",
@@ -6549,16 +6810,27 @@
       "metadataCheckedSource": "tmdb"
     },
     {
-      "title": "Darr Indian",
+      "title": "Darr (1993)",
       "url": "https://www.youtube.com/watch?v=QhcoKr66KKg",
-      "thumbnail": "https://i.ytimg.com/vi/QhcoKr66KKg/hqdefault.jpg",
-      "category": "Action",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/xa0n9hBFZgVgSw1Ia4A8ImuzWbh.jpg",
+      "category": "Thriller",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "35053",
+      "year": 1993,
+      "hero": "Sunny Deol",
+      "heroImage": "https://image.tmdb.org/t/p/w185/w9RenJriQVys2k5fa9ojkXpYMwO.jpg",
+      "cast": [
+        "Sunny Deol",
+        "Juhi Chawla Mehta",
+        "Shah Rukh Khan",
+        "Anupam Kher",
+        "Dalip Tahil"
+      ]
     },
     {
       "title": "Pehalwan Ka Badla Indian",
@@ -6573,19 +6845,26 @@
       "metadataCheckedSource": "tmdb"
     },
     {
-      "title": "Shootout Indian",
+      "title": "Shootout (2015)",
       "url": "https://www.youtube.com/watch?v=FGU3uuqXG0w",
       "thumbnail": "https://i.ytimg.com/vi/FGU3uuqXG0w/hqdefault.jpg",
-      "category": "Action",
+      "category": "Thriller",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "1313255",
+      "year": 2015,
+      "hero": "Jean-Jacques Javier",
+      "heroImage": "https://image.tmdb.org/t/p/w185/pb26xUVUqxpjR8YCGawAX5zdL9a.jpg",
+      "cast": [
+        "Jean-Jacques Javier"
+      ]
     },
     {
-      "title": "Chichora Indian",
+      "title": "Chichora",
       "url": "https://www.youtube.com/watch?v=8FWRiSLYEMU",
       "thumbnail": "https://i.ytimg.com/vi/8FWRiSLYEMU/hqdefault.jpg",
       "category": "Action",
@@ -6593,32 +6872,62 @@
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "1543796",
+      "hero": "Nithiin",
+      "heroImage": "https://image.tmdb.org/t/p/w185/dc3SkHyhZbWluuOlwmWICzR1QmA.jpg",
+      "cast": [
+        "Nithiin",
+        "Vaishnavi Chaitanya",
+        "Radhika Sarathkumar"
+      ]
     },
     {
-      "title": "Mr. Lonely Indian",
+      "title": "Mr. Lonely (2020)",
       "url": "https://www.youtube.com/watch?v=BtsTxLDafdQ",
-      "thumbnail": "https://i.ytimg.com/vi/BtsTxLDafdQ/hqdefault.jpg",
-      "category": "Action",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/cpvLmtD89mwB8A4aZPROR1jxvZJ.jpg",
+      "category": "Horror",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "1507190",
+      "year": 2020,
+      "hero": "Megan de Kruijf",
+      "heroImage": "https://image.tmdb.org/t/p/w185/gXPBkkIv7taDJOW9qWAUZow3wAM.jpg",
+      "cast": [
+        "Megan de Kruijf",
+        "Jord Knotter",
+        "Richelle Plantinga",
+        "Zoë Love Smith",
+        "Kevin Stayner"
+      ]
     },
     {
-      "title": "Mirchi Indian",
+      "title": "Mirchi (2013)",
       "url": "https://www.youtube.com/watch?v=AedboDP09Qc",
-      "thumbnail": "https://i.ytimg.com/vi/AedboDP09Qc/hqdefault.jpg",
-      "category": "Action",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/rNj5OmO7KXkZsmsZO7XI6CX0aRs.jpg",
+      "category": "Romance",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "176590",
+      "year": 2013,
+      "hero": "Prabhas",
+      "heroImage": "https://image.tmdb.org/t/p/w185/u6RVP8ukgLaymeoi5VmX0JRAcCn.jpg",
+      "cast": [
+        "Prabhas",
+        "Anushka Shetty",
+        "Richa Gangopadhyay",
+        "Sathyaraj",
+        "Brahmanandam"
+      ]
     },
     {
       "title": "A1 Family Indian",
@@ -6633,16 +6942,24 @@
       "metadataCheckedSource": "tmdb"
     },
     {
-      "title": "Purush Indian",
+      "title": "Purush (2020)",
       "url": "https://www.youtube.com/watch?v=dKiW0xeeQGw",
-      "thumbnail": "https://i.ytimg.com/vi/dKiW0xeeQGw/hqdefault.jpg",
-      "category": "Action",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/8fe98OBbTB97spQQqAl1kHT9huF.jpg",
+      "category": "Drama",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "714874",
+      "year": 2020,
+      "hero": "Ashutosh Rana",
+      "heroImage": "https://image.tmdb.org/t/p/w185/jFlhAoEP3KGEXO3SXCA4YLM2Goc.jpg",
+      "cast": [
+        "Ashutosh Rana",
+        "Gulki Joshi"
+      ]
     },
     {
       "title": "Gunda Raaj Indian",
@@ -6657,52 +6974,91 @@
       "metadataCheckedSource": "tmdb"
     },
     {
-      "title": "Vishwasghaat Indian",
+      "title": "Vishwasghaat (1977)",
       "url": "https://www.youtube.com/watch?v=OhtpT77Mo2A",
-      "thumbnail": "https://i.ytimg.com/vi/OhtpT77Mo2A/hqdefault.jpg",
-      "category": "Action",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/tml6uSra6Yb2Kszlugn2dWLVGEV.jpg",
+      "category": "Crime",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "819861",
+      "year": 1977,
+      "hero": "Sanjeev Kumar",
+      "heroImage": "https://image.tmdb.org/t/p/w185/xfqirwZjtRdzioJ66dUZTBU2KgB.jpg",
+      "cast": [
+        "Sanjeev Kumar",
+        "Kabir Bedi",
+        "Shabana Azmi",
+        "Satyendra Kapoor",
+        "Madan Puri"
+      ]
     },
     {
-      "title": "Red Alert Indian",
+      "title": "Red Alert (1977)",
       "url": "https://www.youtube.com/watch?v=kKRn5S-qWho",
-      "thumbnail": "https://i.ytimg.com/vi/kKRn5S-qWho/hqdefault.jpg",
-      "category": "Action",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dK4bdDtzKLkd7r9eeYF7AOMd4xm.jpg",
+      "category": "Thriller",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "147431",
+      "year": 1977,
+      "hero": "William Devane",
+      "heroImage": "https://image.tmdb.org/t/p/w185/wCfPYMkAOCXM4RF1Pg6VhtKR50U.jpg",
+      "cast": [
+        "William Devane",
+        "Michael Brandon",
+        "Adrienne Barbeau",
+        "Ralph Waite",
+        "David Hayward"
+      ]
     },
     {
-      "title": "Khalnayak Indian",
+      "title": "Khalnayak",
       "url": "https://www.youtube.com/watch?v=4FeHnnvMMpo",
-      "thumbnail": "https://i.ytimg.com/vi/4FeHnnvMMpo/hqdefault.jpg",
-      "category": "Action",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/uqbidsyH6qsznnSYH6461ol2W2k.jpg",
+      "category": "Thriller",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "1743952",
+      "hero": "Afran Nisho",
+      "heroImage": "https://image.tmdb.org/t/p/w185/2b46ZeQbUt4Rzy1Ti4DJsps6aiQ.jpg",
+      "cast": [
+        "Afran Nisho",
+        "Tama Mirza",
+        "Chanchal Chowdhury",
+        "Priyanka Sarkar",
+        "Shahiduzzaman Selim"
+      ]
     },
     {
-      "title": "2nd Chance Indian",
+      "title": "2nd Chance (2022)",
       "url": "https://www.youtube.com/watch?v=bA8vqAT_IuY",
-      "thumbnail": "https://i.ytimg.com/vi/bA8vqAT_IuY/hqdefault.jpg",
-      "category": "Action",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/wncHoaN0SRxQbO5a5jFkrqYzwfG.jpg",
+      "category": "Documentary",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "901511",
+      "year": 2022,
+      "hero": "Richard Davis",
+      "heroImage": "https://image.tmdb.org/t/p/w185/z7SKcyqGz0JIVC1UZEJohivnZyj.jpg",
+      "cast": [
+        "Richard Davis"
+      ]
     },
     {
       "title": "Twist (2021)",
@@ -7770,16 +8126,27 @@
       "metadataCheckedSource": "tmdb"
     },
     {
-      "title": "MCA Action",
+      "title": "M.C.A (2017)",
       "url": "https://www.youtube.com/watch?v=Pf2hwLxU0zQ",
-      "thumbnail": "https://i.ytimg.com/vi/Pf2hwLxU0zQ/hqdefault.jpg",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/oYzWaKkNBpqq1EsSWr5BS6BWBbv.jpg",
       "category": "Action",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "485869",
+      "year": 2017,
+      "hero": "Nani",
+      "heroImage": "https://image.tmdb.org/t/p/w185/jfOH4sUWs3VXuGUlo0VLMYNRBQ4.jpg",
+      "cast": [
+        "Nani",
+        "Bhumika Chawla",
+        "Sai Pallavi",
+        "Vijay Varma",
+        "Rajeev Kanakala"
+      ]
     },
     {
       "title": "Run Raja Run Dubed",
@@ -10404,16 +10771,27 @@
       "metadataCheckedSource": "tmdb"
     },
     {
-      "title": "Police Story Action",
+      "title": "Police Story (1996)",
       "url": "https://www.youtube.com/watch?v=-NACJ7TdA8Q",
-      "thumbnail": "https://i.ytimg.com/vi/-NACJ7TdA8Q/hqdefault.jpg",
-      "category": "Action",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/7U1zSok08ExOfyf3j1sWpvuayEj.jpg",
+      "category": "Crime",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "461048",
+      "year": 1996,
+      "hero": "Sai Kumar",
+      "heroImage": "https://image.tmdb.org/t/p/w185/Xq5VNf8rPgQF0tuQLjl5YwHPoc.jpg",
+      "cast": [
+        "Sai Kumar",
+        "Thriller Manju",
+        "Sharath Lohitashwa",
+        "Satya Prakash",
+        "Krishne Gowda"
+      ]
     },
     {
       "title": "National Law Day",
@@ -10440,16 +10818,27 @@
       "metadataCheckedSource": "tmdb"
     },
     {
-      "title": "Sembi Thriller",
+      "title": "Sembi (2022)",
       "url": "https://www.youtube.com/watch?v=2iyH4GMTO98",
-      "thumbnail": "https://i.ytimg.com/vi/2iyH4GMTO98/hqdefault.jpg",
-      "category": "Thriller",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/waqlWEPyebrXzD5N0g9YN1p0LHN.jpg",
+      "category": "Drama",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "1054334",
+      "year": 2022,
+      "hero": "Kovai Sarala",
+      "heroImage": "https://image.tmdb.org/t/p/w185/rujbfPg6rp9DOphQZYUjll7KNPz.jpg",
+      "cast": [
+        "Kovai Sarala",
+        "Ashwin Kumar",
+        "Thambi Ramaiah",
+        "G. Gnanasambandam",
+        "Pazha Karuppaiah"
+      ]
     },
     {
       "title": "International Mens Day Spl",
@@ -10670,28 +11059,6 @@
       "metadataCheckedSource": "tmdb"
     },
     {
-      "title": "M.C.A (2017)",
-      "url": "https://www.youtube.com/watch?v=-CXaOIKIeQg",
-      "thumbnail": "https://image.tmdb.org/t/p/w500/oYzWaKkNBpqq1EsSWr5BS6BWBbv.jpg",
-      "category": "Action",
-      "playlist": "HINDI",
-      "featured": false,
-      "subtitleUrl": "",
-      "subtitles": "auto",
-      "metadataSource": "tmdb",
-      "metadataId": "485869",
-      "year": 2017,
-      "hero": "Nani",
-      "heroImage": "https://image.tmdb.org/t/p/w185/jfOH4sUWs3VXuGUlo0VLMYNRBQ4.jpg",
-      "cast": [
-        "Nani",
-        "Bhumika Chawla",
-        "Sai Pallavi",
-        "Vijay Varma",
-        "Rajeev Kanakala"
-      ]
-    },
-    {
       "title": "Phoonk 2 Bollywood Horror",
       "url": "https://www.youtube.com/watch?v=XzNvUNt-q5A",
       "thumbnail": "https://i.ytimg.com/vi/XzNvUNt-q5A/hqdefault.jpg",
@@ -10704,16 +11071,27 @@
       "metadataCheckedSource": "tmdb"
     },
     {
-      "title": "DJ Action",
+      "title": "DJ Tillu (2022)",
       "url": "https://www.youtube.com/watch?v=BzTFg0m1l_8",
-      "thumbnail": "https://i.ytimg.com/vi/BzTFg0m1l_8/hqdefault.jpg",
-      "category": "Action",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u2PY7lj58h9JngHgoVgSuqswgPH.jpg",
+      "category": "Romance",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "937036",
+      "year": 2022,
+      "hero": "Siddhu Jonnalagadda",
+      "heroImage": "https://image.tmdb.org/t/p/w185/6B8PzdF7BkyABUoWJZZgn8IuZkn.jpg",
+      "cast": [
+        "Siddhu Jonnalagadda",
+        "Neha Shetty",
+        "Prince Cecil",
+        "Brahmaji",
+        "Muralidhar Goud"
+      ]
     },
     {
       "title": "RDX Love (2019)",
@@ -11024,28 +11402,6 @@
       "subtitles": "auto",
       "metadataCheckedAt": "2026-12-14",
       "metadataCheckedSource": "tmdb"
-    },
-    {
-      "title": "Action (1980)",
-      "url": "https://www.youtube.com/watch?v=rxC4mHlw-Ys",
-      "thumbnail": "https://image.tmdb.org/t/p/w500/nVAsvxV2FcWTOLClnfjqS92bYoy.jpg",
-      "category": "Drama",
-      "playlist": "HINDI",
-      "featured": false,
-      "subtitleUrl": "",
-      "subtitles": "auto",
-      "metadataSource": "tmdb",
-      "metadataId": "137599",
-      "year": 1980,
-      "hero": "Luc Merenda",
-      "heroImage": "https://image.tmdb.org/t/p/w185/9i9moFaHJlDzlUjhUH67f091ZWt.jpg",
-      "cast": [
-        "Luc Merenda",
-        "Adriana Asti",
-        "Susanna Javicoli",
-        "Paola Senatore",
-        "Alberto Lupo"
-      ]
     },
     {
       "title": "The Return of Rebel 2 Prabhas",
@@ -11431,16 +11787,27 @@
       "metadataCheckedSource": "tmdb"
     },
     {
-      "title": "Suspense Thriller",
+      "title": "Suspense (1946)",
       "url": "https://www.youtube.com/watch?v=ob40zXVac1o",
-      "thumbnail": "https://i.ytimg.com/vi/ob40zXVac1o/hqdefault.jpg",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/gdK4BLSJnZTSxuiRyMuyansgwEX.jpg",
       "category": "Thriller",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "25409",
+      "year": 1946,
+      "hero": "Belita",
+      "heroImage": "https://image.tmdb.org/t/p/w185/2z5nupHvY41GBnMypzvqiQ9zRE0.jpg",
+      "cast": [
+        "Belita",
+        "Barry Sullivan",
+        "Bonita Granville",
+        "Albert Dekker",
+        "Eugene Pallette"
+      ]
     },
     {
       "title": "Revathi Spl",
@@ -11523,16 +11890,27 @@
       "metadataCheckedSource": "tmdb"
     },
     {
-      "title": "F3 Comedy",
+      "title": "F3: Fun and Frustration (2022)",
       "url": "https://www.youtube.com/watch?v=v9fNXDIfhxE",
-      "thumbnail": "https://i.ytimg.com/vi/v9fNXDIfhxE/hqdefault.jpg",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/c6yJv8fyNONChZ6bSAGsLEnvDKt.jpg",
       "category": "Comedy",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "802065",
+      "year": 2022,
+      "hero": "Venkatesh",
+      "heroImage": "https://image.tmdb.org/t/p/w185/t5PWjy177ZTUM6wdjaVjqp5FLJq.jpg",
+      "cast": [
+        "Venkatesh",
+        "Varun Tej",
+        "Tamannaah Bhatia",
+        "Mehreen Pirzada",
+        "Rajendra Prasad"
+      ]
     },
     {
       "title": "Vedam (2010)",
@@ -12133,38 +12511,27 @@
       "metadataCheckedSource": "tmdb"
     },
     {
-      "title": "DJ Tillu (2022)",
-      "url": "https://www.youtube.com/watch?v=FUQW_tTNeuk",
-      "thumbnail": "https://image.tmdb.org/t/p/w500/u2PY7lj58h9JngHgoVgSuqswgPH.jpg",
-      "category": "Romance",
-      "playlist": "HINDI",
-      "featured": false,
-      "subtitleUrl": "",
-      "subtitles": "auto",
-      "metadataSource": "tmdb",
-      "metadataId": "937036",
-      "year": 2022,
-      "hero": "Siddhu Jonnalagadda",
-      "heroImage": "https://image.tmdb.org/t/p/w185/6B8PzdF7BkyABUoWJZZgn8IuZkn.jpg",
-      "cast": [
-        "Siddhu Jonnalagadda",
-        "Neha Shetty",
-        "Prince Cecil",
-        "Brahmaji",
-        "Muralidhar Goud"
-      ]
-    },
-    {
-      "title": "Oxygen Action",
+      "title": "Oxygen (2017)",
       "url": "https://www.youtube.com/watch?v=fmkS85mNZWA",
-      "thumbnail": "https://i.ytimg.com/vi/fmkS85mNZWA/hqdefault.jpg",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dwqZxJTxfW4VcxxwJdnUf8AaUCp.jpg",
       "category": "Action",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "482477",
+      "year": 2017,
+      "hero": "T. Gopichand",
+      "heroImage": "https://image.tmdb.org/t/p/w185/faFnhPCmtdL6qKhroiyHjgS8lqN.jpg",
+      "cast": [
+        "T. Gopichand",
+        "Raashii Khanna",
+        "Anu Emmanuel",
+        "Shaam",
+        "Jagapati Babu"
+      ]
     },
     {
       "title": "Dadagiri (1987)",
@@ -12269,16 +12636,27 @@
       "metadataCheckedSource": "tmdb"
     },
     {
-      "title": "Kaithi ACTION",
+      "title": "Kaithi (2019)",
       "url": "https://www.youtube.com/watch?v=8iW9qeJaE4I",
-      "thumbnail": "https://i.ytimg.com/vi/8iW9qeJaE4I/hqdefault.jpg",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/hOF9CgPsy9aLr5GJEBESC8MEXFy.jpg",
       "category": "Action",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "587030",
+      "year": 2019,
+      "hero": "Karthi",
+      "heroImage": "https://image.tmdb.org/t/p/w185/ycxl56NbjNkJZkYbUMdwGdnBIg7.jpg",
+      "cast": [
+        "Karthi",
+        "Narain",
+        "Arjun Das",
+        "Harish Uthaman",
+        "George Mariyan"
+      ]
     },
     {
       "title": "The Great Brahmanandam Show",
@@ -12671,28 +13049,6 @@
       "metadataCheckedSource": "tmdb"
     },
     {
-      "title": "Police Story (1996)",
-      "url": "https://www.youtube.com/watch?v=PlHJk3UBFzI",
-      "thumbnail": "https://image.tmdb.org/t/p/w500/7U1zSok08ExOfyf3j1sWpvuayEj.jpg",
-      "category": "Crime",
-      "playlist": "HINDI",
-      "featured": false,
-      "subtitleUrl": "",
-      "subtitles": "auto",
-      "metadataSource": "tmdb",
-      "metadataId": "461048",
-      "year": 1996,
-      "hero": "Sai Kumar",
-      "heroImage": "https://image.tmdb.org/t/p/w185/Xq5VNf8rPgQF0tuQLjl5YwHPoc.jpg",
-      "cast": [
-        "Sai Kumar",
-        "Thriller Manju",
-        "Sharath Lohitashwa",
-        "Satya Prakash",
-        "Krishne Gowda"
-      ]
-    },
-    {
       "title": "Jyothika",
       "url": "https://www.youtube.com/watch?v=bGq6TVLo4-s",
       "thumbnail": "https://i.ytimg.com/vi/bGq6TVLo4-s/hqdefault.jpg",
@@ -12833,16 +13189,27 @@
       ]
     },
     {
-      "title": "Ainthu Ainthu Ainthu Action",
+      "title": "Ainthu Ainthu Ainthu (2013)",
       "url": "https://www.youtube.com/watch?v=8aLirvtzt_Y",
-      "thumbnail": "https://i.ytimg.com/vi/8aLirvtzt_Y/hqdefault.jpg",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/84SC1Z51pBjCjG75It3KV95L3Ts.jpg",
       "category": "Action",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "194924",
+      "year": 2013,
+      "hero": "Bharath Srinivasan",
+      "heroImage": "https://image.tmdb.org/t/p/w185/aFMbVfpHS9Bd6gnZcgFIKO3Kbr0.jpg",
+      "cast": [
+        "Bharath Srinivasan",
+        "Chandini Sreedharan",
+        "Erica Fernandes",
+        "Santhanam",
+        "Sudesh Berry"
+      ]
     },
     {
       "title": "1",
@@ -14036,28 +14403,6 @@
       "metadataCheckedSource": "tmdb"
     },
     {
-      "title": "Yodha (2024)",
-      "url": "https://www.youtube.com/watch?v=6l36jLIP-2w",
-      "thumbnail": "https://image.tmdb.org/t/p/w500/ZbqGdBVXGkBXlXOvYnsK86SgSW.jpg",
-      "category": "Action",
-      "playlist": "HINDI",
-      "featured": false,
-      "subtitleUrl": "",
-      "subtitles": "auto",
-      "metadataSource": "tmdb",
-      "metadataId": "899718",
-      "year": 2024,
-      "hero": "Sidharth Malhotra",
-      "heroImage": "https://image.tmdb.org/t/p/w185/uFFPFah8J17qYkc6xBq75RIkDmN.jpg",
-      "cast": [
-        "Sidharth Malhotra",
-        "Raashii Khanna",
-        "Disha Patani",
-        "Sunny Hinduja",
-        "Tanuj Virwani"
-      ]
-    },
-    {
       "title": "Bhadra (2005)",
       "url": "https://www.youtube.com/watch?v=JyuOB1vUBnU",
       "thumbnail": "https://image.tmdb.org/t/p/w500/ouHTWtftjKEKlId67nUvpofSmbr.jpg",
@@ -14494,28 +14839,6 @@
         "Koel Mallick",
         "Sayantika Banerjee",
         "Kharaj Mukherjee"
-      ]
-    },
-    {
-      "title": "Mirchi (2013)",
-      "url": "https://www.youtube.com/watch?v=vPynEXVlL80",
-      "thumbnail": "https://image.tmdb.org/t/p/w500/rNj5OmO7KXkZsmsZO7XI6CX0aRs.jpg",
-      "category": "Romance",
-      "playlist": "HINDI",
-      "featured": false,
-      "subtitleUrl": "",
-      "subtitles": "auto",
-      "metadataSource": "tmdb",
-      "metadataId": "176590",
-      "year": 2013,
-      "hero": "Prabhas",
-      "heroImage": "https://image.tmdb.org/t/p/w185/u6RVP8ukgLaymeoi5VmX0JRAcCn.jpg",
-      "cast": [
-        "Prabhas",
-        "Anushka Shetty",
-        "Richa Gangopadhyay",
-        "Sathyaraj",
-        "Brahmanandam"
       ]
     },
     {
@@ -15280,28 +15603,6 @@
       "subtitles": "auto",
       "metadataCheckedAt": "2026-12-14",
       "metadataCheckedSource": "tmdb"
-    },
-    {
-      "title": "Don (2006)",
-      "url": "https://www.youtube.com/watch?v=dx4FXJb1vpM",
-      "thumbnail": "https://image.tmdb.org/t/p/w500/1d52h7aDRlc5IPUFno24XPNT6hA.jpg",
-      "category": "Action",
-      "playlist": "HINDI",
-      "featured": false,
-      "subtitleUrl": "",
-      "subtitles": "auto",
-      "metadataSource": "tmdb",
-      "metadataId": "17501",
-      "year": 2006,
-      "hero": "Shah Rukh Khan",
-      "heroImage": "https://image.tmdb.org/t/p/w185/tKeQhSyXyzlzxNtxFq24iIvzXrC.jpg",
-      "cast": [
-        "Shah Rukh Khan",
-        "Priyanka Chopra Jonas",
-        "Arjun Rampal",
-        "Boman Irani",
-        "Om Puri"
-      ]
     },
     {
       "title": "Yevadu 3",
@@ -16285,7 +16586,8 @@
         "Raveena Tandon",
         "Srinidhi Shetty",
         "Ramachandra Raju"
-      ]
+      ],
+      "metadataCheckedAt": "2026-12-14"
     },
     {
       "title": "Pyar Ka Devta (1990)",
@@ -19781,18 +20083,6 @@
       "metadataCheckedSource": "tmdb"
     },
     {
-      "title": "Dhruva Action",
-      "url": "https://www.youtube.com/watch?v=HntqNeGjcvQ",
-      "thumbnail": "https://i.ytimg.com/vi/HntqNeGjcvQ/hqdefault.jpg",
-      "category": "Action",
-      "playlist": "HINDI",
-      "featured": false,
-      "subtitleUrl": "",
-      "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
-    },
-    {
       "title": "Main Hoon Dilwala (2021)",
       "url": "https://www.youtube.com/watch?v=x3D6dr-feaU",
       "thumbnail": "https://i.ytimg.com/vi/x3D6dr-feaU/hqdefault.jpg",
@@ -20129,6 +20419,11 @@
     "developer": "MG Mods"
   },
   "notifications": [
+    {
+      "title": "New videos on WatanFlix",
+      "body": "5 new videos added: Seethakaathi (2018), BAGHEERA Indian Action In (2026), Odela Railway Station (2022), and 2 more",
+      "date": "2026-12-14T01:41:13Z"
+    },
     {
       "title": "New videos on WatanFlix",
       "body": "5 new videos added: Chandi, BAGHEERA Indian Action In (2026), Odela Railway Station (2022), and 2 more",
