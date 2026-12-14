@@ -1,251 +1,290 @@
-# WatanFlix Bot — Simple Guide
+<div align="center">
 
-This repository is the **public config** for the **WatanFlix** Android movie app.
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:1a0000,50:e50914,100:000000&text=WatanFlix%20Bot&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Movies%20%E2%80%A2%20Korean%20Drama%20%E2%80%A2%20Animation%20%E2%80%A2%20Auto%20Updated&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="WatanFlix Bot banner"/>
 
-It does **not** contain the app code and it does **not** contain any movie files.
-It only contains a list of public video links (`config.json`) and the bot
-that keeps that list clean and up to date.
+<a href="https://readme-typing-svg.demolab.com">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=900&color=E50914&center=true&vCenter=true&width=760&lines=%F0%9F%8E%AC+Full+movies+only+%E2%80%94+never+shorts;%F0%9F%96%BC%EF%B8%8F+Real+poster+%E2%80%A2+real+hero+%E2%80%A2+real+year;%F0%9F%87%B0%F0%9F%87%B7+Korean+drama+seasons%2C+auto-grouped;%F0%9F%A4%96+Runs+every+6+hours+%E2%80%94+even+when+you+are+offline" alt="Animated typing text"/>
+</a>
 
-Anyone can read this guide and understand exactly what the bot does.
+<br/>
 
----
+![Bot](https://img.shields.io/badge/%F0%9F%A4%96_Bot-Runs_Every_6_Hours-e50914?style=for-the-badge)
+![Movies](https://img.shields.io/badge/%F0%9F%8E%AC_Movies-Full_Only-000000?style=for-the-badge)
+![Poster](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F_Poster-TMDB_Real-e50914?style=for-the-badge)
+![Safe](https://img.shields.io/badge/%F0%9F%94%90_Secrets-None_Public-16a34a?style=for-the-badge)
 
-## 1. What is the WatanFlix bot?
+<br/>
 
-The bot is one Python file: **`bots/bot.py`**
-(Python 3, standard library only — nothing extra to install).
+![Python](https://img.shields.io/badge/Python-3-3776AB?style=flat-square&logo=python&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-Auto_Run-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![YouTube](https://img.shields.io/badge/YouTube-Public_Links-FF0000?style=flat-square&logo=youtube&logoColor=white)
+![TMDB](https://img.shields.io/badge/TMDB-Poster_%2B_Hero-01B4E4?style=flat-square&logo=themoviedatabase&logoColor=white)
+![Android](https://img.shields.io/badge/Android-WatanFlix_App-3DDC84?style=flat-square&logo=android&logoColor=white)
 
-GitHub Actions runs it automatically:
+### ▶️ Public config for the **WatanFlix** Android movie app
 
-- **Every 6 hours** (`.github/workflows/bots.yml`)
-- Or any time by hand: **Actions → WatanFlix Bots → Run workflow**
+**No app code. No movie files. No secrets.**  
+Only a clean list of public video links — kept fresh by a bot.
 
-Each run, the bot:
-
-1. Reads `config.json` (the app's movie list and settings).
-2. Checks the YouTube channels listed in the config.
-3. Adds new full movies, removes dead/short/duplicate videos.
-4. Finds real movie information (poster, year, hero, category).
-5. Saves `config.json` back to this repo **only if something changed**.
-
-The WatanFlix app then reads the new `config.json` and shows the updated
-movies. **No new app update (APK) is needed for new movies** — only the
-list changes.
-
-> The bot does not download, copy, or re-upload any video.
-> It only saves the public YouTube link. When a user plays a movie,
-> the video plays from YouTube.
+</div>
 
 ---
 
-## 2. The bots — what each one does
+## 🌟 What is this?
 
-| Bot | What it does, in simple words |
-| --- | --- |
-| **YouTube auto-upload** | Looks at every channel in `youtubeChannels`, reads **all** its videos (not only new ones), and adds the full movies to the app list automatically. |
-| **Clean name** | Changes long messy YouTube titles into the **real English movie name** only. Example: `Psycho (Hindi) \| Actor Names \| Watch Now #Goldmines` → `Psycho`. Hindi/Devanagari text, hashtags and marketing words are removed. |
-| **Year** | Finds the real release year and shows it with the name, e.g. `Liger Pashto (2022)`. The year is never invented — if it is not known, nothing is added. |
-| **Real poster / thumbnail** | Finds the **real movie poster** (from TMDB, see section 5) and uses it as the movie picture. If no real poster is found, it uses the YouTube thumbnail. |
-| **Hero / cast** | Finds the hero (main actor), the hero's real picture, and the cast list, so the app can show them on the movie page. Users can also search by hero name. |
-| **Real category** | Puts every movie in its real category: Action, Comedy, Drama, Thriller, Horror, Romance, Crime, etc. |
-| **Korean Drama** | Finds Hindi/Urdu dubbed Korean drama **full episodes**, groups them by drama → season → episode, in correct episode order, with a real season poster. New episodes automatically join the correct season. |
-| **Subtitle** | Makes sure every video has a subtitle setting. YouTube videos use YouTube auto-captions. |
-| **Notification** | When new movies are added, it adds one notification entry so the app can tell users. |
-| **Broken-link checker** | Checks every link. If a video was **deleted or made private** on YouTube, the bot **removes it from the app automatically**. |
-| **Duplicate remover** | The same movie can never appear two times (see section 4). |
+<table>
+<tr>
+<td width="50%" valign="top">
 
----
+### 🤖 The Bot
+One Python file: **`bots/bot.py`**  
+Python 3, standard library only — nothing extra to install.
 
-## 3. The rules — what the bot will and will not add
+GitHub Actions runs it:
+- ⏰ **Every 6 hours** automatically
+- ▶️ Or by hand: **Actions → WatanFlix Bots → Run workflow**
 
-These rules are built into the bot. They cannot be skipped by a bad title.
+</td>
+<td width="50%" valign="top">
 
-### ✅ The bot adds only
+### 📱 The App
+The WatanFlix app reads **`config.json`** and shows the movies.
 
-- **Full movies only** — longer than **60 minutes**.
-- Korean drama **full episodes only** — at least **20 minutes**, with a
-  clear episode number.
-- Videos that YouTube confirms are **playable** (checked with YouTube oEmbed).
-- Movies with a **clean English name**.
+✅ **No new APK needed for new movies** — only the list changes.
 
-### ❌ The bot never adds
+> 🎬 The bot never downloads a video.  
+> It saves only the public YouTube link.  
+> Playback happens from YouTube.
 
-- Shorts, clips, scenes, songs, trailers, teasers, reviews, reactions,
-  recaps, announcements, or "coming soon" videos.
-- Short videos (7–8 minute videos are not movies — they are rejected).
-- Fake, blank, or picture-only videos.
-- The same movie a second time.
-- Movies whose name exists only in Hindi script (it will not guess a name).
+</td>
+</tr>
+</table>
 
-### 🛡️ Special protection
+<div align="center">
 
-- **Pashto Dubbed movies are never touched by the bot** — not deleted,
-  not renamed, not removed as a duplicate. Only the admin controls them.
-- Movies are sorted **latest first, oldest last**.
-- If a channel deletes a video, the bot deletes it from the app too,
-  on the next run.
+```mermaid
+flowchart LR
+    A["📺 YouTube Channels"] --> B["🤖 WatanFlix Bot"]
+    B --> C["🧹 Clean Name + Year"]
+    B --> D["🖼️ TMDB Poster + Hero"]
+    B --> E["🇰🇷 Drama Seasons"]
+    C --> F["📄 config.json"]
+    D --> F
+    E --> F
+    F --> G["📱 WatanFlix App"]
+```
 
----
-
-## 4. No duplicates — how it works
-
-Before adding a video, the bot checks three things:
-
-1. The **YouTube video ID** — same video = added only once.
-2. The **link (URL)** — same link = added only once.
-3. The **real movie name** — same movie from two channels = shown only once.
-
-So even if three channels upload "Psycho", the app shows **one** Psycho.
+</div>
 
 ---
 
-## 5. TMDB — real poster, year, hero and category
+## 🧩 Meet the bots
 
-**TMDB** (themoviedb.org) is a free movie database. The bot uses it to get:
+| | Bot | What it does |
+|:--:|---|---|
+| 📺 | **YouTube auto-upload** | Reads **all** videos from every channel and adds the full movies automatically. |
+| ✍️ | **Clean name** | `Psycho (Hindi) \| Actors \| Watch Now #Goldmines` → **`Psycho`** |
+| 📅 | **Real year** | Shows the year with the name — `Liger Pashto (2022)`. Never invented. |
+| 🖼️ | **Real poster** | Real TMDB poster first, YouTube thumbnail as fallback. |
+| 🌟 | **Hero / cast** | Hero name, real actor picture, cast — searchable in the app. |
+| 🏷️ | **Real category** | Action, Comedy, Drama, Thriller, Horror, Romance, Crime… |
+| 🇰🇷 | **Korean Drama** | Hindi/Urdu dubbed full episodes → drama → season → episode, in order. |
+| 🎞️ | **All seasons** | Anime, drama and movie parts grouped into perfect seasons. |
+| 💬 | **Subtitle** | Every video gets a subtitle setting (YouTube auto-captions). |
+| 🔔 | **Notification** | New movies → one notification entry for app users. |
+| 🔗 | **Broken-link checker** | Deleted/private on YouTube → **removed from app automatically**. |
+| 🚫 | **Duplicate remover** | The same movie can **never** appear two times. |
 
-- the **real movie poster** picture,
-- the **real release year**,
-- the **hero name + real actor picture**,
-- the **cast** list,
-- the **real genre/category**.
+---
 
-How it works:
+## 📜 The rules
 
-1. The bot searches TMDB with the clean movie name (and year, if known).
-2. It accepts a match only when it is confident — it never puts a wrong
-   poster on a movie. A renamed/fake dubbed title that TMDB cannot match
-   keeps its YouTube thumbnail instead. **No fake posters, ever.**
-3. If there is no TMDB key, the bot falls back to the free
-   **Wikipedia + Wikidata** APIs (no key needed, fewer matches).
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### Secrets needed (names only)
+### ✅ Adds only
+- 🎬 **Full movies** — longer than **60 minutes**
+- 🇰🇷 Drama **full episodes** — at least **20 minutes**
+- ▶️ Videos YouTube confirms are **playable**
+- 🔤 Movies with a **clean English name**
 
-The TMDB key is stored as a **GitHub repository secret**. It is never
-written in this repo, in `config.json`, or in the app.
+</td>
+<td width="50%" valign="top">
+
+### ❌ Never adds
+- 🚫 Shorts, clips, scenes, songs
+- 🚫 Trailers, teasers, reviews, recaps
+- 🚫 Fake, blank or picture-only videos
+- 🚫 7–8 minute “movies”
+- 🚫 The same movie a second time
+
+</td>
+</tr>
+</table>
+
+> ### 🛡️ Special protection
+> - 🇦🇫 **Pashto Dubbed is never touched** — not deleted, not renamed, not deduped. Only the admin controls it.
+> - 🆕 Movies sorted **latest first, oldest last**.
+> - 🗑️ Channel deletes a video → bot deletes it from the app too.
+
+---
+
+## 🚫 No duplicates — 3 checks
+
+<div align="center">
+
+| 1️⃣ Video ID | 2️⃣ Link (URL) | 3️⃣ Real movie name |
+|:---:|:---:|:---:|
+| Same video = once | Same link = once | Same movie, any channel = once |
+
+**Three channels upload “Psycho” → app shows ONE Psycho.** ✅
+
+</div>
+
+---
+
+## 🖼️ TMDB — real poster, hero, year
+
+<div align="center">
+
+![TMDB](https://img.shields.io/badge/TMDB-Real_Poster-01B4E4?style=for-the-badge&logo=themoviedatabase&logoColor=white)
+![Hero](https://img.shields.io/badge/Hero-Real_Picture-e50914?style=for-the-badge)
+![No Fake](https://img.shields.io/badge/No_Fake_Posters-Ever-000000?style=for-the-badge)
+
+</div>
+
+1. 🔍 Bot searches TMDB with the clean name (+ year if known).
+2. ✅ Accepts only a **confident** match — never a wrong poster.
+3. 🖼️ No match → keeps the YouTube thumbnail. **No fake posters, ever.**
+4. 🌐 No TMDB key → free **Wikipedia + Wikidata** fallback.
+
+<details>
+<summary><b>🔐 Secrets needed — names only, never values</b></summary>
+
+<br/>
 
 | Secret name | What it is | Required? |
-| --- | --- | --- |
+|---|---|---|
 | `TMDB_API_KEY` | Free TMDB API key (v3) | One of these two |
-| `TMDB_ACCESS_TOKEN` | Free TMDB read access token (v4) | One of these two |
-| `SUPABASE_SERVICE_ROLE_KEY` | Lets the bot also publish the list to Supabase | Optional |
+| `TMDB_ACCESS_TOKEN` | Free TMDB read token (v4) | One of these two |
+| `SUPABASE_SERVICE_ROLE_KEY` | Publish list to Supabase too | Optional |
 
-To add a secret: **GitHub repo → Settings → Secrets and variables →
-Actions → New repository secret**, paste the value there yourself.
-Never paste a key into chat, code, or `config.json`.
+Add at: **Repo → Settings → Secrets and variables → Actions → New repository secret**  
+⚠️ Never paste a key into chat, code, or `config.json`.
 
----
-
-## 6. Channels the bot watches
-
-Movie channels are listed in `config.json` under `youtubeChannels`.
-Each channel has a **playlist** (where its movies appear in the app)
-and a starting **category** (the bot then finds each movie's real category).
-
-Current movie channels:
-
-| Channel | Playlist in app |
-| --- | --- |
-| Goldmines | HINDI |
-| Box Movies | HINDI |
-| South Dub Movies | HINDI |
-| Hollywood English Movies Dubbed in Hindi | Hollywood Hindi Dubbed |
-| Hollywood Express | Hollywood Hindi Dubbed |
-| Hollywood Express - New | Hollywood Hindi Dubbed |
-
-Korean drama channels are listed separately in `config.json` under
-`koreanDramaChannels`, and their episodes appear in the
-**Korean Drama** playlist, grouped into seasons.
-
-Anime/animation seasons are managed by the admin in the Admin app
-(`animeSeasons` in the config) and appear only in the **Animation**
-playlist in the app.
+</details>
 
 ---
 
-## 7. How to add a new channel
+## 📺 Channels the bot watches
 
-**Easy way (recommended):** open the **WatanFlix Admin app** →
-**Channels** → paste the YouTube channel link (a `@handle` link works,
-e.g. `https://www.youtube.com/@boxmoviesindia`) → choose the playlist →
-**Save & Publish**. The bot picks it up on the next run and adds all
-full movies from that channel automatically.
+<div align="center">
 
-**By hand:** add one entry to `youtubeChannels` in `config.json`:
+| 🎬 Channel | 📂 Playlist in app |
+|---|---|
+| Goldmines | **HINDI** |
+| Box Movies | **HINDI** |
+| South Dub Movies | **HINDI** |
+| Hollywood English Movies Dubbed in Hindi | **Hollywood Hindi Dubbed** |
+| Hollywood Express | **Hollywood Hindi Dubbed** |
+| Hollywood Express - New | **Hollywood Hindi Dubbed** |
+| 🇰🇷 Korean drama channels | **Korean Drama** seasons |
+| 🎞️ Anime seasons (Admin) | **Animation** only |
+
+</div>
+
+---
+
+## ➕ Add a new channel
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 📱 Easy way — Admin app
+1. Open **WatanFlix Admin**
+2. **Channels** → paste channel link  
+   `@handle` links work ✅
+3. Choose playlist
+4. **Save & Publish**
+
+🤖 Bot adds all full movies on the next run.
+
+</td>
+<td width="50%" valign="top">
+
+### ✍️ By hand — `config.json`
 
 ```json
-"youtubeChannels": [
-  {
-    "channelId": "UCxxxxxxxxxxxxxxxxxxxxxx",
-    "name": "My Channel",
-    "url": "https://www.youtube.com/@mychannel",
-    "category": "Action",
-    "playlist": "HINDI"
-  }
-]
+{
+  "channelId": "UCxxxxxxxxxxxx",
+  "name": "My Channel",
+  "url": "https://www.youtube.com/@mychannel",
+  "category": "Action",
+  "playlist": "HINDI"
+}
 ```
 
-- `channelId` — the `UC...` id of the channel (a `PL...` playlist id also works).
-- `playlist` — the playlist name shown in the app (e.g. `HINDI`).
-- `category` — starting category; the bot corrects it per movie.
+Then **Actions → Run workflow**, or wait ≤ 6 hours.
 
-Then run the bot once (**Actions → WatanFlix Bots → Run workflow**)
-or wait for the next automatic run (every 6 hours).
-
----
-
-## 8. Is this public repo safe?
-
-**Yes.** This repo is public on purpose, and it contains no secrets:
-
-- ✅ Only public information: movie names, public YouTube links,
-  poster links, playlists, categories, and app update settings.
-- ✅ **No passwords, no API keys, no tokens** are stored here.
-  Keys live only in GitHub Secrets (section 5), which nobody can read —
-  not even from a fork.
-- ✅ Other people can **read and copy** the bot code and the movie list,
-  and use them in their own app. They **cannot change** anything here,
-  cannot publish to WatanFlix, and cannot touch the Admin app or Supabase.
-- ✅ The app code, Admin app code, and signing keys are in **private**
-  repositories. Only this config list is public, because the app needs
-  to read it for free without a server.
-
-One honest note: because the list is public, anyone can see which
-channels and movies WatanFlix uses. That is normal for this kind of
-free setup, and it does not give anyone control over the app.
+</td>
+</tr>
+</table>
 
 ---
 
-## 9. Files in this repo
+## 🔐 Is this public repo safe?
+
+<div align="center">
+
+![Safe](https://img.shields.io/badge/%E2%9C%85_Public-But_Safe-16a34a?style=for-the-badge)
+![No Keys](https://img.shields.io/badge/%F0%9F%94%91_Keys-Not_Here-e50914?style=for-the-badge)
+![Private Code](https://img.shields.io/badge/App_Code-Private-000000?style=for-the-badge)
+
+</div>
+
+- ✅ Only public info: names, public links, posters, playlists, settings.
+- 🔑 **No passwords, API keys or tokens** — keys live in GitHub Secrets.
+- 👀 Others can read/copy the list. They **cannot change** WatanFlix.
+- 🔒 App code, Admin code and signing keys stay in **private** repos.
+
+> 💡 Honest note: anyone can see which channels/movies are used.  
+> That is normal for a free setup — it gives nobody control over the app.
+
+---
+
+## 🗂️ Files in this repo
 
 | File | What it is |
-| --- | --- |
-| `config.json` | The live list the app reads: movies, channels, playlists, categories, seasons, banners, ads, notifications, force-update settings. |
-| `bots/bot.py` | The bot (all bots in one Python file). |
-| `.github/workflows/bots.yml` | Runs the bot every 6 hours on GitHub Actions. |
-| `cloudflare/` | Optional free Cloudflare Worker that caches `config.json` so the app loads fast. |
-| `SUPABASE_CLOUDFLARE_BACKUP.md` | Setup notes for Supabase + Cloudflare backup. |
-| `README.md` | This guide. |
+|---|---|
+| 📄 `config.json` | Live list the app reads |
+| 🤖 `bots/bot.py` | The bot — all bots in one file |
+| ⏰ `.github/workflows/bots.yml` | Runs every 6 hours |
+| ☁️ `cloudflare/` | Optional cache so the app loads fast |
+| 📝 `SUPABASE_CLOUDFLARE_BACKUP.md` | Setup notes |
+| 📖 `README.md` | This guide |
 
 ---
 
-## 10. Run the bot on your own computer (optional)
+## 💻 Run it yourself (optional)
 
 ```sh
-python3 bots/bot.py --dry-run   # show what would change, write nothing
-python3 bots/bot.py             # apply changes to config.json
+python3 bots/bot.py --dry-run   # preview only, write nothing
+python3 bots/bot.py             # apply to config.json
 ```
 
-Options: `--config PATH` (default: `config.json` in the repo root),
-`--skip-link-check` (offline testing).
-The file is only rewritten when something actually changed.
+Options: `--config PATH` · `--skip-link-check`  
+The file is rewritten only when something actually changed.
 
 ---
 
-## Short summary
+<div align="center">
 
-> The WatanFlix bot checks YouTube channels every 6 hours, adds only
-> full movies (never shorts, clips, or duplicates), gives each movie its
-> real English name, year, poster, hero and category, groups Korean
-> drama episodes into seasons, removes deleted videos automatically,
-> and saves the clean list in `config.json` for the app to read.
-> It stores no secrets and downloads no videos.
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:000000,50:e50914,100:1a0000&section=footer&animation=fadeIn" width="100%" alt="Footer wave"/>
+
+### 🎬 WatanFlix Bot — clean movies, real posters, perfect seasons, automatically.
+
+![Made with](https://img.shields.io/badge/Made_with-%E2%9D%A4%EF%B8%8F_in_Afghanistan-e50914?style=for-the-badge)
+
+</div>
