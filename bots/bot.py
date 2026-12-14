@@ -55,7 +55,7 @@ MAX_NEW_PER_RUN = 10000   # backfill: all channel videos, not only new
 MAX_PAGES_PER_CHANNEL = 1500  # 30 videos/page, early-stops when known
 MIN_DURATION_SECONDS = 3600  # full movies only (>60 min); scenes/clips rejected
 MAX_NOTIFICATIONS = 20    # cap on config["notifications"]
-METADATA_PER_RUN = 200    # movies enriched per run (rest next runs)
+METADATA_PER_RUN = 1500   # whole catalogue per run (TMDB key set)
 METADATA_RETRY_DAYS = 30  # re-try a no-match movie after this long
 HTTP_TIMEOUT = 10         # seconds, per request
 MAX_FEED_BYTES = 8_000_000
@@ -866,15 +866,22 @@ def bot_metadata(config, changes, limit=METADATA_PER_RUN):
         if not isinstance(video, dict) or is_protected(video) or \
                 not youtube_video_id(video.get("url", "")):
             continue
-        if video.get("metadataSource"):
+        has_tmdb = bool(os.environ.get("TMDB_API_KEY") or
+                        os.environ.get("TMDB_ACCESS_TOKEN"))
+        if video.get("metadataSource") == "tmdb":
             continue
-        checked = str(video.get("metadataCheckedAt") or "")[:10]
-        try:
-            checked_date = datetime.strptime(checked, "%Y-%m-%d").date()
-            if (today - checked_date).days < METADATA_RETRY_DAYS:
-                continue
-        except ValueError:
-            pass
+        if video.get("metadataSource") and not has_tmdb:
+            continue
+        # A Wikipedia-era check must not block TMDB: only a check made
+        # WITH TMDB counts towards the 30-day no-match retry wait.
+        if not has_tmdb or video.get("metadataCheckedSource") == "tmdb":
+            checked = str(video.get("metadataCheckedAt") or "")[:10]
+            try:
+                checked_date = datetime.strptime(checked, "%Y-%m-%d").date()
+                if (today - checked_date).days < METADATA_RETRY_DAYS:
+                    continue
+            except ValueError:
+                pass
         todo.append(video)
         if len(todo) >= limit:
             break
@@ -903,6 +910,10 @@ def bot_metadata(config, changes, limit=METADATA_PER_RUN):
                 # No hero and no genre: too weak to trust (wrong-film
                 # risk) - keep YouTube data, retry in 30 days.
                 video["metadataCheckedAt"] = today.isoformat()
+                video["metadataCheckedSource"] = meta["source"] if meta else (
+                    "tmdb" if (os.environ.get("TMDB_API_KEY") or
+                               os.environ.get("TMDB_ACCESS_TOKEN"))
+                    else "wikidata")
                 continue
             enriched += 1
             video["metadataSource"] = meta["source"]
