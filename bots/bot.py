@@ -1569,6 +1569,24 @@ def main(argv=None):
         config["notifications"] = []
         changes.append("schema: added empty notifications[]")
     merge_supabase_catalogue(config, changes)
+    # Admin-deleted playlists/categories never resurrect via bot.
+    _deleted = {str(x).lower() for x in
+                (config.get("deletedPlaylists") or []) +
+                (config.get("deletedCategories") or [])}
+    if _deleted:
+        config["categories"] = [c for c in config.get("categories") or []
+                                if str(c).lower() not in _deleted]
+        if isinstance(config.get("playlistImages"), dict):
+            config["playlistImages"] = {
+                k: v for k, v in config["playlistImages"].items()
+                if str(k).lower() not in _deleted}
+        for v in config["videos"]:
+            if str(v.get("playlist") or "").lower() in _deleted:
+                v["playlist"] = ""
+            if str(v.get("category") or "").lower() in _deleted:
+                v["category"] = ""
+        if _deleted & {"anime", "animation"}:
+            config["animeSeasons"] = []
     added = bot_youtube_upload(config, changes)      # 1
     if args.metadata_limit > 0:
         bot_metadata(config, changes, args.metadata_limit)  # 6
