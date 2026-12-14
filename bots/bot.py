@@ -960,6 +960,222 @@ def bot_metadata(config, changes, limit=METADATA_PER_RUN):
     config["videos"] = deduped
 
 
+# ------------------------------------------------------- Korean drama --
+KOREAN_DRAMA_CHANNELS = [
+    {"name": "Korean Crazy Drama", "handle": "@KoreanCrazyDrama",
+     "channelId": "UCKra4xrZaDg74Vph3fbxPIQ"},
+    {"name": "Dubbing House India", "handle": "@DubbingHouseIndia",
+     "channelId": "UCSZSqj-HrTxRKrj-lNkVWcw"},
+    {"name": "F Now Officials", "handle": "@fnowofficials",
+     "channelId": "UCYFIQNsPhE2v2HtuKd4VyuQ"},
+]
+_EP_BAD = re.compile(
+    r"#shorts|\b(shorts?|trailer|teaser|review|ost|behind|moments?|"
+    r"funny|clip|scene|song|promo|announcement|coming soon|live stream)\b",
+    re.I)
+_EP_RE = re.compile(
+    r"^(.+?)\s+(?:season\s*(\d+)\s*)?(?:episode|ep\.?)\s*[-:]?\s*(\d+)\b",
+    re.I)
+_SXE_RE = re.compile(r"^(.+?)\s+s(\d+)\s*e(\d+)\b", re.I)
+
+
+def parse_drama_episode(title):
+    """(drama name, season, episode) for a Hindi/Urdu dubbed full
+    episode title, else None. Shorts/trailers/reviews rejected."""
+    t = str(title or "").strip()
+    if _EP_BAD.search(t):
+        return None
+    if not re.search(r"\b(hindi|urdu)\b", t, re.I):
+        return None
+    for segment in t.split("|"):
+        seg = re.sub(r"#\w+", " ", segment).strip(" -–—")
+        m = _EP_RE.match(seg) or _SXE_RE.match(seg)
+        if not m:
+            continue
+        name = m.group(1).strip(" -–—:\"'")
+        name = re.sub(r"\b(new|latest)\s+(chinese|korean)\s+drama\b", "",
+                      name, flags=re.I).strip(" -–—")
+        if len(name) < 2 or has_non_english_name(name):
+            continue
+        return name.title() if name.isupper() else name, \
+            int(m.group(2) or 1), int(m.group(3))
+    return None
+
+
+def fetch_channel_raw(channel, known_ids):
+    """All channel videos (id/title/duration), paginated like the
+    movie backfill, no movie filters applied."""
+    channel_id = str(channel.get("channelId", "")).strip()
+    page_url = f"https://www.youtube.com/channel/{channel_id}/videos"
+    html = fetch_bytes(page_url, headers=BROWSER_HEADERS).decode(
+        "utf-8", "ignore")
+    m = re.search(r"var ytInitialData = (\{.*?\});</script>", html, re.S)
+    if not m:
+        raise ValueError("ytInitialData not found")
+    data = json.loads(m.group(1))
+    key_m = re.search(r'"INNERTUBE_API_KEY":"([^"]+)"', html)
+    ver_m = re.search(r'"INNERTUBE_CLIENT_VERSION":"([^"]+)"', html)
+    api_key = key_m.group(1) if key_m else ""
+    client_ver = ver_m.group(1) if ver_m else "2.20250101.00.00"
+    items, seen = [], set()
+
+    def collect(page_data):
+        unknown = 0
+        for item in _lockup_items(page_data):
+            vid = item["video_id"]
+            if vid in seen:
+                continue
+            seen.add(vid)
+            items.append(item)
+            if vid not in known_ids:
+                unknown += 1
+        return unknown
+
+    collect(data)
+    token = _continuation_token(data)
+    pages, known_pages = 1, 0
+    while token and api_key and pages < MAX_PAGES_PER_CHANNEL:
+        body = json.dumps({
+            "context": {"client": {"clientName": "WEB",
+                                   "clientVersion": client_ver,
+                                   "hl": "en", "gl": "US"}},
+            "continuation": token}).encode()
+        page_data = None
+        for attempt in range(3):
+            try:
+                raw = fetch_bytes(
+                    "https://www.youtube.com/youtubei/v1/browse"
+                    f"?key={api_key}&prettyPrint=false",
+                    headers={**BROWSER_HEADERS,
+                             "Content-Type": "application/json"},
+                    data=body)
+                page_data = json.loads(raw.decode("utf-8", "ignore"))
+                break
+            except Exception as e:
+                log(f"WARN korean: page {pages + 1} attempt "
+                    f"{attempt + 1} failed: {e}")
+                time.sleep(2 * (attempt + 1))
+        if page_data is None:
+            break
+        pages += 1
+        unknown = collect(page_data)
+        known_pages = known_pages + 1 if unknown == 0 else 0
+        if known_pages >= 3:
+            break
+        new_token = _continuation_token(page_data)
+        if not new_token or new_token == token:
+            break
+        token = new_token
+    log(f"korean: {channel.get('name')} fetched {len(items)} videos "
+        f"over {pages} page(s)")
+    return items
+
+
+def tmdb_tv_poster(name):
+    """Real drama poster from TMDB TV search (key in env), else ''."""
+    api_key = os.environ.get("TMDB_API_KEY", "").strip()
+    token = os.environ.get("TMDB_ACCESS_TOKEN", "").strip()
+    if not api_key and not token:
+        return ""
+    from urllib.parse import quote
+    url = ("https://api.themoviedb.org/3/search/tv?query="
+           + quote(name) + "&include_adult=false")
+    headers = {"Accept": "application/json"}
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    elif api_key:
+        url += f"&api_key={api_key}"
+    try:
+        data = json.loads(fetch_bytes(url, headers=headers))
+        for hit in data.get("results") or []:
+            if hit.get("poster_path"):
+                return "https://image.tmdb.org/t/p/w500" + hit["poster_path"]
+    except Exception as e:
+        log(f"WARN korean: TMDB poster {name!r} failed: {e}")
+    return ""
+
+
+def bot_korean_drama(config, changes):
+    """Korean Drama playlist: Hindi/Urdu dubbed full episodes grouped
+    drama -> season -> episodes sorted. New episodes auto-join the
+    correct season every run. Perfect poster per season (TMDB TV
+    poster, else first episode thumbnail)."""
+    channels = config.setdefault("koreanDramaChannels",
+                                 [dict(c) for c in KOREAN_DRAMA_CHANNELS])
+    seasons = {}
+    known_ids = set()
+    for s in config.get("koreanDramaSeasons") or []:
+        if not isinstance(s, dict):
+            continue
+        key = (str(s.get("name", "")).lower(), int(s.get("season") or 1))
+        eps = {}
+        for e in s.get("episodes") or []:
+            vid = youtube_video_id(e.get("url", ""))
+            if vid:
+                known_ids.add(vid)
+            eps[int(e.get("episode") or 0)] = e
+        seasons[key] = {"name": s.get("name", ""),
+                        "season": key[1],
+                        "picture": s.get("picture", ""),
+                        "episodes": eps}
+    before = sum(len(s["episodes"]) for s in seasons.values())
+    for channel in channels:
+        if not isinstance(channel, dict):
+            continue
+        try:
+            items = fetch_channel_raw(channel, known_ids)
+        except Exception as e:
+            log(f"WARN korean: {channel.get('name')} failed: {e}")
+            continue
+        for item in items:
+            if item["duration"] is not None and item["duration"] < 1200:
+                continue  # full episodes only (>=20 min)
+            parsed = parse_drama_episode(item["title"])
+            if not parsed:
+                continue
+            name, season, episode = parsed
+            key = (name.lower(), season)
+            entry = seasons.setdefault(key, {
+                "name": name, "season": season, "picture": "",
+                "episodes": {}})
+            if episode in entry["episodes"]:
+                continue  # never twice; first copy wins
+            entry["episodes"][episode] = {
+                "url": f"https://www.youtube.com/watch?v={item['video_id']}",
+                "title": f"Episode {episode}",
+                "episode": episode,
+                "thumbnail": youtube_thumbnail(item["video_id"]),
+            }
+            known_ids.add(item["video_id"])
+    out = []
+    for key in sorted(seasons):
+        s = seasons[key]
+        eps = [s["episodes"][n] for n in sorted(s["episodes"]) if n > 0]
+        if not eps:
+            continue
+        picture = s["picture"]
+        if "image.tmdb.org" not in picture:
+            picture = tmdb_tv_poster(s["name"]) or picture or \
+                eps[0].get("thumbnail", "")
+        out.append({"name": s["name"], "season": s["season"],
+                    "picture": picture, "episodes": eps})
+    config["koreanDramaSeasons"] = out
+    total = sum(len(s["episodes"]) for s in out)
+    if out:
+        images = config.setdefault("playlistImages", {})
+        if isinstance(images, dict) and not images.get("Korean Drama"):
+            images["Korean Drama"] = out[0]["picture"]
+        cats = config.setdefault("categories", [])
+        if isinstance(cats, list) and "Korean Drama" not in cats:
+            cats.append("Korean Drama")
+    if total != before:
+        changes.append(f"korean drama: {total} episodes in "
+                       f"{len(out)} season(s)")
+    log(f"korean drama: {total} episodes, {len(out)} season(s): " +
+        ", ".join(f"{s['name']} S{s['season']} ({len(s['episodes'])})"
+                  for s in out[:10]))
+
+
 # ----------------------------------------------------------------- bots ---
 
 def bot_youtube_upload(config, changes):
@@ -1335,6 +1551,7 @@ def main(argv=None):
     added = bot_youtube_upload(config, changes)      # 1
     if args.metadata_limit > 0:
         bot_metadata(config, changes, args.metadata_limit)  # 6
+    bot_korean_drama(config, changes)  # 7 Korean Drama seasons
     bot_thumbnails(config, changes)                  # 2
     bot_subtitles(config, changes)                   # 3
     if args.skip_link_check:
