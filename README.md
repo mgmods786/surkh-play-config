@@ -1,3 +1,11 @@
+# 🎬 WatanFlix Bot — Free Movie, Korean Drama & Anime Season Config for Android
+
+**WatanFlix Bot** is a free, automatic **YouTube movie bot** and public **config.json** for the **WatanFlix Android movie app**. It finds **full Hindi dubbed movies**, **Hollywood Hindi dubbed movies**, **Pashto dubbed movies**, **Korean drama Hindi/Urdu dubbed full episodes**, and **anime / animation seasons** on public YouTube channels, then adds clean English names, real release year, **TMDB real posters**, hero/cast pictures, real categories, and perfect season → episode grouping — automatically every 6 hours with **GitHub Actions** and **Python**.
+
+> 🔎 **Search keywords:** WatanFlix, WatanFlix Bot, free movie app config, Android movie app, Hindi dubbed movies, Hollywood Hindi dubbed, Pashto dubbed movies, Korean drama Hindi dubbed, K-drama full episodes, anime seasons, animation seasons, YouTube movie bot, auto upload bot, TMDB poster bot, movie poster API, GitHub Actions bot, Python bot, config.json, SurkhPlay config, mgmods786.
+
+---
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:1a0000,50:e50914,100:000000&text=WatanFlix%20Bot&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Movies%20%E2%80%A2%20Korean%20Drama%20%E2%80%A2%20Animation%20%E2%80%A2%20Auto%20Updated&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="WatanFlix Bot banner"/>
@@ -288,3 +296,12 @@ The file is rewritten only when something actually changed.
 ![Made with](https://img.shields.io/badge/Made_with-%E2%9D%A4%EF%B8%8F_in_Afghanistan-e50914?style=for-the-badge)
 
 </div>
+
+---
+
+## 🔎 Keywords / Find this repo easily
+
+`watanflix` · `watanflix-bot` · `movie-bot` · `youtube-bot` · `hindi-dubbed-movies` · `hollywood-hindi-dubbed` · `pashto-dubbed` · `korean-drama` · `kdrama` · `anime-seasons` · `animation` · `tmdb` · `movie-poster` · `android-movie-app` · `github-actions` · `python-bot` · `config-json` · `free-movies` · `full-movies` · `surkh-play-config`
+
+**Topics to set on GitHub:** `watanflix`, `movie-bot`, `youtube-bot`, `hindi-dubbed-movies`, `korean-drama`, `anime`, `animation`, `tmdb`, `android`, `github-actions`, `python`, `config`, `free-movies`, `pashto`, `kdrama`
+
