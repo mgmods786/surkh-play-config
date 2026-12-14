@@ -11,7 +11,7 @@
   "videos": [
     {
       "title": "DJ Tillu (2022)",
-      "url": "https://www.youtube.com/watch?v=BzTFg0m1l_8",
+      "url": "https://www.youtube.com/watch?v=FUQW_tTNeuk",
       "thumbnail": "https://image.tmdb.org/t/p/w500/u2PY7lj58h9JngHgoVgSuqswgPH.jpg",
       "category": "Romance",
       "playlist": "HINDI",
@@ -32,29 +32,9 @@
       "subtitles": "auto"
     },
     {
-      "title": "Seethakaathi (2018)",
-      "url": "https://www.youtube.com/watch?v=L7Z33XZbz4A",
-      "thumbnail": "https://upload.wikimedia.org/wikipedia/en/4/47/Seethakaathi_poster.jpg",
-      "category": "Comedy",
-      "playlist": "HINDI",
-      "featured": false,
-      "subtitleUrl": "",
-      "year": 2018,
-      "metadataSource": "wikidata",
-      "metadataId": "Q29468079",
-      "hero": "Vijay Sethupathi",
-      "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Vijay_Sethupathi_at_the_premiere_of_Merry_Christmas_%28cropped%29.jpg/330px-Vijay_Sethupathi_at_the_premiere_of_Merry_Christmas_%28cropped%29.jpg",
-      "cast": [
-        "Vijay Sethupathi",
-        "Mouli",
-        "Archana"
-      ],
-      "subtitles": "auto"
-    },
-    {
       "title": "BAGHEERA Indian Action In (2026)",
-      "url": "https://www.youtube.com/watch?v=vzCL4naM9Xg",
-      "thumbnail": "https://i.ytimg.com/vi/vzCL4naM9Xg/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=f0xvXnFPtHY",
+      "thumbnail": "https://i.ytimg.com/vi/f0xvXnFPtHY/hqdefault.jpg",
       "category": "Action",
       "playlist": "HINDI",
       "featured": false,
@@ -66,7 +46,7 @@
     },
     {
       "title": "Odela Railway Station (2022)",
-      "url": "https://www.youtube.com/watch?v=N1LSgJ3DCxI",
+      "url": "https://www.youtube.com/watch?v=C3JR24c0liw",
       "thumbnail": "https://image.tmdb.org/t/p/w500/3gjt6oKDHccysnj30dj5nik8wem.jpg",
       "category": "Action",
       "playlist": "HINDI",
@@ -87,21 +67,21 @@
       "subtitles": "auto"
     },
     {
-      "title": "Mahesh Babu (2023)",
-      "url": "https://www.youtube.com/watch?v=khUQ0DaV_vc",
-      "thumbnail": "https://i.ytimg.com/vi/khUQ0DaV_vc/hqdefault.jpg",
+      "title": "Mahesh Babu (2024)",
+      "url": "https://www.youtube.com/watch?v=UIQAAhMHG3c",
+      "thumbnail": "https://i.ytimg.com/vi/UIQAAhMHG3c/hqdefault.jpg",
       "category": "Action",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
-      "year": 2023,
+      "year": 2024,
       "metadataCheckedAt": "2026-12-14",
       "metadataCheckedSource": "wikidata",
       "subtitles": "auto"
     },
     {
       "title": "Upendra (1999)",
-      "url": "https://www.youtube.com/watch?v=VFTntoqY3vM",
+      "url": "https://www.youtube.com/watch?v=yac16NRj2CE",
       "thumbnail": "https://image.tmdb.org/t/p/w500/1ZINEcYPJp8XOlsw2emyFuKgEOb.jpg",
       "category": "Thriller",
       "playlist": "HINDI",
@@ -122,15 +102,38 @@
       "subtitles": "auto"
     },
     {
+      "title": "Buried Empire | Full HD Ancient Tomb Action Adventure Movie | Hindi Dubbed Hollywood Film",
+      "url": "https://www.youtube.com/watch?v=dh34Ue3x9Ug",
+      "thumbnail": "https://i.ytimg.com/vi/dh34Ue3x9Ug/hqdefault.jpg",
+      "category": "Action",
+      "playlist": "Hollywood Hindi Dubbed",
+      "featured": false,
+      "subtitleUrl": "",
+      "metadataCheckedAt": "2026-12-14",
+      "metadataCheckedSource": "tmdb",
+      "subtitles": "auto"
+    },
+    {
+      "title": "Python Dominion | Hollywood Full Blockbuster Action Movie in Hindi Dubbed | Survival Thriller Film",
+      "url": "https://www.youtube.com/watch?v=EWDc8-gxFjw",
+      "thumbnail": "https://i.ytimg.com/vi/EWDc8-gxFjw/hqdefault.jpg",
+      "category": "Action",
+      "playlist": "Hollywood Hindi Dubbed",
+      "featured": false,
+      "subtitleUrl": "",
+      "metadataCheckedAt": "2026-12-14",
+      "metadataCheckedSource": "tmdb",
+      "subtitles": "auto"
+    },
+    {
       "title": "Seethakathi (2018)",
-      "url": "https://www.youtube.com/watch?v=34xDhvMDRz0",
+      "url": "https://www.youtube.com/watch?v=L7Z33XZbz4A",
       "thumbnail": "https://image.tmdb.org/t/p/w500/klSRQv1l8Bd8A1n7SOfGb4wbmEp.jpg",
       "category": "Comedy",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
       "year": 2018,
-      "subtitles": "auto",
       "metadataSource": "tmdb",
       "metadataId": "497227",
       "hero": "Vijay Sethupathi",
@@ -141,7 +144,8 @@
         "Archana",
         "Sutharshi Ignatious",
         "Sunil"
-      ]
+      ],
+      "subtitles": "auto"
     },
     {
       "title": "MCA Nani",
@@ -15361,7 +15365,7 @@
       "subtitleUrl": "",
       "subtitles": "auto",
       "metadataCheckedAt": "2026-12-14",
-      "metadataCheckedSource": "tmdb"
+      "metadataCheckedSource": "wikidata"
     },
     {
       "title": "VIP 2",
@@ -16597,7 +16601,8 @@
         "Raveena Tandon",
         "Srinidhi Shetty",
         "Ramachandra Raju"
-      ]
+      ],
+      "metadataCheckedAt": "2026-12-14"
     },
     {
       "title": "Pyar Ka Devta (1990)",
@@ -20431,6 +20436,11 @@
   "notifications": [
     {
       "title": "New videos on WatanFlix",
+      "body": "7 new videos added: DJ Tillu (2022), BAGHEERA Indian Action In (2026), Odela Railway Station (2022), and 4 more",
+      "date": "2026-12-14T13:46:13Z"
+    },
+    {
+      "title": "New videos on WatanFlix",
       "body": "6 new videos added: DJ Tillu (2022), Seethakaathi (2018), BAGHEERA Indian Action In (2026), and 3 more",
       "date": "2026-12-14T03:34:01Z"
     },
@@ -21315,6 +21325,12 @@
           "title": "Episode 1",
           "episode": 1,
           "thumbnail": "https://i.ytimg.com/vi/LHLAh7wTY8o/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=vy9SesI-EtU",
+          "title": "Episode 2",
+          "episode": 2,
+          "thumbnail": "https://i.ytimg.com/vi/vy9SesI-EtU/hqdefault.jpg"
         }
       ]
     },
@@ -22075,6 +22091,7 @@
     "EOmj5RTcTRE",
     "EQPmz4XIn78",
     "ETlTUfNPWEs",
+    "EWDc8-gxFjw",
     "EWlQHZC9fr0",
     "EYmPA7gghvA",
     "EZ9_XGi50xo",
@@ -22610,6 +22627,7 @@
     "d_aBl3WnB6M",
     "da2nQ49Gkvg",
     "dbBUHT9R4uo",
+    "dh34Ue3x9Ug",
     "dkbfCTGSpNY",
     "dmmUFTSx8Ow",
     "dn9ygZn44FM",
@@ -35759,6 +35777,32 @@
       ]
     },
     {
+      "name": "Aag Mein Phansi Tara Mrityunjay Ne Toda Maunvrat",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/k8Ae4NXKYbE/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=k8Ae4NXKYbE",
+          "title": "Episode 77",
+          "episode": 77,
+          "thumbnail": "https://i.ytimg.com/vi/k8Ae4NXKYbE/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Aditya Pratap Singh Ne Khareed Liya Saara Cement",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/-IxnOvY8qXU/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=-IxnOvY8qXU",
+          "title": "Episode 67",
+          "episode": 67,
+          "thumbnail": "https://i.ytimg.com/vi/-IxnOvY8qXU/hqdefault.jpg"
+        }
+      ]
+    },
+    {
       "name": "Advocate Anjali Awasthi",
       "season": 1,
       "picture": "https://i.ytimg.com/vi/iXomG-LAEk8/hqdefault.jpg",
@@ -35880,6 +35924,422 @@
       ]
     },
     {
+      "name": "Agam Aur Nimrit Aa Rahe Hain Aur Qareeb",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/dyI0IFqsUro/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=dyI0IFqsUro",
+          "title": "Episode 109",
+          "episode": 109,
+          "thumbnail": "https://i.ytimg.com/vi/dyI0IFqsUro/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Agam Aur Nimrit Ka Divorce Hua Final",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/7L7EjcPxWHI/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=7L7EjcPxWHI",
+          "title": "Episode 105",
+          "episode": 105,
+          "thumbnail": "https://i.ytimg.com/vi/7L7EjcPxWHI/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Agam Aur Nimrit Ka Nahin Hua Divorce",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/-PXienTWInw/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=-PXienTWInw",
+          "title": "Episode 107",
+          "episode": 107,
+          "thumbnail": "https://i.ytimg.com/vi/-PXienTWInw/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Agam Aur Nimrit Ke Beech Badhi Nazdeekiyan",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/qCFfhJbzcjQ/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=qCFfhJbzcjQ",
+          "title": "Episode 92",
+          "episode": 92,
+          "thumbnail": "https://i.ytimg.com/vi/qCFfhJbzcjQ/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Agam Aur Nimrit Ne Khola Naya Dhaba",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/uCIkbAOvJ18/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=uCIkbAOvJ18",
+          "title": "Episode 94",
+          "episode": 94,
+          "thumbnail": "https://i.ytimg.com/vi/uCIkbAOvJ18/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Agam Ko Nahin Hai Nimrit Ki Maut Ka Yaqeen",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/n0JzMG-lvdY/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=n0JzMG-lvdY",
+          "title": "Episode 117",
+          "episode": 117,
+          "thumbnail": "https://i.ytimg.com/vi/n0JzMG-lvdY/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Agam Ne 72 Ghante Cycle Chalaakar Jeeta Inaam",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/QnWVDI7b2To/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=QnWVDI7b2To",
+          "title": "Episode 91",
+          "episode": 91,
+          "thumbnail": "https://i.ytimg.com/vi/QnWVDI7b2To/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Agam Ne Amrit Ko Kaha Matlabi Aur Sadakchhaap Aurat",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/3otkzc5KnkE/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=3otkzc5KnkE",
+          "title": "Episode 87",
+          "episode": 87,
+          "thumbnail": "https://i.ytimg.com/vi/3otkzc5KnkE/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Agam Ne Apni Maa Ke Liye Nimrit Ko Dhoondha",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/E7jo2NRwiz0/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=E7jo2NRwiz0",
+          "title": "Episode 106",
+          "episode": 106,
+          "thumbnail": "https://i.ytimg.com/vi/E7jo2NRwiz0/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Agam Ne Banaaya Amrit Ka Pardafaash Karne Ka Plan",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/3Nj5auj87H8/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=3Nj5auj87H8",
+          "title": "Episode 111",
+          "episode": 111,
+          "thumbnail": "https://i.ytimg.com/vi/3Nj5auj87H8/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Agam Ne Nimrit Ko Diya Shocking Ultimatum",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/852nEqz1E-E/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=852nEqz1E-E",
+          "title": "Episode 101",
+          "episode": 101,
+          "thumbnail": "https://i.ytimg.com/vi/852nEqz1E-E/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Agam Ne Nimrit Ko Gift Ki Bangles",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/Pylo6TxkINg/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=Pylo6TxkINg",
+          "title": "Episode 95",
+          "episode": 95,
+          "thumbnail": "https://i.ytimg.com/vi/Pylo6TxkINg/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Agam Ne Nimrit Se Kiya Apne Pyaar Ka Izhaar",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/2g_8Mp-z_Z8/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=2g_8Mp-z_Z8",
+          "title": "Episode 110",
+          "episode": 110,
+          "thumbnail": "https://i.ytimg.com/vi/2g_8Mp-z_Z8/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Agam Ne Nimrit Se Kiya Pyaar Ka Izhaar",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/tUx9DBXfEH0/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=tUx9DBXfEH0",
+          "title": "Episode 108",
+          "episode": 108,
+          "thumbnail": "https://i.ytimg.com/vi/tUx9DBXfEH0/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Amrit Ka Sach Aaya Poore Parivaar Ke Saamne",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/igORJwGn1sI/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=igORJwGn1sI",
+          "title": "Episode 114",
+          "episode": 114,
+          "thumbnail": "https://i.ytimg.com/vi/igORJwGn1sI/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Amrit Kaise Karegi 25 Lakh Ka Intezaam",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/evMcHSNwEak/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=evMcHSNwEak",
+          "title": "Episode 112",
+          "episode": 112,
+          "thumbnail": "https://i.ytimg.com/vi/evMcHSNwEak/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Amrit Ne Nimrit Ko Diya Pahaadi Se Dhakka",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/uMda61fUbjM/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=uMda61fUbjM",
+          "title": "Episode 116",
+          "episode": 116,
+          "thumbnail": "https://i.ytimg.com/vi/uMda61fUbjM/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Anita Mishra Angoori Manmohan Tiwari - And TV",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/439VueOzXG0/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=439VueOzXG0",
+          "title": "Episode 2670",
+          "episode": 2670,
+          "thumbnail": "https://i.ytimg.com/vi/439VueOzXG0/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Apne Beqasoor Pati Ko Phaansi Par Chadhte Huye Nahin Dekh Sakti Tara",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/OKxzG4YnNzw/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=OKxzG4YnNzw",
+          "title": "Episode 82",
+          "episode": 82,
+          "thumbnail": "https://i.ytimg.com/vi/OKxzG4YnNzw/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Apne Bhakton Ke Sameep Rahengi Maa Vaishanodevi",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/TRGRWDWE4K0/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=TRGRWDWE4K0",
+          "title": "Episode 158",
+          "episode": 158,
+          "thumbnail": "https://i.ytimg.com/vi/TRGRWDWE4K0/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Arjun Ne Joota Chhupaai Ke Liye Diya 51 000 Ka Shagun",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/UfvVO5oOCtU/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=UfvVO5oOCtU",
+          "title": "Episode 121",
+          "episode": 121,
+          "thumbnail": "https://i.ytimg.com/vi/UfvVO5oOCtU/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Arjun Ne Lakshmi Ki Mehndi Mein Dhoondha Apna Naam",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/FMRslNRDiXQ/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=FMRslNRDiXQ",
+          "title": "Episode 115",
+          "episode": 115,
+          "thumbnail": "https://i.ytimg.com/vi/FMRslNRDiXQ/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Arjun Ne Solve Ki Saraswati Ki Problem",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/lY8ioM7T9B4/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=lY8ioM7T9B4",
+          "title": "Episode 104",
+          "episode": 104,
+          "thumbnail": "https://i.ytimg.com/vi/lY8ioM7T9B4/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Armaan Aur Shilpa Ke Panchgani Jaane Par Riddhima Hui Upset",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/tYme0BrhOSg/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=tYme0BrhOSg",
+          "title": "Episode 677",
+          "episode": 677,
+          "thumbnail": "https://i.ytimg.com/vi/tYme0BrhOSg/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Armaan Banaayega Shilpa Ko Fake Girlfriend",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/IrfIInItMk0/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=IrfIInItMk0",
+          "title": "Episode 676",
+          "episode": 676,
+          "thumbnail": "https://i.ytimg.com/vi/IrfIInItMk0/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Armaan Ko Lekar Riddhima Ke Obsession Par Sid Ka Gussa Aur Dard",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/Tk91COEAo54/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=Tk91COEAo54",
+          "title": "Episode 678",
+          "episode": 678,
+          "thumbnail": "https://i.ytimg.com/vi/Tk91COEAo54/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Armaan Malik Ne Phir Shuroo Ki Street Fight",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/WcdGoFPXOTM/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=WcdGoFPXOTM",
+          "title": "Episode 670",
+          "episode": 670,
+          "thumbnail": "https://i.ytimg.com/vi/WcdGoFPXOTM/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Armaan Ne Riddhima Ko Di Apne Dil Ki Sunne Ki Salaah",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/mat0dZ8SAJ4/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=mat0dZ8SAJ4",
+          "title": "Episode 691",
+          "episode": 691,
+          "thumbnail": "https://i.ytimg.com/vi/mat0dZ8SAJ4/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Armaan Ne Riddhima Ko Thehraya Apni Haalat Ka Zimedaar",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/xdUJ71iqKM8/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=xdUJ71iqKM8",
+          "title": "Episode 671",
+          "episode": 671,
+          "thumbnail": "https://i.ytimg.com/vi/xdUJ71iqKM8/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Armaan Ne Shilpa Par Lagaaya Cheating Ka Ilzam",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/vMwQwRayCLc/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=vMwQwRayCLc",
+          "title": "Episode 666",
+          "episode": 666,
+          "thumbnail": "https://i.ytimg.com/vi/vMwQwRayCLc/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Armaan Ya Riddhima Kaun Hoga Discipline Ka In-charge",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/qlSc0SJhwIQ/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=qlSc0SJhwIQ",
+          "title": "Episode 668",
+          "episode": 668,
+          "thumbnail": "https://i.ytimg.com/vi/qlSc0SJhwIQ/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Armaan-Shilpa Ke Beech Badh Rahi Hain Nazdeekiyaan",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/tjkhQuCLLEk/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=tjkhQuCLLEk",
+          "title": "Episode 664",
+          "episode": 664,
+          "thumbnail": "https://i.ytimg.com/vi/tjkhQuCLLEk/hqdefault.jpg"
+        }
+      ]
+    },
+    {
       "name": "Balika Vadhu",
       "season": 1,
       "picture": "https://i.ytimg.com/vi/NciQsVDSG0Y/hqdefault.jpg",
@@ -35948,6 +36408,19 @@
       ]
     },
     {
+      "name": "Beeji Ne Manju Ko Paise Dene Par Machaaya Hungama",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/2Noxm_RfLY8/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=2Noxm_RfLY8",
+          "title": "Episode 106",
+          "episode": 106,
+          "thumbnail": "https://i.ytimg.com/vi/2Noxm_RfLY8/hqdefault.jpg"
+        }
+      ]
+    },
+    {
       "name": "Bepannaah",
       "season": 1,
       "picture": "https://i.ytimg.com/vi/prslkQKhw9U/hqdefault.jpg",
@@ -35987,6 +36460,240 @@
           "title": "Episode 54",
           "episode": 54,
           "thumbnail": "https://i.ytimg.com/vi/_5eTYNJ5mm8/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Betiyon Ko Bachaane Ke Liye Rangeela Ne Bulaya Bal Kalyaan Vibhag Ko",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/06LJyNQM9uI/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=06LJyNQM9uI",
+          "title": "Episode 116",
+          "episode": 116,
+          "thumbnail": "https://i.ytimg.com/vi/06LJyNQM9uI/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Bhairavnath Ko Kyun Nahin Huye Vaishnavi Ke Darshan",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/ckz5-OGE8NE/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=ckz5-OGE8NE",
+          "title": "Episode 150",
+          "episode": 150,
+          "thumbnail": "https://i.ytimg.com/vi/ckz5-OGE8NE/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Bhairavnath Ne Tyaga Guru Gorakhnath Ka Shishyatva",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/9p9fhd0Xuzo/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=9p9fhd0Xuzo",
+          "title": "Episode 154",
+          "episode": 154,
+          "thumbnail": "https://i.ytimg.com/vi/9p9fhd0Xuzo/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Bhairavnath Ne Utpann Kiya Kanya-Poojan Mein Vighn",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/uSFvWL7KsmU/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=uSFvWL7KsmU",
+          "title": "Episode 151",
+          "episode": 151,
+          "thumbnail": "https://i.ytimg.com/vi/uSFvWL7KsmU/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Bhanvari Devi Ne Accept Kiya Apna Crime",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/Ssr1BXsV2pA/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=Ssr1BXsV2pA",
+          "title": "Episode 53",
+          "episode": 53,
+          "thumbnail": "https://i.ytimg.com/vi/Ssr1BXsV2pA/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Bhanvari Devi Ne Bridge Ki Zameen Par Dabvaai Laash",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/44QkR0_5Ev0/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=44QkR0_5Ev0",
+          "title": "Episode 64",
+          "episode": 64,
+          "thumbnail": "https://i.ytimg.com/vi/44QkR0_5Ev0/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Bhanvari Devi Ne Thukraai Imandari Ki Roti",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/sh-S-46RMkY/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=sh-S-46RMkY",
+          "title": "Episode 58",
+          "episode": 58,
+          "thumbnail": "https://i.ytimg.com/vi/sh-S-46RMkY/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Bhanvari Ne Milaya Aditya Pratap Singh Se Haath",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/1D5OzQu5iYI/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=1D5OzQu5iYI",
+          "title": "Episode 60",
+          "episode": 60,
+          "thumbnail": "https://i.ytimg.com/vi/1D5OzQu5iYI/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Bhanvari Ne Vikas Ko Nikaala Ghar Se Baahar",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/9JkDgGATNWI/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=9JkDgGATNWI",
+          "title": "Episode 71",
+          "episode": 71,
+          "thumbnail": "https://i.ytimg.com/vi/9JkDgGATNWI/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Bharti Ke Vaishnodevi Jaane Par Krodhit Hua Devendra",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/lkjg82Iqwjc/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=lkjg82Iqwjc",
+          "title": "Episode 171",
+          "episode": 171,
+          "thumbnail": "https://i.ytimg.com/vi/lkjg82Iqwjc/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Bharti Ki Shaadi Mein Maa Vaishodevi Ne Diye Darshan",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/uA3c8ES3FMY/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=uA3c8ES3FMY",
+          "title": "Episode 170",
+          "episode": 170,
+          "thumbnail": "https://i.ytimg.com/vi/uA3c8ES3FMY/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Bharti Ne Jyoti Devi Ka Vivah-Prastav Kyun Thukraaya",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/hIJDbfl8OkA/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=hIJDbfl8OkA",
+          "title": "Episode 167",
+          "episode": 167,
+          "thumbnail": "https://i.ytimg.com/vi/hIJDbfl8OkA/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Bharti Ne Ki Shulu Ki Sahaayeta",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/MnXi6WrD5dU/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=MnXi6WrD5dU",
+          "title": "Episode 161",
+          "episode": 161,
+          "thumbnail": "https://i.ytimg.com/vi/MnXi6WrD5dU/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Bhima Ne Banaaya Bharti Aur Shulu Ko Bandi",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/LWA4edqpZ-E/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=LWA4edqpZ-E",
+          "title": "Episode 166",
+          "episode": 166,
+          "thumbnail": "https://i.ytimg.com/vi/LWA4edqpZ-E/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Bina Mantra Aur Pandit Ke Hoga Bharti Ka Vivah",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/iNbq5yR3j7I/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=iNbq5yR3j7I",
+          "title": "Episode 168",
+          "episode": 168,
+          "thumbnail": "https://i.ytimg.com/vi/iNbq5yR3j7I/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Boys Vs Girls Rugby Challenge Mein Kaun Jeetega",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/mDKrLq06vFE/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=mDKrLq06vFE",
+          "title": "Episode 688",
+          "episode": 688,
+          "thumbnail": "https://i.ytimg.com/vi/mDKrLq06vFE/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Cement Ke Liye Shraddha Ne Beche Apni Shaadi Ke Gehne",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/4wjMn7NlUlE/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=4wjMn7NlUlE",
+          "title": "Episode 69",
+          "episode": 69,
+          "thumbnail": "https://i.ytimg.com/vi/4wjMn7NlUlE/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Cement Shortage Se Pareshaan Hua Sher Singh",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/nhQ7SwhkqBk/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=nhQ7SwhkqBk",
+          "title": "Episode 68",
+          "episode": 68,
+          "thumbnail": "https://i.ytimg.com/vi/nhQ7SwhkqBk/hqdefault.jpg"
         }
       ]
     },
@@ -36034,6 +36741,280 @@
       ]
     },
     {
+      "name": "Chiku Ke Papa Kaun Hain Suyash Ya Vidhaan",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/nl59zWbDk9U/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=nl59zWbDk9U",
+          "title": "Episode 247",
+          "episode": 247,
+          "thumbnail": "https://i.ytimg.com/vi/nl59zWbDk9U/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Damru Ke Apmaan Par Garji Lali",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/UAGMSikYPmw/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=UAGMSikYPmw",
+          "title": "Episode 177",
+          "episode": 177,
+          "thumbnail": "https://i.ytimg.com/vi/UAGMSikYPmw/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Dangal TV Channel",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/yfczvUnsSts/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=yfczvUnsSts",
+          "title": "Episode 50",
+          "episode": 50,
+          "thumbnail": "https://i.ytimg.com/vi/yfczvUnsSts/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=wxbakLAMR7g",
+          "title": "Episode 51",
+          "episode": 51,
+          "thumbnail": "https://i.ytimg.com/vi/wxbakLAMR7g/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=H-SOJ2IEGao",
+          "title": "Episode 52",
+          "episode": 52,
+          "thumbnail": "https://i.ytimg.com/vi/H-SOJ2IEGao/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=PPrizzdPYJI",
+          "title": "Episode 53",
+          "episode": 53,
+          "thumbnail": "https://i.ytimg.com/vi/PPrizzdPYJI/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=_4A736Gjuvw",
+          "title": "Episode 54",
+          "episode": 54,
+          "thumbnail": "https://i.ytimg.com/vi/_4A736Gjuvw/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=GlSDmGa-3yo",
+          "title": "Episode 55",
+          "episode": 55,
+          "thumbnail": "https://i.ytimg.com/vi/GlSDmGa-3yo/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ZYL0DXo-bxI",
+          "title": "Episode 56",
+          "episode": 56,
+          "thumbnail": "https://i.ytimg.com/vi/ZYL0DXo-bxI/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=M8gQkTFhT8E",
+          "title": "Episode 57",
+          "episode": 57,
+          "thumbnail": "https://i.ytimg.com/vi/M8gQkTFhT8E/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=EO3HDLdIysg",
+          "title": "Episode 58",
+          "episode": 58,
+          "thumbnail": "https://i.ytimg.com/vi/EO3HDLdIysg/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=G9Fc0JOOjgA",
+          "title": "Episode 59",
+          "episode": 59,
+          "thumbnail": "https://i.ytimg.com/vi/G9Fc0JOOjgA/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Us5t2RuN5ZI",
+          "title": "Episode 60",
+          "episode": 60,
+          "thumbnail": "https://i.ytimg.com/vi/Us5t2RuN5ZI/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=1Ic_X3otxHs",
+          "title": "Episode 61",
+          "episode": 61,
+          "thumbnail": "https://i.ytimg.com/vi/1Ic_X3otxHs/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Devender Ne Diya Bharti Ke Mandir Ko Jalaane Ka Aadesh",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/CvzdJ-T50aE/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=CvzdJ-T50aE",
+          "title": "Episode 178",
+          "episode": 178,
+          "thumbnail": "https://i.ytimg.com/vi/CvzdJ-T50aE/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Devika Aur Ravi Huye Washroom Mein Lock",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/Ib6suoW2ryY/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=Ib6suoW2ryY",
+          "title": "Episode 105",
+          "episode": 105,
+          "thumbnail": "https://i.ytimg.com/vi/Ib6suoW2ryY/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Devika Aur Ravi Ki Shaadi Hui Sampann",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/Jg37Fplq2w8/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=Jg37Fplq2w8",
+          "title": "Episode 89",
+          "episode": 89,
+          "thumbnail": "https://i.ytimg.com/vi/Jg37Fplq2w8/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Devika Ke Halwe Mein Mirch Kisne Daali",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/lhnVOa7E64k/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=lhnVOa7E64k",
+          "title": "Episode 97",
+          "episode": 97,
+          "thumbnail": "https://i.ytimg.com/vi/lhnVOa7E64k/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Devika Ke Pagpheron Ke Liye Beeji Ne Kiya Inkaar",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/PbxCnQ5unLw/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=PbxCnQ5unLw",
+          "title": "Episode 99",
+          "episode": 99,
+          "thumbnail": "https://i.ytimg.com/vi/PbxCnQ5unLw/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Devika Ki Aankhon Mein Dard Dekhkar Pareshaan Hua Ravi",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/GzDF7D4oVr0/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=GzDF7D4oVr0",
+          "title": "Episode 94",
+          "episode": 94,
+          "thumbnail": "https://i.ytimg.com/vi/GzDF7D4oVr0/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Devika Ko Bachaane Ke Liye Ravi Ne Jode Saket Ke Aage Haath",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/PZBvgA8u8GI/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=PZBvgA8u8GI",
+          "title": "Episode 84",
+          "episode": 84,
+          "thumbnail": "https://i.ytimg.com/vi/PZBvgA8u8GI/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Devika Nahin Maanti Ravi Ko Apna Pati",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/IYx20MHEfeo/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=IYx20MHEfeo",
+          "title": "Episode 96",
+          "episode": 96,
+          "thumbnail": "https://i.ytimg.com/vi/IYx20MHEfeo/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Devika Ne Ravi Ke Apology Drama Ko Kiya Reject",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/23yTzjynYZ8/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=23yTzjynYZ8",
+          "title": "Episode 103",
+          "episode": 103,
+          "thumbnail": "https://i.ytimg.com/vi/23yTzjynYZ8/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Devika Ne Ravi Ke Iradon Par Uthaye Sawaal",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/MMoCrj2OYgw/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=MMoCrj2OYgw",
+          "title": "Episode 95",
+          "episode": 95,
+          "thumbnail": "https://i.ytimg.com/vi/MMoCrj2OYgw/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Devika Ne Ravi Ko Gift Chhupate Pakda",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/QI-AJIFqEic/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=QI-AJIFqEic",
+          "title": "Episode 104",
+          "episode": 104,
+          "thumbnail": "https://i.ytimg.com/vi/QI-AJIFqEic/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Devki Nahin Toh Yashoda Banegi Sayuri",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/267p2NmtOKs/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=267p2NmtOKs",
+          "title": "Episode 219",
+          "episode": 219,
+          "thumbnail": "https://i.ytimg.com/vi/267p2NmtOKs/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Dhaba Band Hone Par Nimrit Ne Diya Agam Ko Hausla",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/KqBJU1ioPu0/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=KqBJU1ioPu0",
+          "title": "Episode 96",
+          "episode": 96,
+          "thumbnail": "https://i.ytimg.com/vi/KqBJU1ioPu0/hqdefault.jpg"
+        }
+      ]
+    },
+    {
       "name": "Dil se dil tak",
       "season": 1,
       "picture": "https://i.ytimg.com/vi/v3ptPCwSyOc/hqdefault.jpg",
@@ -36073,6 +37054,19 @@
           "title": "Episode 42",
           "episode": 42,
           "thumbnail": "https://i.ytimg.com/vi/FXYmNUR_eo8/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Divorce Papers Dekhkar Agam Hua Shocked",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/cp_P9w9Pw_c/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=cp_P9w9Pw_c",
+          "title": "Episode 104",
+          "episode": 104,
+          "thumbnail": "https://i.ytimg.com/vi/cp_P9w9Pw_c/hqdefault.jpg"
         }
       ]
     },
@@ -36598,6 +37592,71 @@
           "title": "Episode 41",
           "episode": 41,
           "thumbnail": "https://i.ytimg.com/vi/PfkYArQ5AMA/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Ek Mahine Baad Aaya Shraddha Ko Hosh",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/lyq_ozr6Xb0/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=lyq_ozr6Xb0",
+          "title": "Episode 77",
+          "episode": 77,
+          "thumbnail": "https://i.ytimg.com/vi/lyq_ozr6Xb0/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Ganga Mai Ki Betiyan",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/AeVIozDodNg/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=AeVIozDodNg",
+          "title": "Episode 444",
+          "episode": 444,
+          "thumbnail": "https://i.ytimg.com/vi/AeVIozDodNg/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Garbh Gufa Mein Vaishnavi Ne Ki Sadhana Aur Hanumanji Baney Prahari",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/RLbgPlj7Ffk/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=RLbgPlj7Ffk",
+          "title": "Episode 155",
+          "episode": 155,
+          "thumbnail": "https://i.ytimg.com/vi/RLbgPlj7Ffk/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Geeta Ne Ghar Se Bhaagne Mein Ki Jahnavi Ki Madad",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/zgtUlTP00Dw/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=zgtUlTP00Dw",
+          "title": "Episode 99",
+          "episode": 99,
+          "thumbnail": "https://i.ytimg.com/vi/zgtUlTP00Dw/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Ghar Mein Aayi Ek Bachchi Kaun Hain Iske Papa",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/RG4FKTU9Nt4/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=RG4FKTU9Nt4",
+          "title": "Episode 246",
+          "episode": 246,
+          "thumbnail": "https://i.ytimg.com/vi/RG4FKTU9Nt4/hqdefault.jpg"
         }
       ]
     },
@@ -37641,6 +38700,155 @@
       ]
     },
     {
+      "name": "Godown Mein Pooja Pandey Ka Chakraaya Sar",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/D4iHaPLIH4Y/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=D4iHaPLIH4Y",
+          "title": "Episode 47",
+          "episode": 47,
+          "thumbnail": "https://i.ytimg.com/vi/D4iHaPLIH4Y/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Hamari Bhabhi Number 1",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/88sMql8RYLo/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=88sMql8RYLo",
+          "title": "Episode 79",
+          "episode": 79,
+          "thumbnail": "https://i.ytimg.com/vi/88sMql8RYLo/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=UVyYz1acsWM",
+          "title": "Episode 80",
+          "episode": 80,
+          "thumbnail": "https://i.ytimg.com/vi/UVyYz1acsWM/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=mYQ2kCm5TJE",
+          "title": "Episode 81",
+          "episode": 81,
+          "thumbnail": "https://i.ytimg.com/vi/mYQ2kCm5TJE/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=lQr0ve5OBTg",
+          "title": "Episode 82",
+          "episode": 82,
+          "thumbnail": "https://i.ytimg.com/vi/lQr0ve5OBTg/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=y7Lq5NGjynY",
+          "title": "Episode 83",
+          "episode": 83,
+          "thumbnail": "https://i.ytimg.com/vi/y7Lq5NGjynY/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=pzOHrlToHlE",
+          "title": "Episode 84",
+          "episode": 84,
+          "thumbnail": "https://i.ytimg.com/vi/pzOHrlToHlE/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=HJ-jOdHtlYA",
+          "title": "Episode 85",
+          "episode": 85,
+          "thumbnail": "https://i.ytimg.com/vi/HJ-jOdHtlYA/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=oVlR4mth2jA",
+          "title": "Episode 86",
+          "episode": 86,
+          "thumbnail": "https://i.ytimg.com/vi/oVlR4mth2jA/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=DZgCmrgolHU",
+          "title": "Episode 87",
+          "episode": 87,
+          "thumbnail": "https://i.ytimg.com/vi/DZgCmrgolHU/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=NwqGbsLP7Y8",
+          "title": "Episode 88",
+          "episode": 88,
+          "thumbnail": "https://i.ytimg.com/vi/NwqGbsLP7Y8/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Njo9ywn9xj0",
+          "title": "Episode 89",
+          "episode": 89,
+          "thumbnail": "https://i.ytimg.com/vi/Njo9ywn9xj0/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=kCDpFrKp8ns",
+          "title": "Episode 90",
+          "episode": 90,
+          "thumbnail": "https://i.ytimg.com/vi/kCDpFrKp8ns/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Hanumanji Aur Bhairavnath Ke Madhya Hua Mahayuddh",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/EM9-w7LeHAk/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=EM9-w7LeHAk",
+          "title": "Episode 156",
+          "episode": 156,
+          "thumbnail": "https://i.ytimg.com/vi/EM9-w7LeHAk/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Indian Idol Legends Return",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/deOj5Cd2PNA/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=deOj5Cd2PNA",
+          "title": "Episode 6",
+          "episode": 6,
+          "thumbnail": "https://i.ytimg.com/vi/deOj5Cd2PNA/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=xVTHOEjV-cI",
+          "title": "Episode 7",
+          "episode": 7,
+          "thumbnail": "https://i.ytimg.com/vi/xVTHOEjV-cI/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=xAbWbWSRaTw",
+          "title": "Episode 8",
+          "episode": 8,
+          "thumbnail": "https://i.ytimg.com/vi/xAbWbWSRaTw/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=cBIqS97QNC8",
+          "title": "Episode 9",
+          "episode": 9,
+          "thumbnail": "https://i.ytimg.com/vi/cBIqS97QNC8/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Inspector Happu Singh Kamlesh - And TV",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/oOAV72jPoGY/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=oOAV72jPoGY",
+          "title": "Episode 1621",
+          "episode": 1621,
+          "thumbnail": "https://i.ytimg.com/vi/oOAV72jPoGY/hqdefault.jpg"
+        }
+      ]
+    },
+    {
       "name": "Internet wala love",
       "season": 1,
       "picture": "https://i.ytimg.com/vi/H3ZXXawpAf8/hqdefault.jpg",
@@ -37680,6 +38888,85 @@
           "title": "Episode 39",
           "episode": 39,
           "thumbnail": "https://i.ytimg.com/vi/sebDETYrtzE/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Ishq Junooni",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/k7nsWw-YEjc/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=k7nsWw-YEjc",
+          "title": "Episode 266",
+          "episode": 266,
+          "thumbnail": "https://i.ytimg.com/vi/k7nsWw-YEjc/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Euf1ylVuXv0",
+          "title": "Episode 267",
+          "episode": 267,
+          "thumbnail": "https://i.ytimg.com/vi/Euf1ylVuXv0/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=1XKnBHIP-pM",
+          "title": "Episode 268",
+          "episode": 268,
+          "thumbnail": "https://i.ytimg.com/vi/1XKnBHIP-pM/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=jRX96R2EktE",
+          "title": "Episode 269",
+          "episode": 269,
+          "thumbnail": "https://i.ytimg.com/vi/jRX96R2EktE/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=dAgblv5Avc8",
+          "title": "Episode 270",
+          "episode": 270,
+          "thumbnail": "https://i.ytimg.com/vi/dAgblv5Avc8/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=TIm1Znsk-mk",
+          "title": "Episode 271",
+          "episode": 271,
+          "thumbnail": "https://i.ytimg.com/vi/TIm1Znsk-mk/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=TlmO1YNGfUg",
+          "title": "Episode 272",
+          "episode": 272,
+          "thumbnail": "https://i.ytimg.com/vi/TlmO1YNGfUg/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=E364_HD4sNg",
+          "title": "Episode 273",
+          "episode": 273,
+          "thumbnail": "https://i.ytimg.com/vi/E364_HD4sNg/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=tJkg2gBPewk",
+          "title": "Episode 274",
+          "episode": 274,
+          "thumbnail": "https://i.ytimg.com/vi/tJkg2gBPewk/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=etFNCzeXSJU",
+          "title": "Episode 275",
+          "episode": 275,
+          "thumbnail": "https://i.ytimg.com/vi/etFNCzeXSJU/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=sDWqBGbMSLc",
+          "title": "Episode 276",
+          "episode": 276,
+          "thumbnail": "https://i.ytimg.com/vi/sDWqBGbMSLc/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=djww6Sx7_Rk",
+          "title": "Episode 277",
+          "episode": 277,
+          "thumbnail": "https://i.ytimg.com/vi/djww6Sx7_Rk/hqdefault.jpg"
         }
       ]
     },
@@ -38022,6 +39309,84 @@
       ]
     },
     {
+      "name": "Jagir Bankar Aaya Lugaai",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/MIlXQFXDFF4/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=MIlXQFXDFF4",
+          "title": "Episode 117",
+          "episode": 117,
+          "thumbnail": "https://i.ytimg.com/vi/MIlXQFXDFF4/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Jagir Ne Khola Apne Bachpan Ka Raaz",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/dqN-9CCAMSc/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=dqN-9CCAMSc",
+          "title": "Episode 118",
+          "episode": 118,
+          "thumbnail": "https://i.ytimg.com/vi/dqN-9CCAMSc/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Jahnavi Ke Call Se Gharwale Hue Shocked",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/JtXtsmZxnLM/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=JtXtsmZxnLM",
+          "title": "Episode 110",
+          "episode": 110,
+          "thumbnail": "https://i.ytimg.com/vi/JtXtsmZxnLM/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Jahnavi Ke Ghar Chhodne Se Paagal Hua Viraj",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/TjfuyOM8Nm0/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=TjfuyOM8Nm0",
+          "title": "Episode 100",
+          "episode": 100,
+          "thumbnail": "https://i.ytimg.com/vi/TjfuyOM8Nm0/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Jahnavi Ki Fake DNA Report",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/6P_puXRiuxU/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=6P_puXRiuxU",
+          "title": "Episode 103",
+          "episode": 103,
+          "thumbnail": "https://i.ytimg.com/vi/6P_puXRiuxU/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Jahnavi Ne Liya Ek Risky Decision",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/kmdb4tHDBM0/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=kmdb4tHDBM0",
+          "title": "Episode 102",
+          "episode": 102,
+          "thumbnail": "https://i.ytimg.com/vi/kmdb4tHDBM0/hqdefault.jpg"
+        }
+      ]
+    },
+    {
       "name": "Jane Kya Baat Hui",
       "season": 1,
       "picture": "https://i.ytimg.com/vi/VihH-jQY_u4/hqdefault.jpg",
@@ -38049,6 +39414,19 @@
           "title": "Episode 24",
           "episode": 24,
           "thumbnail": "https://i.ytimg.com/vi/6MGIzhyuxvw/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kahaan Gaya Armaan Shilpa Hui Pareshaan",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/RGuAWq3wyKU/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=RGuAWq3wyKU",
+          "title": "Episode 681",
+          "episode": 681,
+          "thumbnail": "https://i.ytimg.com/vi/RGuAWq3wyKU/hqdefault.jpg"
         }
       ]
     },
@@ -38476,6 +39854,124 @@
           "title": "Episode 218",
           "episode": 218,
           "thumbnail": "https://i.ytimg.com/vi/IUxsz0tWQMY/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kaisi Teri Dillagi",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/CBw2zZm6MiA/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=CBw2zZm6MiA",
+          "title": "Episode 128",
+          "episode": 128,
+          "thumbnail": "https://i.ytimg.com/vi/CBw2zZm6MiA/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=qzgZJB99now",
+          "title": "Episode 129",
+          "episode": 129,
+          "thumbnail": "https://i.ytimg.com/vi/qzgZJB99now/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=wZZsFl4RYZs",
+          "title": "Episode 130",
+          "episode": 130,
+          "thumbnail": "https://i.ytimg.com/vi/wZZsFl4RYZs/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=I-vEzUhwFfI",
+          "title": "Episode 131",
+          "episode": 131,
+          "thumbnail": "https://i.ytimg.com/vi/I-vEzUhwFfI/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=kA3IoZu8HcI",
+          "title": "Episode 132",
+          "episode": 132,
+          "thumbnail": "https://i.ytimg.com/vi/kA3IoZu8HcI/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ms3k8Y91Vtg",
+          "title": "Episode 133",
+          "episode": 133,
+          "thumbnail": "https://i.ytimg.com/vi/ms3k8Y91Vtg/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=f03rNko7HMQ",
+          "title": "Episode 134",
+          "episode": 134,
+          "thumbnail": "https://i.ytimg.com/vi/f03rNko7HMQ/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=j1nhINKG5_8",
+          "title": "Episode 135",
+          "episode": 135,
+          "thumbnail": "https://i.ytimg.com/vi/j1nhINKG5_8/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=asbkhcX0-AI",
+          "title": "Episode 136",
+          "episode": 136,
+          "thumbnail": "https://i.ytimg.com/vi/asbkhcX0-AI/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=O7fDEs5c-z0",
+          "title": "Episode 137",
+          "episode": 137,
+          "thumbnail": "https://i.ytimg.com/vi/O7fDEs5c-z0/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=LEK72XMI_NY",
+          "title": "Episode 138",
+          "episode": 138,
+          "thumbnail": "https://i.ytimg.com/vi/LEK72XMI_NY/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=bhl4M8ONvLs",
+          "title": "Episode 139",
+          "episode": 139,
+          "thumbnail": "https://i.ytimg.com/vi/bhl4M8ONvLs/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kanha Ko Hai Doctor Vikrant Par Shak",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/LowUGEqsCk8/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=LowUGEqsCk8",
+          "title": "Episode 230",
+          "episode": 230,
+          "thumbnail": "https://i.ytimg.com/vi/LowUGEqsCk8/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kanha Ne Kyun Kiya Sayuri Ko Bhoolne Ka Drama",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/nHtFAoYDXcI/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=nHtFAoYDXcI",
+          "title": "Episode 233",
+          "episode": 233,
+          "thumbnail": "https://i.ytimg.com/vi/nHtFAoYDXcI/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kanha Pahuncha Vikrant Ke Ghar Sayuri Ne Lagaai Fatkaar",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/BnBX-HfqIM8/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=BnBX-HfqIM8",
+          "title": "Episode 242",
+          "episode": 242,
+          "thumbnail": "https://i.ytimg.com/vi/BnBX-HfqIM8/hqdefault.jpg"
         }
       ]
     },
@@ -38932,6 +40428,58 @@
       ]
     },
     {
+      "name": "Kaun De Raha Hai Kalavati Ko Dhamki",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/WQOpOLjIZas/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=WQOpOLjIZas",
+          "title": "Episode 69",
+          "episode": 69,
+          "thumbnail": "https://i.ytimg.com/vi/WQOpOLjIZas/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Khaai Ke Kinaare Atki Jahnavi Ki Car",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/MFdvUIeMQus/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=MFdvUIeMQus",
+          "title": "Episode 101",
+          "episode": 101,
+          "thumbnail": "https://i.ytimg.com/vi/MFdvUIeMQus/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Khatre Mein Devika",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/bO3I_lN5l68/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=bO3I_lN5l68",
+          "title": "Episode 80",
+          "episode": 80,
+          "thumbnail": "https://i.ytimg.com/vi/bO3I_lN5l68/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Khatre Mein Hai Phalguni Ki Jaan Kya Usey Bacha Payega Suyash",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/U3HXmk8SgYs/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=U3HXmk8SgYs",
+          "title": "Episode 224",
+          "episode": 224,
+          "thumbnail": "https://i.ytimg.com/vi/U3HXmk8SgYs/hqdefault.jpg"
+        }
+      ]
+    },
+    {
       "name": "Khatron Ke Khiladi",
       "season": 1,
       "picture": "https://i.ytimg.com/vi/swB3TgTS6cg/hqdefault.jpg",
@@ -39008,6 +40556,32 @@
           "title": "Episode 7",
           "episode": 7,
           "thumbnail": "https://i.ytimg.com/vi/UTtCZ0pBkhs/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kise Bachaane Ke Liye Khud Par Ilzaam Le Raha Hai Mrityunjay",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/uwkk8waVFcY/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=uwkk8waVFcY",
+          "title": "Episode 71",
+          "episode": 71,
+          "thumbnail": "https://i.ytimg.com/vi/uwkk8waVFcY/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kuku Ki Jaan Bachaane Ke Liye Sayuri Bani Vikrant Ki Biwi",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/BrpV8zLk2t4/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=BrpV8zLk2t4",
+          "title": "Episode 240",
+          "episode": 240,
+          "thumbnail": "https://i.ytimg.com/vi/BrpV8zLk2t4/hqdefault.jpg"
         }
       ]
     },
@@ -39445,6 +41019,409 @@
       ]
     },
     {
+      "name": "Kya Amrit Ki Chaal Mein Phans Jayegi Nimrit",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/WeBLPuZtK3w/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=WeBLPuZtK3w",
+          "title": "Episode 100",
+          "episode": 100,
+          "thumbnail": "https://i.ytimg.com/vi/WeBLPuZtK3w/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kya Ananya Ko Dhoondh Payega Ravi",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/5FFyHUI2KFE/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=5FFyHUI2KFE",
+          "title": "Episode 79",
+          "episode": 79,
+          "thumbnail": "https://i.ytimg.com/vi/5FFyHUI2KFE/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kya Apni Poori Property Vidhaan Ke Naam Kar Dega Suyash",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/7ecIfSsuBX0/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=7ecIfSsuBX0",
+          "title": "Episode 229",
+          "episode": 229,
+          "thumbnail": "https://i.ytimg.com/vi/7ecIfSsuBX0/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kya Armaan Ko Akela Chhod Degi Riddhima",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/tlYT6DZ7VBM/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=tlYT6DZ7VBM",
+          "title": "Episode 673",
+          "episode": 673,
+          "thumbnail": "https://i.ytimg.com/vi/tlYT6DZ7VBM/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kya Armaan Ko Ho Raha Hai Shilpa Se Pyaar",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/K9PoCnLmSE8/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=K9PoCnLmSE8",
+          "title": "Episode 679",
+          "episode": 679,
+          "thumbnail": "https://i.ytimg.com/vi/K9PoCnLmSE8/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kya Bhanvari Devi Ko Riha Karwaayega Sher",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/BBjiob5q1kk/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=BBjiob5q1kk",
+          "title": "Episode 56",
+          "episode": 56,
+          "thumbnail": "https://i.ytimg.com/vi/BBjiob5q1kk/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kya Bharti Bacha Payegi Narendra Ko",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/IEAhW0pRIAM/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=IEAhW0pRIAM",
+          "title": "Episode 165",
+          "episode": 165,
+          "thumbnail": "https://i.ytimg.com/vi/IEAhW0pRIAM/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kya Devika Ko Saket Ke Trap Se Bacha Payegi Sakshi",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/2pwcGVeCOiQ/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=2pwcGVeCOiQ",
+          "title": "Episode 110",
+          "episode": 110,
+          "thumbnail": "https://i.ytimg.com/vi/2pwcGVeCOiQ/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kya Hai Aadamkhor Sher Ka Sach Afwaah Ya Koi Badi Saazish",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/QhuoNzhdrHw/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=QhuoNzhdrHw",
+          "title": "Episode 243",
+          "episode": 243,
+          "thumbnail": "https://i.ytimg.com/vi/QhuoNzhdrHw/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kya Jahnavi Ka Naya Plan Hoga Kaamyaab",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/MmOLY-1UEOk/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=MmOLY-1UEOk",
+          "title": "Episode 106",
+          "episode": 106,
+          "thumbnail": "https://i.ytimg.com/vi/MmOLY-1UEOk/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kya Kathputli Show Se Waapas Aayegi Phalguni Ki Yaaddasht",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/D1hzJV9LQj0/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=D1hzJV9LQj0",
+          "title": "Episode 222",
+          "episode": 222,
+          "thumbnail": "https://i.ytimg.com/vi/D1hzJV9LQj0/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kya Mangu Maar Payega Vaishnodevi Ko",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/YDQhzmtTwQo/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=YDQhzmtTwQo",
+          "title": "Episode 175",
+          "episode": 175,
+          "thumbnail": "https://i.ytimg.com/vi/YDQhzmtTwQo/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kya Mrityunjay Ko Ho Raha Hai Tara Se Pyaar",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/ujOm1XqSD7o/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=ujOm1XqSD7o",
+          "title": "Episode 64",
+          "episode": 64,
+          "thumbnail": "https://i.ytimg.com/vi/ujOm1XqSD7o/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kya Nimrit Rok Payegi Agam Ko Sone Se",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/vWWyIgHK7pk/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=vWWyIgHK7pk",
+          "title": "Episode 90",
+          "episode": 90,
+          "thumbnail": "https://i.ytimg.com/vi/vWWyIgHK7pk/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kya Nimrit Zinda Hai",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/HUE-Gf9GNgw/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=HUE-Gf9GNgw",
+          "title": "Episode 118",
+          "episode": 118,
+          "thumbnail": "https://i.ytimg.com/vi/HUE-Gf9GNgw/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kya Rangeela Bacha Payega Shivani Ko",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/x8DeqHUVtPg/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=x8DeqHUVtPg",
+          "title": "Episode 110",
+          "episode": 110,
+          "thumbnail": "https://i.ytimg.com/vi/x8DeqHUVtPg/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kya Rashmi Ke Saamne Ayega Sayuri Ke Zinda Hone Ka Sach",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/aYdY969mDZg/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=aYdY969mDZg",
+          "title": "Episode 241",
+          "episode": 241,
+          "thumbnail": "https://i.ytimg.com/vi/aYdY969mDZg/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kya Riddhima Ka Dil Ab Bhi Armaan Ke Liye Dhadakta Hai",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/BVmC8ZVnrw8/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=BVmC8ZVnrw8",
+          "title": "Episode 690",
+          "episode": 690,
+          "thumbnail": "https://i.ytimg.com/vi/BVmC8ZVnrw8/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kya Riddhima Se Mil Payega Sid",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/-53499bbJU0/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=-53499bbJU0",
+          "title": "Episode 685",
+          "episode": 685,
+          "thumbnail": "https://i.ytimg.com/vi/-53499bbJU0/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kya Saanchi Hi Sayuri Hai Kanha Hua Khush",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/ubM5mMp5YKE/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=ubM5mMp5YKE",
+          "title": "Episode 227",
+          "episode": 227,
+          "thumbnail": "https://i.ytimg.com/vi/ubM5mMp5YKE/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kya Sach Mein Badal Gayi Hai Uttara",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/rQU4WdOX7Qc/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=rQU4WdOX7Qc",
+          "title": "Episode 244",
+          "episode": 244,
+          "thumbnail": "https://i.ytimg.com/vi/rQU4WdOX7Qc/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kya Sayuri Dhoondh Payegi Apni Beti Ko",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/tR002Pp1HXo/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=tR002Pp1HXo",
+          "title": "Episode 243",
+          "episode": 243,
+          "thumbnail": "https://i.ytimg.com/vi/tR002Pp1HXo/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kya Shraddha Ko Mangalsootr Pehnayega Sher",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/6X-7E1DMCK8/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=6X-7E1DMCK8",
+          "title": "Episode 48",
+          "episode": 48,
+          "thumbnail": "https://i.ytimg.com/vi/6X-7E1DMCK8/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kya Tara Ke Saamne Ayega Indore Ka Raaz",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/JkCnAtYXs84/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=JkCnAtYXs84",
+          "title": "Episode 63",
+          "episode": 63,
+          "thumbnail": "https://i.ytimg.com/vi/JkCnAtYXs84/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kya Uttara Devi Ko Maaf Kar Degi Phalguni",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/BNbmk7_fFCM/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=BNbmk7_fFCM",
+          "title": "Episode 245",
+          "episode": 245,
+          "thumbnail": "https://i.ytimg.com/vi/BNbmk7_fFCM/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kya Vikrant Ke Saath Apni Shaadi Hone Se Rok Payegi Sayuri",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/8PFVPhx1VFc/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=8PFVPhx1VFc",
+          "title": "Episode 247",
+          "episode": 247,
+          "thumbnail": "https://i.ytimg.com/vi/8PFVPhx1VFc/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kya Viraj Dhoondh Payega Jahnavi Ko",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/uAo6xIvjsAM/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=uAo6xIvjsAM",
+          "title": "Episode 109",
+          "episode": 109,
+          "thumbnail": "https://i.ytimg.com/vi/uAo6xIvjsAM/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kya Viraj Le Lega Jahnavi Ke Parivaar Ki Jaan",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/xPV31F826Fg/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=xPV31F826Fg",
+          "title": "Episode 95",
+          "episode": 95,
+          "thumbnail": "https://i.ytimg.com/vi/xPV31F826Fg/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kyun Apni Hi Shaadi Mein Hua Sid Ka Munh Kaala",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/jNuAchBRTSU/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=jNuAchBRTSU",
+          "title": "Episode 684",
+          "episode": 684,
+          "thumbnail": "https://i.ytimg.com/vi/jNuAchBRTSU/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kyun Chaunk Gaya Arjun Saumya Ko Dekhkar",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/ryj4TVMEnnU/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=ryj4TVMEnnU",
+          "title": "Episode 111",
+          "episode": 111,
+          "thumbnail": "https://i.ytimg.com/vi/ryj4TVMEnnU/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kyun Dulhan Bankar Aayi Saumya",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/hCN9wuV-rkw/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=hCN9wuV-rkw",
+          "title": "Episode 120",
+          "episode": 120,
+          "thumbnail": "https://i.ytimg.com/vi/hCN9wuV-rkw/hqdefault.jpg"
+        }
+      ]
+    },
+    {
       "name": "Laagi Tujhse Lagan",
       "season": 1,
       "picture": "https://i.ytimg.com/vi/el9WBP8elJs/hqdefault.jpg",
@@ -39495,6 +41472,45 @@
       ]
     },
     {
+      "name": "Lagaataar Fail Ho Rahi Hain Uttara Ki Saazishein",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/tMYJp0E9cpE/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=tMYJp0E9cpE",
+          "title": "Episode 239",
+          "episode": 239,
+          "thumbnail": "https://i.ytimg.com/vi/tMYJp0E9cpE/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Lakshmi Ke Gharwalon Ki Pehli Hawaai Yatra",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/V1Hl4ek4gzw/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=V1Hl4ek4gzw",
+          "title": "Episode 108",
+          "episode": 108,
+          "thumbnail": "https://i.ytimg.com/vi/V1Hl4ek4gzw/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Lakshmi Ke Suhaagraat Twist Se Ude Arjun Ke Hosh",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/qvJDA4DslEE/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=qvJDA4DslEE",
+          "title": "Episode 123",
+          "episode": 123,
+          "thumbnail": "https://i.ytimg.com/vi/qvJDA4DslEE/hqdefault.jpg"
+        }
+      ]
+    },
+    {
       "name": "lakshmi Narayan",
       "season": 1,
       "picture": "https://i.ytimg.com/vi/UE0QtI-JZAs/hqdefault.jpg",
@@ -39538,6 +41554,71 @@
       ]
     },
     {
+      "name": "Lakshmi Ne Arjun Ko Haldi Lagaane Se Kiya Saaf Inkaar",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/VD-R8A42xW0/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=VD-R8A42xW0",
+          "title": "Episode 110",
+          "episode": 110,
+          "thumbnail": "https://i.ytimg.com/vi/VD-R8A42xW0/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Lakshmi Ne Bauji Ki Conditions Par Uthaya Bada Sawaal",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/H1qiLJKbYmQ/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=H1qiLJKbYmQ",
+          "title": "Episode 116",
+          "episode": 116,
+          "thumbnail": "https://i.ytimg.com/vi/H1qiLJKbYmQ/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Lakshmi Ne Ki Apni Wedding Ki Packing",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/LHdTVGMPrsw/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=LHdTVGMPrsw",
+          "title": "Episode 106",
+          "episode": 106,
+          "thumbnail": "https://i.ytimg.com/vi/LHdTVGMPrsw/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Lakshmi Ne Sasurji Ko Kiya Apne Style Mein Impress",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/YvCEOhmhn94/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=YvCEOhmhn94",
+          "title": "Episode 94",
+          "episode": 94,
+          "thumbnail": "https://i.ytimg.com/vi/YvCEOhmhn94/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Lakshmi Ne Shagun Ke Kapde Dekhkar Uthaya Bada Sawaal",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/yUKVK1y5uUU/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=yUKVK1y5uUU",
+          "title": "Episode 114",
+          "episode": 114,
+          "thumbnail": "https://i.ytimg.com/vi/yUKVK1y5uUU/hqdefault.jpg"
+        }
+      ]
+    },
+    {
       "name": "Laughter Chefs",
       "season": 1,
       "picture": "https://i.ytimg.com/vi/IfZ_8yJCU0A/hqdefault.jpg",
@@ -39571,6 +41652,32 @@
           "title": "Episode 39",
           "episode": 39,
           "thumbnail": "https://i.ytimg.com/vi/h1dVqou_5Qs/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Laut Aayi Phalguni Ki Yaddasht Ab Kya Karegi Uttara",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/ik4eH0O7iOc/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=ik4eH0O7iOc",
+          "title": "Episode 237",
+          "episode": 237,
+          "thumbnail": "https://i.ytimg.com/vi/ik4eH0O7iOc/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Laxmi Ki Shaadi Ke Liye Bauji Ne Nikaale PF Se Paise",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/wJlWVFeep3k/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=wJlWVFeep3k",
+          "title": "Episode 98",
+          "episode": 98,
+          "thumbnail": "https://i.ytimg.com/vi/wJlWVFeep3k/hqdefault.jpg"
         }
       ]
     },
@@ -41892,6 +43999,85 @@
           "title": "Episode 590",
           "episode": 590,
           "thumbnail": "https://i.ytimg.com/vi/lMbrI1rkJu0/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=iTAh3dNXQBE",
+          "title": "Episode 592",
+          "episode": 592,
+          "thumbnail": "https://i.ytimg.com/vi/iTAh3dNXQBE/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Pati Brahmachari",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/8OA9gg7SQws/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=8OA9gg7SQws",
+          "title": "Episode 482",
+          "episode": 482,
+          "thumbnail": "https://i.ytimg.com/vi/8OA9gg7SQws/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=iSlETYQGPmk",
+          "title": "Episode 483",
+          "episode": 483,
+          "thumbnail": "https://i.ytimg.com/vi/iSlETYQGPmk/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=b3Dj1J5A3J4",
+          "title": "Episode 484",
+          "episode": 484,
+          "thumbnail": "https://i.ytimg.com/vi/b3Dj1J5A3J4/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=cn47hDcph18",
+          "title": "Episode 485",
+          "episode": 485,
+          "thumbnail": "https://i.ytimg.com/vi/cn47hDcph18/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=J8VIegCwYkU",
+          "title": "Episode 486",
+          "episode": 486,
+          "thumbnail": "https://i.ytimg.com/vi/J8VIegCwYkU/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=N5azxGNb4EE",
+          "title": "Episode 487",
+          "episode": 487,
+          "thumbnail": "https://i.ytimg.com/vi/N5azxGNb4EE/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=4qWnN_4_Uhk",
+          "title": "Episode 488",
+          "episode": 488,
+          "thumbnail": "https://i.ytimg.com/vi/4qWnN_4_Uhk/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=RkiPF-xrmzA",
+          "title": "Episode 489",
+          "episode": 489,
+          "thumbnail": "https://i.ytimg.com/vi/RkiPF-xrmzA/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=jhAjDyjCQ5Q",
+          "title": "Episode 490",
+          "episode": 490,
+          "thumbnail": "https://i.ytimg.com/vi/jhAjDyjCQ5Q/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=MOJO2QtRTgo",
+          "title": "Episode 491",
+          "episode": 491,
+          "thumbnail": "https://i.ytimg.com/vi/MOJO2QtRTgo/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Li0T-B72wkw",
+          "title": "Episode 492",
+          "episode": 492,
+          "thumbnail": "https://i.ytimg.com/vi/Li0T-B72wkw/hqdefault.jpg"
         }
       ]
     },
@@ -41991,6 +44177,97 @@
           "title": "Episode 110",
           "episode": 110,
           "thumbnail": "https://i.ytimg.com/vi/Qekg96Jk-g0/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Rimjhim - Choti Umar Bada Safar",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/rApOnRpIH5w/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=rApOnRpIH5w",
+          "title": "Episode 411",
+          "episode": 411,
+          "thumbnail": "https://i.ytimg.com/vi/rApOnRpIH5w/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=-TxJkXmXwL0",
+          "title": "Episode 412",
+          "episode": 412,
+          "thumbnail": "https://i.ytimg.com/vi/-TxJkXmXwL0/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=UvYBnD18jO8",
+          "title": "Episode 413",
+          "episode": 413,
+          "thumbnail": "https://i.ytimg.com/vi/UvYBnD18jO8/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=fFEaoCZW_r0",
+          "title": "Episode 414",
+          "episode": 414,
+          "thumbnail": "https://i.ytimg.com/vi/fFEaoCZW_r0/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=l4vFCVAoWYw",
+          "title": "Episode 415",
+          "episode": 415,
+          "thumbnail": "https://i.ytimg.com/vi/l4vFCVAoWYw/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=uhPPyAZ4LGM",
+          "title": "Episode 416",
+          "episode": 416,
+          "thumbnail": "https://i.ytimg.com/vi/uhPPyAZ4LGM/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=PLh-KJDd_Nc",
+          "title": "Episode 417",
+          "episode": 417,
+          "thumbnail": "https://i.ytimg.com/vi/PLh-KJDd_Nc/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=hUfxfZJoTMQ",
+          "title": "Episode 418",
+          "episode": 418,
+          "thumbnail": "https://i.ytimg.com/vi/hUfxfZJoTMQ/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=PPVQqeszJ1w",
+          "title": "Episode 419",
+          "episode": 419,
+          "thumbnail": "https://i.ytimg.com/vi/PPVQqeszJ1w/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=FvgN2beEJHQ",
+          "title": "Episode 420",
+          "episode": 420,
+          "thumbnail": "https://i.ytimg.com/vi/FvgN2beEJHQ/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=yaZ8CkerHAw",
+          "title": "Episode 421",
+          "episode": 421,
+          "thumbnail": "https://i.ytimg.com/vi/yaZ8CkerHAw/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=4GaeCJj3CO4",
+          "title": "Episode 422",
+          "episode": 422,
+          "thumbnail": "https://i.ytimg.com/vi/4GaeCJj3CO4/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=OfwyOuj6a8Y",
+          "title": "Episode 423",
+          "episode": 423,
+          "thumbnail": "https://i.ytimg.com/vi/OfwyOuj6a8Y/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=cV8nPkOKq3k",
+          "title": "Episode 424",
+          "episode": 424,
+          "thumbnail": "https://i.ytimg.com/vi/cV8nPkOKq3k/hqdefault.jpg"
         }
       ]
     },
@@ -42644,6 +44921,25 @@
       ]
     },
     {
+      "name": "Sign up for Sony LIV on YouTube",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/jlLS4ir5Vs8/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=jlLS4ir5Vs8",
+          "title": "Episode 10",
+          "episode": 10,
+          "thumbnail": "https://i.ytimg.com/vi/jlLS4ir5Vs8/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=mbdOGQU-Rxk",
+          "title": "Episode 11",
+          "episode": 11,
+          "thumbnail": "https://i.ytimg.com/vi/mbdOGQU-Rxk/hqdefault.jpg"
+        }
+      ]
+    },
+    {
       "name": "Sirf Tum",
       "season": 1,
       "picture": "https://i.ytimg.com/vi/x-mM84A3h6s/hqdefault.jpg",
@@ -42745,19 +45041,6 @@
           "title": "Episode 8",
           "episode": 8,
           "thumbnail": "https://i.ytimg.com/vi/KYQgnHk_Alc/hqdefault.jpg"
-        }
-      ]
-    },
-    {
-      "name": "Taara",
-      "season": 1,
-      "picture": "https://i.ytimg.com/vi/no8lV00QJFY/hqdefault.jpg",
-      "episodes": [
-        {
-          "url": "https://www.youtube.com/watch?v=no8lV00QJFY",
-          "title": "Episode 1",
-          "episode": 1,
-          "thumbnail": "https://i.ytimg.com/vi/no8lV00QJFY/hqdefault.jpg"
         }
       ]
     },
@@ -43689,19 +45972,6 @@
           "title": "Episode 3158",
           "episode": 3158,
           "thumbnail": "https://i.ytimg.com/vi/uxAw8c4AhKQ/hqdefault.jpg"
-        }
-      ]
-    },
-    {
-      "name": "zeetv",
-      "season": 1,
-      "picture": "https://i.ytimg.com/vi/BuTAcC1THWI/hqdefault.jpg",
-      "episodes": [
-        {
-          "url": "https://www.youtube.com/watch?v=BuTAcC1THWI",
-          "title": "Episode 722",
-          "episode": 722,
-          "thumbnail": "https://i.ytimg.com/vi/BuTAcC1THWI/hqdefault.jpg"
         }
       ]
     }
