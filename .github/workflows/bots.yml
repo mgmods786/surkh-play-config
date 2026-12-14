@@ -40,6 +40,8 @@ jobs:
           # it as repo secret TMDB_API_KEY (or TMDB_ACCESS_TOKEN).
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
           TMDB_ACCESS_TOKEN: ${{ secrets.TMDB_ACCESS_TOKEN }}
+          # Optional: posts only NEW movies to Telegram @watanflixaf.
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           FORCE_METADATA: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
         run: python3 bots/bot.py
 

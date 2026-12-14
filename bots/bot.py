@@ -28,6 +28,9 @@ Bots, in run order:
      temporary outage or hotlink protection never deletes content.
   4. Notification bot    - if new videos survived the checks, prepend
      one entry to config["notifications"] (capped).
+  9. Telegram bot        - post ONLY new movies (poster, name, year,
+     category, app link) to @watanflixaf when TELEGRAM_BOT_TOKEN
+     secret is set; posted IDs tracked, old catalogue never floods.
 
 Usage:
   python3 bots/bot.py              # apply changes to config.json
@@ -1681,6 +1684,58 @@ def bot_notifications(config, added, changes):
 
 
 
+# ------------------------------------------------------------- Telegram ---
+
+TELEGRAM_CHANNEL = "@watanflixaf"
+TELEGRAM_APP_LINK = "https://watanflix.pages.dev/"
+MAX_TELEGRAM_PER_RUN = 10
+
+def _telegram_id(video):
+    return youtube_video_id(video.get("url", "")) or str(video.get("url") or "").strip().lower()
+
+def bot_telegram(config, added, changes, dry_run=False):
+    """Post only NEW movies to Telegram. First run seeds all existing
+    IDs as already-posted so the old catalogue never floods."""
+    posted = config.get("telegramPostedIds")
+    if not isinstance(posted, list):
+        config["telegramPostedIds"] = sorted({_telegram_id(v) for v in config.get("videos") or [] if isinstance(v, dict) and _telegram_id(v)})
+        changes.append(f"telegram: seeded {len(config['telegramPostedIds'])} existing movie(s), no old flood")
+        return
+    token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+    seen = set(posted)
+    fresh = [v for v in added if _telegram_id(v) and _telegram_id(v) not in seen][:MAX_TELEGRAM_PER_RUN]
+    if not fresh:
+        return
+    if dry_run or not token:
+        log(f"telegram: {len(fresh)} new movie(s) waiting (token {'set' if token else 'not set'})")
+        return
+    import html as _html
+    for v in fresh:
+        title = _html.escape(str(v.get("title") or "New Movie"))
+        year = v.get("year") or ""
+        cat = _html.escape(str(v.get("category") or v.get("playlist") or "Movie"))
+        caption = f"🎬 <b>{title}</b>" + (f" ({year})" if year else "") + f"\n📂 {cat}\n▶️ Watch on WatanFlix: {TELEGRAM_APP_LINK}"
+        photo = str(v.get("thumbnail") or "")
+        ok = False
+        for method, payload in (("sendPhoto", {"chat_id": TELEGRAM_CHANNEL, "photo": photo, "caption": caption, "parse_mode": "HTML"}) if photo.startswith("https://") else (None, None),
+                                ("sendMessage", {"chat_id": TELEGRAM_CHANNEL, "text": caption, "parse_mode": "HTML"})):
+            if not method:
+                continue
+            try:
+                req = urllib.request.Request(f"https://api.telegram.org/bot{token}/{method}",
+                    data=json.dumps(payload).encode(), headers={"Content-Type": "application/json"})
+                with urllib.request.urlopen(req, timeout=HTTP_TIMEOUT) as resp:
+                    ok = json.loads(resp.read().decode()).get("ok", False)
+            except Exception as e:
+                log(f"WARN telegram: {method} failed for {v.get('title')!r}: {e}")
+            if ok:
+                break
+        if ok:
+            seen.add(_telegram_id(v))
+            changes.append(f"telegram: posted {v.get('title')!r} to {TELEGRAM_CHANNEL}")
+    config["telegramPostedIds"] = sorted(seen)
+
+
 # ------------------------------------------------------------- Supabase ---
 
 def _supabase_base(config):
@@ -1835,6 +1890,7 @@ def main(argv=None):
         removed = bot_broken_links(config, changes)  # 5
     surviving = [v for v in added if v in config["videos"]]
     bot_notifications(config, surviving, changes)    # 4
+    bot_telegram(config, surviving, changes, dry_run=args.dry_run)  # 9
 
     log(f"summary: {len(surviving)} new, {len(removed)} removed, "
         f"{len(config['videos'])} videos total, {len(changes)} change(s)")

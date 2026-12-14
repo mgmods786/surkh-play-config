@@ -269,3 +269,10 @@ The file is rewritten only when something actually changed.
 
 **Topics to set on GitHub:** `watanflix`, `movie-bot`, `youtube-bot`, `hindi-dubbed-movies`, `korean-drama`, `anime`, `animation`, `tmdb`, `android`, `github-actions`, `python`, `config`, `free-movies`, `pashto`, `kdrama`
 
+
+
+## Telegram auto-post
+
+Only **new** movies are posted automatically to [@watanflixaf](https://t.me/watanflixaf) — poster, name, year, category and the WatanFlix app link. Old movies are never posted (first run marks the existing catalogue as already posted, and posted IDs are tracked so nothing repeats).
+
+Setup: create a bot with @BotFather, add it as admin to the channel, and add its token as the GitHub secret `TELEGRAM_BOT_TOKEN` (never put the token in the repo or chat).
