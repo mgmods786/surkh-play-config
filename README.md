@@ -1,8 +1,8 @@
-# 🎬 WatanFlix Bot — Free Movie, Korean Drama & Anime Season Config for Android
+# <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3ac/512.gif" width="30" height="30" alt="movie"/> WatanFlix Bot — Free Movie, Korean Drama & Anime Season Config for Android
 
 **WatanFlix Bot** is a free, automatic **YouTube movie bot** and public **config.json** for the **WatanFlix Android movie app**. It finds **full Hindi dubbed movies**, **Hollywood Hindi dubbed movies**, **Pashto dubbed movies**, **Korean drama Hindi/Urdu dubbed full episodes**, and **anime / animation seasons** on public YouTube channels, then adds clean English names, real release year, **TMDB real posters**, hero/cast pictures, real categories, and perfect season → episode grouping — automatically every 6 hours with **GitHub Actions** and **Python**.
 
-> 🔎 **Search keywords:** WatanFlix, WatanFlix Bot, free movie app config, Android movie app, Hindi dubbed movies, Hollywood Hindi dubbed, Pashto dubbed movies, Korean drama Hindi dubbed, K-drama full episodes, anime seasons, animation seasons, YouTube movie bot, auto upload bot, TMDB poster bot, movie poster API, GitHub Actions bot, Python bot, config.json, SurkhPlay config, mgmods786.
+> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f50e/512.gif" width="24" height="24" alt="find"/> **Search keywords:** WatanFlix, WatanFlix Bot, free movie app config, Android movie app, Hindi dubbed movies, Hollywood Hindi dubbed, Pashto dubbed movies, Korean drama Hindi dubbed, K-drama full episodes, anime seasons, animation seasons, YouTube movie bot, auto upload bot, TMDB poster bot, movie poster API, GitHub Actions bot, Python bot, config.json, SurkhPlay config, mgmods786.
 
 ---
 
@@ -10,16 +10,22 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:1a0000,50:e50914,100:000000&text=WatanFlix%20Bot&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Movies%20%E2%80%A2%20Korean%20Drama%20%E2%80%A2%20Animation%20%E2%80%A2%20Auto%20Updated&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="WatanFlix Bot banner"/>
 
+<div align="center">
+
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3ac/512.gif" width="54" height="54" alt="movie"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f916/512.gif" width="54" height="54" alt="bot"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4fa/512.gif" width="54" height="54" alt="tv"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3ad/512.gif" width="54" height="54" alt="drama"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f39e/512.gif" width="54" height="54" alt="seasons"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4f8/512.gif" width="54" height="54" alt="poster"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f514/512.gif" width="54" height="54" alt="bell"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="54" height="54" alt="fire"/>
+
+</div>
+
 <a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=900&color=E50914&center=true&vCenter=true&width=760&lines=%F0%9F%8E%AC+Full+movies+only+%E2%80%94+never+shorts;%F0%9F%96%BC%EF%B8%8F+Real+poster+%E2%80%A2+real+hero+%E2%80%A2+real+year;%F0%9F%87%B0%F0%9F%87%B7+Korean+drama+seasons%2C+auto-grouped;%F0%9F%A4%96+Runs+every+6+hours+%E2%80%94+even+when+you+are+offline" alt="Animated typing text"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=900&color=E50914&center=true&vCenter=true&width=760&lines=Full+movies+only+%E2%80%94+never+shorts;Real+poster+%E2%80%A2+real+hero+%E2%80%A2+real+year;Korean+drama+seasons%2C+auto-grouped;Runs+every+6+hours+%E2%80%94+even+when+you+are+offline" alt="Animated typing text"/>
 </a>
 
 <br/>
 
-![Bot](https://img.shields.io/badge/%F0%9F%A4%96_Bot-Runs_Every_6_Hours-e50914?style=for-the-badge)
-![Movies](https://img.shields.io/badge/%F0%9F%8E%AC_Movies-Full_Only-000000?style=for-the-badge)
-![Poster](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F_Poster-TMDB_Real-e50914?style=for-the-badge)
-![Safe](https://img.shields.io/badge/%F0%9F%94%90_Secrets-None_Public-16a34a?style=for-the-badge)
+![Bot](https://img.shields.io/badge/Bot-Runs_Every_6_Hours-e50914?style=for-the-badge)
+![Movies](https://img.shields.io/badge/Movies-Full_Only-000000?style=for-the-badge)
+![Poster](https://img.shields.io/badge/Poster-TMDB_Real-e50914?style=for-the-badge)
+![Safe](https://img.shields.io/badge/Secrets-None_Public-16a34a?style=for-the-badge)
 
 <br/>
 
@@ -29,7 +35,7 @@
 ![TMDB](https://img.shields.io/badge/TMDB-Poster_%2B_Hero-01B4E4?style=flat-square&logo=themoviedatabase&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-WatanFlix_App-3DDC84?style=flat-square&logo=android&logoColor=white)
 
-### ▶️ Public config for the **WatanFlix** Android movie app
+### <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f37f/512.gif" width="30" height="30" alt="play"/> Public config for the **WatanFlix** Android movie app
 
 **No app code. No movie files. No secrets.**  
 Only a clean list of public video links — kept fresh by a bot.
@@ -38,29 +44,29 @@ Only a clean list of public video links — kept fresh by a bot.
 
 ---
 
-## 🌟 What is this?
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f31f/512.gif" width="30" height="30" alt="star"/> What is this?
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 The Bot
+### <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f916/512.gif" width="30" height="30" alt="robot"/> The Bot
 One Python file: **`bots/bot.py`**  
 Python 3, standard library only — nothing extra to install.
 
 GitHub Actions runs it:
-- ⏰ **Every 6 hours** automatically
-- ▶️ Or by hand: **Actions → WatanFlix Bots → Run workflow**
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/23f0/512.gif" width="24" height="24" alt="clock"/> **Every 6 hours** automatically
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f37f/512.gif" width="24" height="24" alt="play"/> Or by hand: **Actions → WatanFlix Bots → Run workflow**
 
 </td>
 <td width="50%" valign="top">
 
-### 📱 The App
+### <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4bb/512.gif" width="30" height="30" alt="app"/> The App
 The WatanFlix app reads **`config.json`** and shows the movies.
 
-✅ **No new APK needed for new movies** — only the list changes.
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2705/512.gif" width="24" height="24" alt="yes"/> **No new APK needed for new movies** — only the list changes.
 
-> 🎬 The bot never downloads a video.  
+> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3ac/512.gif" width="24" height="24" alt="movie"/> The bot never downloads a video.  
 > It saves only the public YouTube link.  
 > Playback happens from YouTube.
 
@@ -72,87 +78,87 @@ The WatanFlix app reads **`config.json`** and shows the movies.
 
 ```mermaid
 flowchart LR
-    A["📺 YouTube Channels"] --> B["🤖 WatanFlix Bot"]
-    B --> C["🧹 Clean Name + Year"]
-    B --> D["🖼️ TMDB Poster + Hero"]
-    B --> E["🇰🇷 Drama Seasons"]
-    C --> F["📄 config.json"]
+    A["YouTube Channels"] --> B["WatanFlix Bot"]
+    B --> C["Clean Name + Year"]
+    B --> D["TMDB Poster + Hero"]
+    B --> E["Drama Seasons"]
+    C --> F["config.json"]
     D --> F
     E --> F
-    F --> G["📱 WatanFlix App"]
+    F --> G["WatanFlix App"]
 ```
 
 </div>
 
 ---
 
-## 🧩 Meet the bots
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f9e0/512.gif" width="30" height="30" alt="bots"/> Meet the bots
 
 | | Bot | What it does |
 |:--:|---|---|
-| 📺 | **YouTube auto-upload** | Reads **all** videos from every channel and adds the full movies automatically. |
-| ✍️ | **Clean name** | `Psycho (Hindi) \| Actors \| Watch Now #Goldmines` → **`Psycho`** |
-| 📅 | **Real year** | Shows the year with the name — `Liger Pashto (2022)`. Never invented. |
-| 🖼️ | **Real poster** | Real TMDB poster first, YouTube thumbnail as fallback. |
-| 🌟 | **Hero / cast** | Hero name, real actor picture, cast — searchable in the app. |
-| 🏷️ | **Real category** | Action, Comedy, Drama, Thriller, Horror, Romance, Crime… |
-| 🇰🇷 | **Korean Drama** | Hindi/Urdu dubbed full episodes → drama → season → episode, in order. |
-| 🎞️ | **All seasons** | Anime, drama and movie parts grouped into perfect seasons. |
-| 💬 | **Subtitle** | Every video gets a subtitle setting (YouTube auto-captions). |
-| 🔔 | **Notification** | New movies → one notification entry for app users. |
-| 🔗 | **Broken-link checker** | Deleted/private on YouTube → **removed from app automatically**. |
-| 🚫 | **Duplicate remover** | The same movie can **never** appear two times. |
+| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4fa/512.gif" width="30" height="30" alt="tv"/> | **YouTube auto-upload** | Reads **all** videos from every channel and adds the full movies automatically. |
+| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/270d/512.gif" width="30" height="30" alt="write"/> | **Clean name** | `Psycho (Hindi) \| Actors \| Watch Now #Goldmines` → **`Psycho`** |
+| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/23f3/512.gif" width="30" height="30" alt="year"/> | **Real year** | Shows the year with the name — `Liger Pashto (2022)`. Never invented. |
+| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4f8/512.gif" width="30" height="30" alt="poster"/> | **Real poster** | Real TMDB poster first, YouTube thumbnail as fallback. |
+| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f31f/512.gif" width="30" height="30" alt="star"/> | **Hero / cast** | Hero name, real actor picture, cast — searchable in the app. |
+| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3af/512.gif" width="30" height="30" alt="category"/> | **Real category** | Action, Comedy, Drama, Thriller, Horror, Romance, Crime… |
+| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3ad/512.gif" width="30" height="30" alt="korean drama"/> | **Korean Drama** | Hindi/Urdu dubbed full episodes → drama → season → episode, in order. |
+| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f39e/512.gif" width="30" height="30" alt="seasons"/> | **All seasons** | Anime, drama and movie parts grouped into perfect seasons. |
+| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4ac/512.gif" width="30" height="30" alt="subtitle"/> | **Subtitle** | Every video gets a subtitle setting (YouTube auto-captions). |
+| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f514/512.gif" width="30" height="30" alt="bell"/> | **Notification** | New movies → one notification entry for app users. |
+| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26d3/512.gif" width="30" height="30" alt="link"/> | **Broken-link checker** | Deleted/private on YouTube → **removed from app automatically**. |
+| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/274c/512.gif" width="30" height="30" alt="no"/> | **Duplicate remover** | The same movie can **never** appear two times. |
 
 ---
 
-## 📜 The rules
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4da/512.gif" width="30" height="30" alt="rules"/> The rules
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### ✅ Adds only
-- 🎬 **Full movies** — longer than **60 minutes**
-- 🇰🇷 Drama **full episodes** — at least **20 minutes**
-- ▶️ Videos YouTube confirms are **playable**
-- 🔤 Movies with a **clean English name**
+### <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2705/512.gif" width="30" height="30" alt="yes"/> Adds only
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3ac/512.gif" width="24" height="24" alt="movie"/> **Full movies** — longer than **60 minutes**
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3ad/512.gif" width="24" height="24" alt="korean drama"/> Drama **full episodes** — at least **20 minutes**
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f37f/512.gif" width="24" height="24" alt="play"/> Videos YouTube confirms are **playable**
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/270d/512.gif" width="24" height="24" alt="english"/> Movies with a **clean English name**
 
 </td>
 <td width="50%" valign="top">
 
-### ❌ Never adds
-- 🚫 Shorts, clips, scenes, songs
-- 🚫 Trailers, teasers, reviews, recaps
-- 🚫 Fake, blank or picture-only videos
-- 🚫 7–8 minute “movies”
-- 🚫 The same movie a second time
+### <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/274c/512.gif" width="30" height="30" alt="no"/> Never adds
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/274c/512.gif" width="24" height="24" alt="no"/> Shorts, clips, scenes, songs
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/274c/512.gif" width="24" height="24" alt="no"/> Trailers, teasers, reviews, recaps
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/274c/512.gif" width="24" height="24" alt="no"/> Fake, blank or picture-only videos
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/274c/512.gif" width="24" height="24" alt="no"/> 7–8 minute “movies”
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/274c/512.gif" width="24" height="24" alt="no"/> The same movie a second time
 
 </td>
 </tr>
 </table>
 
-> ### 🛡️ Special protection
-> - 🇦🇫 **Pashto Dubbed is never touched** — not deleted, not renamed, not deduped. Only the admin controls it.
-> - 🆕 Movies sorted **latest first, oldest last**.
-> - 🗑️ Channel deletes a video → bot deletes it from the app too.
+> ### <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f512/512.gif" width="24" height="24" alt="shield"/> Special protection
+> - <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2764/512.gif" width="24" height="24" alt="pashto"/> **Pashto Dubbed is never touched** — not deleted, not renamed, not deduped. Only the admin controls it.
+> - <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f195/512.gif" width="24" height="24" alt="new"/> Movies sorted **latest first, oldest last**.
+> - <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f5d1/512.gif" width="24" height="24" alt="delete"/> Channel deletes a video → bot deletes it from the app too.
 
 ---
 
-## 🚫 No duplicates — 3 checks
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/274c/512.gif" width="30" height="30" alt="no"/> No duplicates — 3 checks
 
 <div align="center">
 
-| 1️⃣ Video ID | 2️⃣ Link (URL) | 3️⃣ Real movie name |
+| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f31e/512.gif" width="24" height="24" alt="one"/> Video ID | <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="24" height="24" alt="two"/> Link (URL) | <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="24" height="24" alt="three"/> Real movie name |
 |:---:|:---:|:---:|
 | Same video = once | Same link = once | Same movie, any channel = once |
 
-**Three channels upload “Psycho” → app shows ONE Psycho.** ✅
+**Three channels upload “Psycho” → app shows ONE Psycho.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2705/512.gif" width="24" height="24" alt="yes"/>
 
 </div>
 
 ---
 
-## 🖼️ TMDB — real poster, hero, year
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4f8/512.gif" width="30" height="30" alt="poster"/> TMDB — real poster, hero, year
 
 <div align="center">
 
@@ -162,13 +168,13 @@ flowchart LR
 
 </div>
 
-1. 🔍 Bot searches TMDB with the clean name (+ year if known).
-2. ✅ Accepts only a **confident** match — never a wrong poster.
-3. 🖼️ No match → keeps the YouTube thumbnail. **No fake posters, ever.**
-4. 🌐 No TMDB key → free **Wikipedia + Wikidata** fallback.
+1. <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f50e/512.gif" width="24" height="24" alt="search"/> Bot searches TMDB with the clean name (+ year if known).
+2. <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2705/512.gif" width="24" height="24" alt="yes"/> Accepts only a **confident** match — never a wrong poster.
+3. <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4f8/512.gif" width="24" height="24" alt="poster"/> No match → keeps the YouTube thumbnail. **No fake posters, ever.**
+4. <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f308/512.gif" width="24" height="24" alt="web"/> No TMDB key → free **Wikipedia + Wikidata** fallback.
 
 <details>
-<summary><b>🔐 Secrets needed — names only, never values</b></summary>
+<summary><b><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f512/512.gif" width="24" height="24" alt="lock"/> Secrets needed — names only, never values</b></summary>
 
 <br/>
 
@@ -179,17 +185,17 @@ flowchart LR
 | `SUPABASE_SERVICE_ROLE_KEY` | Publish list to Supabase too | Optional |
 
 Add at: **Repo → Settings → Secrets and variables → Actions → New repository secret**  
-⚠️ Never paste a key into chat, code, or `config.json`.
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26a0/512.gif" width="24" height="24" alt="warning"/> Never paste a key into chat, code, or `config.json`.
 
 </details>
 
 ---
 
-## 📺 Channels the bot watches
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4fa/512.gif" width="30" height="30" alt="tv"/> Channels the bot watches
 
 <div align="center">
 
-| 🎬 Channel | 📂 Playlist in app |
+| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3ac/512.gif" width="24" height="24" alt="movie"/> Channel | <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4e6/512.gif" width="24" height="24" alt="playlist"/> Playlist in app |
 |---|---|
 | Goldmines | **HINDI** |
 | Box Movies | **HINDI** |
@@ -197,32 +203,32 @@ Add at: **Repo → Settings → Secrets and variables → Actions → New reposi
 | Hollywood English Movies Dubbed in Hindi | **Hollywood Hindi Dubbed** |
 | Hollywood Express | **Hollywood Hindi Dubbed** |
 | Hollywood Express - New | **Hollywood Hindi Dubbed** |
-| 🇰🇷 Korean drama channels | **Korean Drama** seasons |
-| 🎞️ Anime seasons (Admin) | **Animation** only |
+| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3ad/512.gif" width="24" height="24" alt="korean drama"/> Korean drama channels | **Korean Drama** seasons |
+| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f39e/512.gif" width="24" height="24" alt="seasons"/> Anime seasons (Admin) | **Animation** only |
 
 </div>
 
 ---
 
-## ➕ Add a new channel
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2795/512.gif" width="30" height="30" alt="add"/> Add a new channel
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 📱 Easy way — Admin app
+### <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4bb/512.gif" width="30" height="30" alt="app"/> Easy way — Admin app
 1. Open **WatanFlix Admin**
 2. **Channels** → paste channel link  
-   `@handle` links work ✅
+   `@handle` links work <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2705/512.gif" width="24" height="24" alt="yes"/>
 3. Choose playlist
 4. **Save & Publish**
 
-🤖 Bot adds all full movies on the next run.
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f916/512.gif" width="24" height="24" alt="robot"/> Bot adds all full movies on the next run.
 
 </td>
 <td width="50%" valign="top">
 
-### ✍️ By hand — `config.json`
+### <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/270d/512.gif" width="30" height="30" alt="write"/> By hand — `config.json`
 
 ```json
 {
@@ -242,40 +248,40 @@ Then **Actions → Run workflow**, or wait ≤ 6 hours.
 
 ---
 
-## 🔐 Is this public repo safe?
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f512/512.gif" width="30" height="30" alt="lock"/> Is this public repo safe?
 
 <div align="center">
 
-![Safe](https://img.shields.io/badge/%E2%9C%85_Public-But_Safe-16a34a?style=for-the-badge)
-![No Keys](https://img.shields.io/badge/%F0%9F%94%91_Keys-Not_Here-e50914?style=for-the-badge)
+![Safe](https://img.shields.io/badge/Public-But_Safe-16a34a?style=for-the-badge)
+![No Keys](https://img.shields.io/badge/Keys-Not_Here-e50914?style=for-the-badge)
 ![Private Code](https://img.shields.io/badge/App_Code-Private-000000?style=for-the-badge)
 
 </div>
 
-- ✅ Only public info: names, public links, posters, playlists, settings.
-- 🔑 **No passwords, API keys or tokens** — keys live in GitHub Secrets.
-- 👀 Others can read/copy the list. They **cannot change** WatanFlix.
-- 🔒 App code, Admin code and signing keys stay in **private** repos.
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2705/512.gif" width="24" height="24" alt="yes"/> Only public info: names, public links, posters, playlists, settings.
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f512/512.gif" width="24" height="24" alt="key"/> **No passwords, API keys or tokens** — keys live in GitHub Secrets.
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f440/512.gif" width="24" height="24" alt="eyes"/> Others can read/copy the list. They **cannot change** WatanFlix.
+- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f512/512.gif" width="24" height="24" alt="lock"/> App code, Admin code and signing keys stay in **private** repos.
 
-> 💡 Honest note: anyone can see which channels/movies are used.  
+> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4a1/512.gif" width="24" height="24" alt="idea"/> Honest note: anyone can see which channels/movies are used.  
 > That is normal for a free setup — it gives nobody control over the app.
 
 ---
 
-## 🗂️ Files in this repo
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4e6/512.gif" width="30" height="30" alt="files"/> Files in this repo
 
 | File | What it is |
 |---|---|
-| 📄 `config.json` | Live list the app reads |
-| 🤖 `bots/bot.py` | The bot — all bots in one file |
-| ⏰ `.github/workflows/bots.yml` | Runs every 6 hours |
-| ☁️ `cloudflare/` | Optional cache so the app loads fast |
-| 📝 `SUPABASE_CLOUDFLARE_BACKUP.md` | Setup notes |
-| 📖 `README.md` | This guide |
+| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4da/512.gif" width="24" height="24" alt="file"/> `config.json` | Live list the app reads |
+| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f916/512.gif" width="24" height="24" alt="robot"/> `bots/bot.py` | The bot — all bots in one file |
+| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/23f0/512.gif" width="24" height="24" alt="clock"/> `.github/workflows/bots.yml` | Runs every 6 hours |
+| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2601/512.gif" width="24" height="24" alt="cloud"/> `cloudflare/` | Optional cache so the app loads fast |
+| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/270d/512.gif" width="24" height="24" alt="notes"/> `SUPABASE_CLOUDFLARE_BACKUP.md` | Setup notes |
+| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4da/512.gif" width="24" height="24" alt="guide"/> `README.md` | This guide |
 
 ---
 
-## 💻 Run it yourself (optional)
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4bb/512.gif" width="30" height="30" alt="computer"/> Run it yourself (optional)
 
 ```sh
 python3 bots/bot.py --dry-run   # preview only, write nothing
@@ -291,15 +297,15 @@ The file is rewritten only when something actually changed.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:000000,50:e50914,100:1a0000&section=footer&animation=fadeIn" width="100%" alt="Footer wave"/>
 
-### 🎬 WatanFlix Bot — clean movies, real posters, perfect seasons, automatically.
+### <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3ac/512.gif" width="30" height="30" alt="movie"/> WatanFlix Bot — clean movies, real posters, perfect seasons, automatically.
 
-![Made with](https://img.shields.io/badge/Made_with-%E2%9D%A4%EF%B8%8F_in_Afghanistan-e50914?style=for-the-badge)
+![Made with](https://img.shields.io/badge/Made_with_Love_in_Afghanistan-e50914?style=for-the-badge)
 
 </div>
 
 ---
 
-## 🔎 Keywords / Find this repo easily
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f50e/512.gif" width="30" height="30" alt="find"/> Keywords / Find this repo easily
 
 `watanflix` · `watanflix-bot` · `movie-bot` · `youtube-bot` · `hindi-dubbed-movies` · `hollywood-hindi-dubbed` · `pashto-dubbed` · `korean-drama` · `kdrama` · `anime-seasons` · `animation` · `tmdb` · `movie-poster` · `android-movie-app` · `github-actions` · `python-bot` · `config-json` · `free-movies` · `full-movies` · `surkh-play-config`
 
