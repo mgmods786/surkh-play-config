@@ -796,19 +796,40 @@ def tmdb_metadata(title, year):
         return _http_json("https://api.themoviedb.org/3" + path + "?" +
                           urllib.parse.urlencode(params), headers)
 
-    params = {"query": name, "include_adult": "false"}
-    if year:
-        params["year"] = year
-    results = api("/search/movie", params).get("results") or []
-    if not results and year:  # dubbed year may differ from release year
-        results = api("/search/movie",
-                      {"query": name}).get("results") or []
+    # Search variants: strip actor possessive ("Vijay Antony's X")
+    # and marketing tails ("X Indian Action In", "X Action Dub").
+    variants = [name]
+    v = re.sub(r"^[A-Za-z .]+?'s\s+", "", name)
+    v = re.sub(r"\b(Indian|Action|Adventure|Comedy|Drama|Horror|"
+               r"Thriller|Romance|Dub|In)\b\s*$", "", v, flags=re.I)
+    v = re.sub(r"\s+", " ", v).strip()
+    if v and v.lower() != name.lower():
+        variants.append(v)
+    results, seen_ids = [], set()
+    for variant in variants:
+        for params in ([{"query": variant, "include_adult": "false",
+                         "year": year}] if year else []) + \
+                [{"query": variant, "include_adult": "false"}]:
+            for r in api("/search/movie", params).get("results") or []:
+                if r.get("id") not in seen_ids:
+                    seen_ids.add(r.get("id")); results.append(r)
+            if results:
+                break
     best, best_score = None, -1
     for r in results[:10]:
         score = 0
-        if _norm_name(r.get("title")) == _norm_name(name) or \
-                _norm_name(r.get("original_title")) == _norm_name(name):
+        titles = [_norm_name(r.get("title")),
+                  _norm_name(r.get("original_title"))]
+        if any(t == _norm_name(v) for t in titles for v in variants):
             score += 4
+        else:
+            # Fuzzy: most title words shared (renamed dubbed titles).
+            words = set(_norm_name(variants[-1]).split())
+            for t in titles:
+                tw = set(t.split())
+                if words and tw and len(words & tw) / max(len(words), len(tw)) >= 0.75:
+                    score += 3
+                    break
         r_year = extract_year(r.get("release_date"))
         if year and r_year == year:
             score += 3
@@ -878,7 +899,7 @@ def bot_metadata(config, changes, limit=METADATA_PER_RUN):
             checked = str(video.get("metadataCheckedAt") or "")[:10]
             try:
                 checked_date = datetime.strptime(checked, "%Y-%m-%d").date()
-                if (today - checked_date).days < METADATA_RETRY_DAYS:
+                if (today - checked_date).days < METADATA_RETRY_DAYS and not os.environ.get("FORCE_METADATA"):
                     continue
             except ValueError:
                 pass
