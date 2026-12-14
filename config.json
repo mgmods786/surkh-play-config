@@ -23038,7 +23038,7 @@
   "liveTvChannels": [
     {
       "name": "RTA",
-      "group": "General",
+      "group": "Entertainment",
       "logo": "https://i.imgur.com/pJU2KPh.png",
       "url": "https://rta-tv.akamaized.net/live/SD/RTA-1/RTA/RTA-1.m3u8"
     },
@@ -23056,7 +23056,7 @@
     },
     {
       "name": "Tamadon TV",
-      "group": "General",
+      "group": "Entertainment",
       "logo": "https://i.imgur.com/edGyj5H.png",
       "url": "https://hls.tamadon.live/hls/stream.m3u8"
     },
@@ -23068,7 +23068,7 @@
     },
     {
       "name": "Dunya Naw TV",
-      "group": "General",
+      "group": "Entertainment",
       "logo": "https://i.ibb.co/nQkLgyn/dunya-naw-tv.png",
       "url": "https://dunyanhls.wns.live/hls/stream.m3u8"
     },
@@ -23092,7 +23092,7 @@
     },
     {
       "name": "Payam-e-Afghan TV",
-      "group": "General",
+      "group": "Entertainment",
       "logo": "https://i.imgur.com/t9wYYY9.png",
       "url": "https://g5nl6xx5lpq6-hls-live.5centscdn.com/live1234/2621b29e501b445fabf227b086123b70.sdp/mono.m3u8"
     },
