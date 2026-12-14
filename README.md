@@ -22,7 +22,7 @@
 
 <br/>
 
-![Version](https://img.shields.io/badge/WatanFlix-v1.1.3-e50914?style=for-the-badge)
+![Version](https://img.shields.io/badge/WatanFlix-v1.1.4-e50914?style=for-the-badge)
 ![Bot](https://img.shields.io/badge/Bot-Runs_Every_6_Hours-e50914?style=for-the-badge)
 ![Movies](https://img.shields.io/badge/Movies-Full_Only-000000?style=for-the-badge)
 ![Poster](https://img.shields.io/badge/Poster-TMDB_Real-e50914?style=for-the-badge)

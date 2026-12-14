@@ -1483,6 +1483,10 @@ DRAMA_CATEGORIES = [
          {"name": "Zee TV", "handle": "@ZeeTV"},
          {"name": "Sony SAB",
           "channelId": "UC6-F5tO8uklgE9Zy8IvbdFw"},
+         {"name": "SET India", "handle": "@SETIndia"},
+         {"name": "And TV", "handle": "@andtvchannel"},
+         {"name": "Dangal TV", "handle": "@DangalTVChannel"},
+         {"name": "Star Bharat", "handle": "@starbharat"},
      ]},
 ]
 _DRAMA_BAD = re.compile(

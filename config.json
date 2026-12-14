@@ -1,10 +1,10 @@
 {
   "app": "WatanFlix",
-  "latestVersion": "1.1.3",
-  "latestVersionCode": 15,
-  "minVersionCode": 15,
+  "latestVersion": "1.1.4",
+  "latestVersionCode": 16,
+  "minVersionCode": 16,
   "forceUpdate": true,
-  "updateMessage": "New Pakistan, Turkish, Indian and Pashto Drama categories. Update now.",
+  "updateMessage": "Update fix + all drama channels. Update now.",
   "apkUrl": "https://drive.google.com/file/d/1ExCynzBc1gN9_XvAP5JDJR55nLK9yYKU/view?usp=drivesdk",
   "supabaseUrl": "https://uofayxcdnbnzwbrsnrgu.supabase.co",
   "supabaseAnonKey": "sb_publishable_pertcz2hPTxYURwIp5dBvw_dj6pk0NI",
@@ -49026,6 +49026,22 @@
     {
       "name": "Sony SAB",
       "channelId": "UC6-F5tO8uklgE9Zy8IvbdFw"
+    },
+    {
+      "name": "SET India",
+      "handle": "@SETIndia"
+    },
+    {
+      "name": "And TV",
+      "handle": "@andtvchannel"
+    },
+    {
+      "name": "Dangal TV",
+      "handle": "@DangalTVChannel"
+    },
+    {
+      "name": "Star Bharat",
+      "handle": "@starbharat"
     }
   ],
   "pashtoDramaChannels": [
