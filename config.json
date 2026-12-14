@@ -1,8 +1,8 @@
 {
   "app": "WatanFlix",
-  "latestVersion": "1.1.1",
-  "latestVersionCode": 13,
-  "minVersionCode": 13,
+  "latestVersion": "1.1.2",
+  "latestVersionCode": 14,
+  "minVersionCode": 14,
   "forceUpdate": true,
   "updateMessage": "A new version of WatanFlix is available. Please update to continue.",
   "apkUrl": "https://drive.google.com/file/d/1ExCynzBc1gN9_XvAP5JDJR55nLK9yYKU/view?usp=drivesdk",
