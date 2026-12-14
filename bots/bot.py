@@ -998,6 +998,46 @@ KOREAN_DRAMA_CHANNELS = [
     {"name": "KdramaCove", "handle": "@KdramaCove1",
      "channelId": "UCI4NL9PK6YttxQtMc9lHtKQ"},
 ]
+
+# Complete-season YouTube playlists (public). Channel Videos pages
+# hide unlisted playlist episodes, so playlists are fetched directly.
+# kind: korean -> koreanDramaSeasons, anime -> animeSeasons (Animation).
+# season None = read SxxExx / Season N from each title.
+SEASON_PLAYLISTS = [
+    # Korean drama, Hindi/Urdu dubbed, full episodes
+    {"kind": "korean", "name": "Welcome to Waikiki", "season": 1,
+     "playlistId": "PLtUSP1qmJLD5CbLTOHzLfofk84Q-zPD70"},
+    {"kind": "korean", "name": "Clean with Passion for Now", "season": 1,
+     "playlistId": "PLmbi06U7SLozYRwspwQ_05A2qfS6DD87J"},
+    {"kind": "korean", "name": "Crazy Love", "season": 1,
+     "playlistId": "PLOtTaNLXjLqWIp2LPAMXgP0Oj3uLs5MRm"},
+    {"kind": "korean", "name": "My Love From The Star", "season": 1,
+     "playlistId": "PLOtTaNLXjLqU1prGJ4j8c-u0BeBNiEXTC"},
+    {"kind": "korean", "name": "Destined With You", "season": 1,
+     "playlistId": "PLaC1dFhk-cxVxHfpCSsoExRcvSc-B7S2-"},
+    {"kind": "korean", "name": "Rain or Shine", "season": 1,
+     "playlistId": "PLdF89bK-aBHhJbA8aWFdRXpC_zI-1GKbV"},
+    # Anime, official Muse India Hindi dub (region may block fetch/play)
+    {"kind": "anime", "name": "Fairy Tail", "season": None,
+     "playlistId": "PLpm1VVK4UL1527GtQ-Un5MCIQ7HX8DhoH"},
+    {"kind": "anime", "name": "I Parry Everything", "season": 1,
+     "playlistId": "PLpm1VVK4UL16-iDOlu33co3uSs1DyMNLN"},
+    {"kind": "anime", "name": "Tokyo Revengers", "season": 1,
+     "playlistId": "PLpm1VVK4UL16O9kFPHnb5CLsN2YEpVfRE"},
+    {"kind": "anime", "name": "Mushoku Tensei", "season": 1,
+     "playlistId": "PLpm1VVK4UL17_GoSaunqB9MFvvES607w7"},
+    {"kind": "anime", "name": "The 100 Girlfriends Hindi Dubbed",
+     "season": 1, "playlistId": "PLpm1VVK4UL16_x2orxkJgEQ-XPSXN6A6d"},
+    # Anime, official Muse Asia English sub
+    {"kind": "anime", "name": "JoJo's Bizarre Adventure", "season": 1,
+     "playlistId": "PLwLSw1_eDZl0CVpnjetepbYfC4ZuePqo6"},
+    {"kind": "anime", "name": "Zom 100", "season": 1,
+     "playlistId": "PLwLSw1_eDZl0cJyc_zkaS2wgBge7kdPcF"},
+    {"kind": "anime", "name": "Re:ZERO", "season": 2,
+     "playlistId": "PLwLSw1_eDZl2vNHSDbAPDD-nel6lYx7kR"},
+    {"kind": "anime", "name": "Iroduku", "season": 1,
+     "playlistId": "PLwLSw1_eDZl0RAmNIrodPyAf8t3iNWd0q"},
+]
 _EP_BAD = re.compile(
     r"#shorts|\b(shorts?|trailer|teaser|review|ost|behind|moments?|"
     r"funny|clip|scene|song|promo|announcement|coming soon|live stream|"
@@ -1128,6 +1168,183 @@ def tmdb_tv_poster(name):
     return ""
 
 
+def _episode_number(ep, index):
+    """Episode number from field, else title, else position (1-based).
+    Admin-added episodes may have no episode field; never drop them."""
+    try:
+        n = int(ep.get("episode") or 0)
+    except (TypeError, ValueError):
+        n = 0
+    if n > 0:
+        return n
+    m = re.search(r"(?:episode|ep\.?)\s*[-:]?\s*(\d+)",
+                  str(ep.get("title") or ""), re.I)
+    return int(m.group(1)) if m else index + 1
+
+
+def fetch_playlist_raw(playlist_id):
+    """All videos of a public playlist (id/title/duration), paginated."""
+    page_url = f"https://www.youtube.com/playlist?list={playlist_id}"
+    html = fetch_bytes(page_url, headers=BROWSER_HEADERS).decode(
+        "utf-8", "ignore")
+    m = re.search(r"var ytInitialData = (\{.*?\});</script>", html, re.S)
+    if not m:
+        raise ValueError("ytInitialData not found")
+    data = json.loads(m.group(1))
+    key_m = re.search(r'"INNERTUBE_API_KEY":"([^"]+)"', html)
+    ver_m = re.search(r'"INNERTUBE_CLIENT_VERSION":"([^"]+)"', html)
+    api_key = key_m.group(1) if key_m else ""
+    client_ver = ver_m.group(1) if ver_m else "2.20250101.00.00"
+    items, seen = [], set()
+
+    def collect(page_data):
+        for item in _lockup_items(page_data):
+            if item["video_id"] not in seen:
+                seen.add(item["video_id"])
+                items.append(item)
+
+    collect(data)
+    token = _continuation_token(data)
+    pages = 1
+    while token and api_key and pages < 20:
+        body = json.dumps({
+            "context": {"client": {"clientName": "WEB",
+                                   "clientVersion": client_ver,
+                                   "hl": "en", "gl": "US"}},
+            "continuation": token}).encode()
+        try:
+            raw = fetch_bytes(
+                "https://www.youtube.com/youtubei/v1/browse"
+                f"?key={api_key}&prettyPrint=false",
+                headers={**BROWSER_HEADERS,
+                         "Content-Type": "application/json"},
+                data=body)
+            page_data = json.loads(raw.decode("utf-8", "ignore"))
+        except Exception as e:
+            log(f"WARN playlist {playlist_id}: page failed: {e}")
+            break
+        pages += 1
+        collect(page_data)
+        new_token = _continuation_token(page_data)
+        if not new_token or new_token == token:
+            break
+        token = new_token
+    return items
+
+
+def parse_playlist_episode(title, entry):
+    """(season, episode) for a forced-name playlist video, else None.
+    Title must contain the show name; shorts/trailers/recaps rejected."""
+    t = str(title or "").strip()
+    if _EP_BAD.search(t):
+        return None
+    if re.search(r"\b(?:episode|ep\.?)\s*\d+\s*(?:&|-|to)\s*\d+\b", t, re.I):
+        return None
+    name_words = [w for w in re.findall(r"[a-z0-9]+", entry["name"].lower())
+                  if w not in ("the", "hindi", "dubbed")]
+    low = t.lower()
+    if name_words and not all(w in low for w in name_words[:3]):
+        return None
+    m = re.search(r"\bs(\d+)\s*e(\d+)\b", t, re.I)
+    if m:
+        return int(m.group(1)), int(m.group(2))
+    m = re.search(r"season\s*(\d+).*?(?:episode|ep\.?)\s*[-:]?\s*(\d+)",
+                  t, re.I)
+    if m:
+        return int(m.group(1)), int(m.group(2))
+    m = re.search(r"(?:episode|ep\.?)\s*[-:]?\s*(\d+)", t, re.I)
+    if m:
+        return int(entry.get("season") or 1), int(m.group(1))
+    m = re.search(r"\b(\d+)\s*\[last episode\]", t, re.I)
+    if m:
+        return int(entry.get("season") or 1), int(m.group(1))
+    return None
+
+
+def bot_season_playlists(config, changes):
+    """Complete seasons from public YouTube playlists, all kinds:
+    Korean drama -> koreanDramaSeasons, anime -> animeSeasons.
+    Movie Part 1/2/... stay in videos[] (app groups parts; dedupe
+    name key keeps the part number, so parts are never dropped)."""
+    targets = {"korean": "koreanDramaSeasons", "anime": "animeSeasons"}
+    min_dur = {"korean": 1200, "anime": 600}
+    for kind, field in targets.items():
+        seasons = {}
+        for s in config.get(field) or []:
+            if not isinstance(s, dict):
+                continue
+            key = (str(s.get("name", "")).lower(),
+                   int(s.get("season") or 1))
+            seasons[key] = {
+                "name": s.get("name", ""), "season": key[1],
+                "picture": s.get("picture", ""),
+                "episodes": {_episode_number(e, i): e for i, e in
+                             enumerate(s.get("episodes") or [])}}
+        before = sum(len(s["episodes"]) for s in seasons.values())
+        for entry in SEASON_PLAYLISTS:
+            if entry["kind"] != kind:
+                continue
+            try:
+                items = fetch_playlist_raw(entry["playlistId"])
+            except Exception as e:
+                log(f"WARN seasons: {entry['name']} failed: {e}")
+                continue
+            added = 0
+            for item in items:
+                if (item["duration"] is not None
+                        and item["duration"] < min_dur[kind]):
+                    continue
+                parsed = parse_playlist_episode(item["title"], entry)
+                if not parsed:
+                    continue
+                season, episode = parsed
+                if episode <= 0 or episode > 500:
+                    continue
+                key = (entry["name"].lower(), season)
+                slot = seasons.setdefault(key, {
+                    "name": entry["name"], "season": season,
+                    "picture": "", "episodes": {}})
+                if episode in slot["episodes"]:
+                    continue
+                slot["episodes"][episode] = {
+                    "url": "https://www.youtube.com/watch?v="
+                           + item["video_id"],
+                    "title": f"Episode {episode}",
+                    "episode": episode,
+                    "thumbnail": youtube_thumbnail(item["video_id"]),
+                }
+                added += 1
+            log(f"seasons: {entry['name']} playlist {len(items)} videos, "
+                f"{added} new episode(s)")
+        out = []
+        for key in sorted(seasons):
+            s = seasons[key]
+            eps = []
+            for n in sorted(s["episodes"]):
+                if n <= 0:
+                    continue
+                ep = dict(s["episodes"][n])
+                ep.setdefault("episode", n)
+                ep.setdefault("title", f"Episode {n}")
+                eps.append(ep)
+            if not eps:
+                continue
+            picture = s["picture"]
+            if "image.tmdb.org" not in picture:
+                picture = tmdb_tv_poster(s["name"]) or picture or \
+                    eps[0].get("thumbnail", "")
+            out.append({"name": s["name"], "season": s["season"],
+                        "picture": picture, "episodes": eps})
+        config[field] = out
+        total = sum(len(s["episodes"]) for s in out)
+        if total != before:
+            changes.append(f"{kind} seasons: {total} episodes in "
+                           f"{len(out)} season(s)")
+        log(f"{kind} seasons: {total} episodes, {len(out)} season(s): "
+            + ", ".join(f"{s['name']} S{s['season']} "
+                        f"({len(s['episodes'])})" for s in out))
+
+
 def bot_korean_drama(config, changes):
     """Korean Drama playlist: Hindi/Urdu dubbed full episodes grouped
     drama -> season -> episodes sorted. New episodes auto-join the
@@ -1150,7 +1367,7 @@ def bot_korean_drama(config, changes):
             vid = youtube_video_id(e.get("url", ""))
             if vid:
                 known_ids.add(vid)
-            eps[int(e.get("episode") or 0)] = e
+            eps[_episode_number(e, len(eps))] = e
         seasons[key] = {"name": s.get("name", ""),
                         "season": key[1],
                         "picture": s.get("picture", ""),
@@ -1607,6 +1824,8 @@ def main(argv=None):
     if args.metadata_limit > 0:
         bot_metadata(config, changes, args.metadata_limit)  # 6
     bot_korean_drama(config, changes)  # 7 Korean Drama seasons
+    if not (_deleted & {"anime", "animation"}):
+        bot_season_playlists(config, changes)  # 8 all season playlists
     bot_thumbnails(config, changes)                  # 2
     bot_subtitles(config, changes)                   # 3
     if args.skip_link_check:
