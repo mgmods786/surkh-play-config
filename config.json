@@ -10,43 +10,34 @@
   "supabaseAnonKey": "sb_publishable_pertcz2hPTxYURwIp5dBvw_dj6pk0NI",
   "videos": [
     {
-      "title": "Bhairavam (2025)",
-      "url": "https://www.youtube.com/watch?v=UoRZve5Q3n8",
-      "thumbnail": "https://image.tmdb.org/t/p/w500/dT4zhRKIgRLcoSOWbxsA6vMWLxx.jpg",
+      "title": "Anjaan Saya Naga Shaurya, Sai Pallavi",
+      "url": "https://www.youtube.com/watch?v=hZqQdbGjYMs",
+      "thumbnail": "https://i.ytimg.com/vi/hZqQdbGjYMs/hqdefault.jpg",
       "category": "Action",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
-      "metadataSource": "tmdb",
-      "metadataId": "1388451",
-      "year": 2025,
-      "hero": "Bellamkonda Srinivas",
-      "heroImage": "https://image.tmdb.org/t/p/w185/8EiUDObdAq4txMfaGVsev28Ss7y.jpg",
-      "cast": [
-        "Bellamkonda Srinivas",
-        "Manchu Manoj",
-        "Aditi Shankar",
-        "Jayasudha",
-        "Nara Rohith"
-      ],
+      "claimedYear": 2025,
+      "metadataCheckedAt": "2026-12-17",
+      "metadataCheckedSource": "tmdb",
       "subtitles": "auto"
     },
     {
-      "title": "Mahesh Babu (2023)",
-      "url": "https://www.youtube.com/watch?v=khUQ0DaV_vc",
-      "thumbnail": "https://i.ytimg.com/vi/khUQ0DaV_vc/hqdefault.jpg",
+      "title": "Mahesh Babu (2024)",
+      "url": "https://www.youtube.com/watch?v=UIQAAhMHG3c",
+      "thumbnail": "https://i.ytimg.com/vi/UIQAAhMHG3c/hqdefault.jpg",
       "category": "Action",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
-      "year": 2023,
+      "year": 2024,
       "metadataCheckedAt": "2026-12-17",
       "metadataCheckedSource": "wikidata",
       "subtitles": "auto"
     },
     {
       "title": "Upendra (1999)",
-      "url": "https://www.youtube.com/watch?v=VFTntoqY3vM",
+      "url": "https://www.youtube.com/watch?v=yac16NRj2CE",
       "thumbnail": "https://image.tmdb.org/t/p/w500/1ZINEcYPJp8XOlsw2emyFuKgEOb.jpg",
       "category": "Thriller",
       "playlist": "HINDI",
@@ -68,7 +59,7 @@
     },
     {
       "title": "DJ Tillu (2022)",
-      "url": "https://www.youtube.com/watch?v=BzTFg0m1l_8",
+      "url": "https://www.youtube.com/watch?v=FUQW_tTNeuk",
       "thumbnail": "https://image.tmdb.org/t/p/w500/u2PY7lj58h9JngHgoVgSuqswgPH.jpg",
       "category": "Romance",
       "playlist": "HINDI",
@@ -85,6 +76,28 @@
         "Prince Cecil",
         "Brahmaji",
         "Muralidhar Goud"
+      ],
+      "subtitles": "auto"
+    },
+    {
+      "title": "Bhairavam (2025)",
+      "url": "https://www.youtube.com/watch?v=CNa9yHf7fQg",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dT4zhRKIgRLcoSOWbxsA6vMWLxx.jpg",
+      "category": "Action",
+      "playlist": "HINDI",
+      "featured": false,
+      "subtitleUrl": "",
+      "metadataSource": "tmdb",
+      "metadataId": "1388451",
+      "year": 2025,
+      "hero": "Bellamkonda Srinivas",
+      "heroImage": "https://image.tmdb.org/t/p/w185/8EiUDObdAq4txMfaGVsev28Ss7y.jpg",
+      "cast": [
+        "Bellamkonda Srinivas",
+        "Manchu Manoj",
+        "Aditi Shankar",
+        "Jayasudha",
+        "Nara Rohith"
       ],
       "subtitles": "auto"
     },
@@ -22342,6 +22355,11 @@
   "notifications": [
     {
       "title": "New videos on WatanFlix",
+      "body": "5 new videos added: Anjaan Saya Naga Shaurya, Sai Pallavi, Mahesh Babu (2024), Upendra (1999), and 2 more",
+      "date": "2026-12-17T17:48:09Z"
+    },
+    {
+      "title": "New videos on WatanFlix",
       "body": "4 new videos added: Bhairavam (2025), Mahesh Babu (2023), Upendra (1999), and 1 more",
       "date": "2026-12-17T12:04:33Z"
     },
@@ -22434,11 +22452,6 @@
       "title": "New videos on WatanFlix",
       "body": "5 new videos added: Nikhil, Kajal Aggarwal, Allu Arjun, Pooja Hegde, Race Gurram, and 2 more",
       "date": "2026-12-13T15:26:14Z"
-    },
-    {
-      "title": "New videos on WatanFlix",
-      "body": "210 new videos added: Seethakaathi, Puppy 2020, Madam Geeta Rani 2020, and 207 more",
-      "date": "2026-12-13T15:11:02Z"
     }
   ],
   "animeSeasons": [
@@ -24668,6 +24681,7 @@
     "hTwpqNw4Ez8",
     "hYIGbin2HAY",
     "hYpvfIK5-RY",
+    "hZqQdbGjYMs",
     "hbHMneXsfo4",
     "heGd2X8UiQ0",
     "hfTF4XL37sw",
@@ -27201,6 +27215,12 @@
           "title": "Episode 23",
           "episode": 23,
           "thumbnail": "https://i.ytimg.com/vi/hdObQ6FnuIE/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ccYypDFsj1c",
+          "title": "Episode 24",
+          "episode": 24,
+          "thumbnail": "https://i.ytimg.com/vi/ccYypDFsj1c/hqdefault.jpg"
         }
       ]
     },
@@ -29094,6 +29114,12 @@
           "title": "Episode 27",
           "episode": 27,
           "thumbnail": "https://i.ytimg.com/vi/8BGXpCjobX0/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=sv5AO6FXZp8",
+          "title": "Episode 28",
+          "episode": 28,
+          "thumbnail": "https://i.ytimg.com/vi/sv5AO6FXZp8/hqdefault.jpg"
         }
       ]
     },
@@ -29372,6 +29398,12 @@
           "title": "Episode 34",
           "episode": 34,
           "thumbnail": "https://i.ytimg.com/vi/whR7S98KVAY/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=439LNPzBqok",
+          "title": "Episode 35",
+          "episode": 35,
+          "thumbnail": "https://i.ytimg.com/vi/439LNPzBqok/hqdefault.jpg"
         }
       ]
     },
@@ -30057,6 +30089,12 @@
           "title": "Episode 16",
           "episode": 16,
           "thumbnail": "https://i.ytimg.com/vi/nFBN8y1CpWg/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=keStZoIH3JE",
+          "title": "Episode 17",
+          "episode": 17,
+          "thumbnail": "https://i.ytimg.com/vi/keStZoIH3JE/hqdefault.jpg"
         }
       ]
     },
@@ -30106,6 +30144,12 @@
           "title": "Episode 39",
           "episode": 39,
           "thumbnail": "https://i.ytimg.com/vi/PlphKIERFQc/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=2O_qmHLn5HY",
+          "title": "Episode 40",
+          "episode": 40,
+          "thumbnail": "https://i.ytimg.com/vi/2O_qmHLn5HY/hqdefault.jpg"
         }
       ]
     },
@@ -30651,6 +30695,12 @@
           "title": "Episode 40",
           "episode": 40,
           "thumbnail": "https://i.ytimg.com/vi/JJBDLzaIQj8/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=YzZ_niWu7X0",
+          "title": "Episode 41",
+          "episode": 41,
+          "thumbnail": "https://i.ytimg.com/vi/YzZ_niWu7X0/hqdefault.jpg"
         }
       ]
     },
@@ -31366,6 +31416,12 @@
           "title": "Episode 30",
           "episode": 30,
           "thumbnail": "https://i.ytimg.com/vi/MKtUYaZxREg/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=NrI63wXiUbI",
+          "title": "Episode 31",
+          "episode": 31,
+          "thumbnail": "https://i.ytimg.com/vi/NrI63wXiUbI/hqdefault.jpg"
         }
       ]
     },
@@ -32395,6 +32451,12 @@
           "title": "Episode 1",
           "episode": 1,
           "thumbnail": "https://i.ytimg.com/vi/qzT0fMZgHK0/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=32GSnxjnXpM",
+          "title": "Episode 2",
+          "episode": 2,
+          "thumbnail": "https://i.ytimg.com/vi/32GSnxjnXpM/hqdefault.jpg"
         }
       ]
     },
@@ -34919,6 +34981,12 @@
           "title": "Episode 11",
           "episode": 11,
           "thumbnail": "https://i.ytimg.com/vi/5VhjffIE7Po/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=DHaT6WmARy0",
+          "title": "Episode 13",
+          "episode": 13,
+          "thumbnail": "https://i.ytimg.com/vi/DHaT6WmARy0/hqdefault.jpg"
         }
       ]
     },
@@ -36401,6 +36469,12 @@
           "title": "Episode 1",
           "episode": 1,
           "thumbnail": "https://i.ytimg.com/vi/xLNTly_hbWg/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=PREQHLxy1No",
+          "title": "Episode 2",
+          "episode": 2,
+          "thumbnail": "https://i.ytimg.com/vi/PREQHLxy1No/hqdefault.jpg"
         }
       ]
     },
@@ -36656,6 +36730,12 @@
           "title": "Episode 9",
           "episode": 9,
           "thumbnail": "https://i.ytimg.com/vi/ItXTlZbc1G4/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=KuHRBZcg7EQ",
+          "title": "Episode 10",
+          "episode": 10,
+          "thumbnail": "https://i.ytimg.com/vi/KuHRBZcg7EQ/hqdefault.jpg"
         }
       ]
     },
@@ -37512,6 +37592,12 @@
           "title": "Episode 426",
           "episode": 426,
           "thumbnail": "https://i.ytimg.com/vi/aYh4Mc1QyeM/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=YmJ77mJGylE",
+          "title": "Episode 427",
+          "episode": 427,
+          "thumbnail": "https://i.ytimg.com/vi/YmJ77mJGylE/hqdefault.jpg"
         }
       ]
     },
@@ -37802,6 +37888,12 @@
           "title": "Episode 91",
           "episode": 91,
           "thumbnail": "https://i.ytimg.com/vi/sqtP76bRCSE/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=6yhsGCKgoOA",
+          "title": "Episode 92",
+          "episode": 92,
+          "thumbnail": "https://i.ytimg.com/vi/6yhsGCKgoOA/hqdefault.jpg"
         }
       ]
     },
@@ -38053,6 +38145,19 @@
       ]
     },
     {
+      "name": "Aditya Ne Bhari Bhanvari Ki Maang",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/gHylrbUWjrk/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=gHylrbUWjrk",
+          "title": "Episode 90",
+          "episode": 90,
+          "thumbnail": "https://i.ytimg.com/vi/gHylrbUWjrk/hqdefault.jpg"
+        }
+      ]
+    },
+    {
       "name": "Aditya Pratap Singh Ne Khareed Liya Saara Cement",
       "season": 1,
       "picture": "https://i.ytimg.com/vi/-IxnOvY8qXU/hqdefault.jpg",
@@ -38225,6 +38330,12 @@
           "title": "Episode 241",
           "episode": 241,
           "thumbnail": "https://i.ytimg.com/vi/h5WS2puEseA/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=v13K6PLEl_A",
+          "title": "Episode 242",
+          "episode": 242,
+          "thumbnail": "https://i.ytimg.com/vi/v13K6PLEl_A/hqdefault.jpg"
         }
       ]
     },
@@ -38870,6 +38981,19 @@
       ]
     },
     {
+      "name": "Berhampur Ki Auraton Ne Todi Jaanch Machine",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/2hUGOcT_-OM/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=2hUGOcT_-OM",
+          "title": "Episode 129",
+          "episode": 129,
+          "thumbnail": "https://i.ytimg.com/vi/2hUGOcT_-OM/hqdefault.jpg"
+        }
+      ]
+    },
+    {
       "name": "Betiyon Ko Bachaane Ke Liye Rangeela Ne Bulaya Bal Kalyaan Vibhag Ko",
       "season": 1,
       "picture": "https://i.ytimg.com/vi/06LJyNQM9uI/hqdefault.jpg",
@@ -38931,6 +39055,19 @@
           "title": "Episode 151",
           "episode": 151,
           "thumbnail": "https://i.ytimg.com/vi/uSFvWL7KsmU/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Bhanvari Devi aur Aditya Ki Shaadi Se Macha Humgama",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/7t41RUjXe58/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=7t41RUjXe58",
+          "title": "Episode 91",
+          "episode": 91,
+          "thumbnail": "https://i.ytimg.com/vi/7t41RUjXe58/hqdefault.jpg"
         }
       ]
     },
@@ -39078,6 +39215,19 @@
       ]
     },
     {
+      "name": "Bharti Saadhna Se vapas Layegi Apni Khoyi Smritiyon Ko",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/BRkW_ZRAxeg/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=BRkW_ZRAxeg",
+          "title": "Episode 184",
+          "episode": 184,
+          "thumbnail": "https://i.ytimg.com/vi/BRkW_ZRAxeg/hqdefault.jpg"
+        }
+      ]
+    },
+    {
       "name": "Bhima Ne Banaaya Bharti Aur Shulu Ko Bandi",
       "season": 1,
       "picture": "https://i.ytimg.com/vi/LWA4edqpZ-E/hqdefault.jpg",
@@ -39198,6 +39348,19 @@
       ]
     },
     {
+      "name": "Chiku Ke Liye Phalguni Nahi Karegi Apna Baccha",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/cClapHwieHk/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=cClapHwieHk",
+          "title": "Episode 258",
+          "episode": 258,
+          "thumbnail": "https://i.ytimg.com/vi/cClapHwieHk/hqdefault.jpg"
+        }
+      ]
+    },
+    {
       "name": "Chiku Ke Papa Kaun Hain Suyash Ya Vidhaan",
       "season": 1,
       "picture": "https://i.ytimg.com/vi/nl59zWbDk9U/hqdefault.jpg",
@@ -39207,6 +39370,19 @@
           "title": "Episode 247",
           "episode": 247,
           "thumbnail": "https://i.ytimg.com/vi/nl59zWbDk9U/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Dadi Ne Sakshi Ko Sab Ke Samne Sunaya",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/rWSv5HGcSc0/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=rWSv5HGcSc0",
+          "title": "Episode 127",
+          "episode": 127,
+          "thumbnail": "https://i.ytimg.com/vi/rWSv5HGcSc0/hqdefault.jpg"
         }
       ]
     },
@@ -39428,6 +39604,19 @@
           "title": "Episode 84",
           "episode": 84,
           "thumbnail": "https://i.ytimg.com/vi/PZBvgA8u8GI/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Devika Ko Hua Guilt Chachi Se Sach Chhupane Ka",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/zMkppNxP08k/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=zMkppNxP08k",
+          "title": "Episode 119",
+          "episode": 119,
+          "thumbnail": "https://i.ytimg.com/vi/zMkppNxP08k/hqdefault.jpg"
         }
       ]
     },
@@ -40092,6 +40281,12 @@
           "title": "Episode 334",
           "episode": 334,
           "thumbnail": "https://i.ytimg.com/vi/AL616i04adc/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=AARGs63b1v0",
+          "title": "Episode 335",
+          "episode": 335,
+          "thumbnail": "https://i.ytimg.com/vi/AARGs63b1v0/hqdefault.jpg"
         }
       ]
     },
@@ -41430,6 +41625,12 @@
           "title": "Episode 93",
           "episode": 93,
           "thumbnail": "https://i.ytimg.com/vi/8Vx1ZwdvfqU/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=H2eqAWVOCsA",
+          "title": "Episode 94",
+          "episode": 94,
+          "thumbnail": "https://i.ytimg.com/vi/H2eqAWVOCsA/hqdefault.jpg"
         }
       ]
     },
@@ -41651,6 +41852,12 @@
           "title": "Episode 279",
           "episode": 279,
           "thumbnail": "https://i.ytimg.com/vi/0WsgU6hEDp0/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ozEMpU4mJaA",
+          "title": "Episode 280",
+          "episode": 280,
+          "thumbnail": "https://i.ytimg.com/vi/ozEMpU4mJaA/hqdefault.jpg"
         }
       ]
     },
@@ -41767,6 +41974,12 @@
           "title": "Episode 8",
           "episode": 8,
           "thumbnail": "https://i.ytimg.com/vi/3ljJvrnm3rM/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=eYJ-UAH_tn4",
+          "title": "Episode 9",
+          "episode": 9,
+          "thumbnail": "https://i.ytimg.com/vi/eYJ-UAH_tn4/hqdefault.jpg"
         },
         {
           "url": "https://www.youtube.com/watch?v=7nQ0Q28jWfU",
@@ -42073,6 +42286,19 @@
       ]
     },
     {
+      "name": "Jagir Ne Veer Pe Lagaya Bada Blame",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/bNxbL5iUHZE/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=bNxbL5iUHZE",
+          "title": "Episode 124",
+          "episode": 124,
+          "thumbnail": "https://i.ytimg.com/vi/bNxbL5iUHZE/hqdefault.jpg"
+        }
+      ]
+    },
+    {
       "name": "Jahnavi Ke Call Se Gharwale Hue Shocked",
       "season": 1,
       "picture": "https://i.ytimg.com/vi/JtXtsmZxnLM/hqdefault.jpg",
@@ -42108,6 +42334,19 @@
           "title": "Episode 103",
           "episode": 103,
           "thumbnail": "https://i.ytimg.com/vi/6P_puXRiuxU/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Jahnavi Ne Andhere Ka Kiya Saamna Aur Darr Ko Haraya",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/G3Rl6vWLAEQ/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=G3Rl6vWLAEQ",
+          "title": "Episode 132",
+          "episode": 132,
+          "thumbnail": "https://i.ytimg.com/vi/G3Rl6vWLAEQ/hqdefault.jpg"
         }
       ]
     },
@@ -42646,6 +42885,12 @@
           "title": "Episode 229",
           "episode": 229,
           "thumbnail": "https://i.ytimg.com/vi/a5ZvpjXfE84/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=JYkkoqgpK_g",
+          "title": "Episode 230",
+          "episode": 230,
+          "thumbnail": "https://i.ytimg.com/vi/JYkkoqgpK_g/hqdefault.jpg"
         }
       ]
     },
@@ -42737,6 +42982,25 @@
           "title": "Episode 141",
           "episode": 141,
           "thumbnail": "https://i.ytimg.com/vi/P-1Z6iTq03I/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=SIF5pxNgckE",
+          "title": "Episode 142",
+          "episode": 142,
+          "thumbnail": "https://i.ytimg.com/vi/SIF5pxNgckE/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kanha Ko Aaya Sayuri Ka Mysterious Sapna",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/PN_sgKxiC54/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=PN_sgKxiC54",
+          "title": "Episode 259",
+          "episode": 259,
+          "thumbnail": "https://i.ytimg.com/vi/PN_sgKxiC54/hqdefault.jpg"
         }
       ]
     },
@@ -43317,6 +43581,19 @@
       ]
     },
     {
+      "name": "Kaun Banega Riddhima Ki Life Ka Hissa - Armaan Ya Sid",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/nEwMJofgcCo/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=nEwMJofgcCo",
+          "title": "Episode 705",
+          "episode": 705,
+          "thumbnail": "https://i.ytimg.com/vi/nEwMJofgcCo/hqdefault.jpg"
+        }
+      ]
+    },
+    {
       "name": "Kaun De Raha Hai Kalavati Ko Dhamki",
       "season": 1,
       "picture": "https://i.ytimg.com/vi/WQOpOLjIZas/hqdefault.jpg",
@@ -43517,6 +43794,12 @@
           "title": "Episode 18",
           "episode": 18,
           "thumbnail": "https://i.ytimg.com/vi/DCmyd06GUOw/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=AkYiqxhbTbY",
+          "title": "Episode 20",
+          "episode": 20,
+          "thumbnail": "https://i.ytimg.com/vi/AkYiqxhbTbY/hqdefault.jpg"
         }
       ]
     },
@@ -43530,6 +43813,32 @@
           "title": "Episode 71",
           "episode": 71,
           "thumbnail": "https://i.ytimg.com/vi/uwkk8waVFcY/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kisko Chunegi Riddhima - Armaan Ya Siddhant",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/J8XcVMmmA_k/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=J8XcVMmmA_k",
+          "title": "Episode 698",
+          "episode": 698,
+          "thumbnail": "https://i.ytimg.com/vi/J8XcVMmmA_k/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kritika Ne Lakshmi Ko Upper Class Ban Ne Par Taunts Maare",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/QAdb3XQ-zOw/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=QAdb3XQ-zOw",
+          "title": "Episode 137",
+          "episode": 137,
+          "thumbnail": "https://i.ytimg.com/vi/QAdb3XQ-zOw/hqdefault.jpg"
         }
       ]
     },
@@ -44030,6 +44339,12 @@
           "title": "Episode 218",
           "episode": 218,
           "thumbnail": "https://i.ytimg.com/vi/z9U1KxWsbF4/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=F4Q6o0E12ZI",
+          "title": "Episode 219",
+          "episode": 219,
+          "thumbnail": "https://i.ytimg.com/vi/F4Q6o0E12ZI/hqdefault.jpg"
         }
       ]
     },
@@ -44190,6 +44505,19 @@
       ]
     },
     {
+      "name": "Kya Mrityunjay Ke Saamne Ayega Radha Ka Raaz",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/6-Ou4CJ4Qsc/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=6-Ou4CJ4Qsc",
+          "title": "Episode 93",
+          "episode": 93,
+          "thumbnail": "https://i.ytimg.com/vi/6-Ou4CJ4Qsc/hqdefault.jpg"
+        }
+      ]
+    },
+    {
       "name": "Kya Mrityunjay Ko Ho Raha Hai Tara Se Pyaar",
       "season": 1,
       "picture": "https://i.ytimg.com/vi/ujOm1XqSD7o/hqdefault.jpg",
@@ -44199,188 +44527,6 @@
           "title": "Episode 64",
           "episode": 64,
           "thumbnail": "https://i.ytimg.com/vi/ujOm1XqSD7o/hqdefault.jpg"
-        }
-      ]
-    },
-    {
-      "name": "Kya Nimrit Ko Bhoolkar Agam Karne Laga Hai Amrit Se Pyaar",
-      "season": 1,
-      "picture": "https://i.ytimg.com/vi/UsvaMGBiDrw/hqdefault.jpg",
-      "episodes": [
-        {
-          "url": "https://www.youtube.com/watch?v=UsvaMGBiDrw",
-          "title": "Episode 121",
-          "episode": 121,
-          "thumbnail": "https://i.ytimg.com/vi/UsvaMGBiDrw/hqdefault.jpg"
-        }
-      ]
-    },
-    {
-      "name": "Kya Nimrit Rok Payegi Agam Ko Sone Se",
-      "season": 1,
-      "picture": "https://i.ytimg.com/vi/vWWyIgHK7pk/hqdefault.jpg",
-      "episodes": [
-        {
-          "url": "https://www.youtube.com/watch?v=vWWyIgHK7pk",
-          "title": "Episode 90",
-          "episode": 90,
-          "thumbnail": "https://i.ytimg.com/vi/vWWyIgHK7pk/hqdefault.jpg"
-        }
-      ]
-    },
-    {
-      "name": "Kya Nimrit Zinda Hai",
-      "season": 1,
-      "picture": "https://i.ytimg.com/vi/HUE-Gf9GNgw/hqdefault.jpg",
-      "episodes": [
-        {
-          "url": "https://www.youtube.com/watch?v=HUE-Gf9GNgw",
-          "title": "Episode 118",
-          "episode": 118,
-          "thumbnail": "https://i.ytimg.com/vi/HUE-Gf9GNgw/hqdefault.jpg"
-        }
-      ]
-    },
-    {
-      "name": "Kya Rangeela Bacha Payega Shivani Ko",
-      "season": 1,
-      "picture": "https://i.ytimg.com/vi/x8DeqHUVtPg/hqdefault.jpg",
-      "episodes": [
-        {
-          "url": "https://www.youtube.com/watch?v=x8DeqHUVtPg",
-          "title": "Episode 110",
-          "episode": 110,
-          "thumbnail": "https://i.ytimg.com/vi/x8DeqHUVtPg/hqdefault.jpg"
-        }
-      ]
-    },
-    {
-      "name": "Kya Rashmi Ke Saamne Ayega Sayuri Ke Zinda Hone Ka Sach",
-      "season": 1,
-      "picture": "https://i.ytimg.com/vi/aYdY969mDZg/hqdefault.jpg",
-      "episodes": [
-        {
-          "url": "https://www.youtube.com/watch?v=aYdY969mDZg",
-          "title": "Episode 241",
-          "episode": 241,
-          "thumbnail": "https://i.ytimg.com/vi/aYdY969mDZg/hqdefault.jpg"
-        }
-      ]
-    },
-    {
-      "name": "Kya Riddhima Bata Payegi Siddhant Ko Sach",
-      "season": 1,
-      "picture": "https://i.ytimg.com/vi/N0vrCCtzq2k/hqdefault.jpg",
-      "episodes": [
-        {
-          "url": "https://www.youtube.com/watch?v=N0vrCCtzq2k",
-          "title": "Episode 694",
-          "episode": 694,
-          "thumbnail": "https://i.ytimg.com/vi/N0vrCCtzq2k/hqdefault.jpg"
-        }
-      ]
-    },
-    {
-      "name": "Kya Riddhima Ka Dil Ab Bhi Armaan Ke Liye Dhadakta Hai",
-      "season": 1,
-      "picture": "https://i.ytimg.com/vi/BVmC8ZVnrw8/hqdefault.jpg",
-      "episodes": [
-        {
-          "url": "https://www.youtube.com/watch?v=BVmC8ZVnrw8",
-          "title": "Episode 690",
-          "episode": 690,
-          "thumbnail": "https://i.ytimg.com/vi/BVmC8ZVnrw8/hqdefault.jpg"
-        }
-      ]
-    },
-    {
-      "name": "Kya Riddhima Se Mil Payega Sid",
-      "season": 1,
-      "picture": "https://i.ytimg.com/vi/-53499bbJU0/hqdefault.jpg",
-      "episodes": [
-        {
-          "url": "https://www.youtube.com/watch?v=-53499bbJU0",
-          "title": "Episode 685",
-          "episode": 685,
-          "thumbnail": "https://i.ytimg.com/vi/-53499bbJU0/hqdefault.jpg"
-        }
-      ]
-    },
-    {
-      "name": "Kya Saanchi Hi Sayuri Hai Kanha Hua Khush",
-      "season": 1,
-      "picture": "https://i.ytimg.com/vi/ubM5mMp5YKE/hqdefault.jpg",
-      "episodes": [
-        {
-          "url": "https://www.youtube.com/watch?v=ubM5mMp5YKE",
-          "title": "Episode 227",
-          "episode": 227,
-          "thumbnail": "https://i.ytimg.com/vi/ubM5mMp5YKE/hqdefault.jpg"
-        }
-      ]
-    },
-    {
-      "name": "Kya Sach Mein Badal Gayi Hai Uttara",
-      "season": 1,
-      "picture": "https://i.ytimg.com/vi/rQU4WdOX7Qc/hqdefault.jpg",
-      "episodes": [
-        {
-          "url": "https://www.youtube.com/watch?v=rQU4WdOX7Qc",
-          "title": "Episode 244",
-          "episode": 244,
-          "thumbnail": "https://i.ytimg.com/vi/rQU4WdOX7Qc/hqdefault.jpg"
-        }
-      ]
-    },
-    {
-      "name": "Kya Sayuri Dhoondh Payegi Apni Beti Ko",
-      "season": 1,
-      "picture": "https://i.ytimg.com/vi/tR002Pp1HXo/hqdefault.jpg",
-      "episodes": [
-        {
-          "url": "https://www.youtube.com/watch?v=tR002Pp1HXo",
-          "title": "Episode 243",
-          "episode": 243,
-          "thumbnail": "https://i.ytimg.com/vi/tR002Pp1HXo/hqdefault.jpg"
-        }
-      ]
-    },
-    {
-      "name": "Kya Sayuri Ne Kanha Ko Bata Diya Sach",
-      "season": 1,
-      "picture": "https://i.ytimg.com/vi/b5WNbPFuBkI/hqdefault.jpg",
-      "episodes": [
-        {
-          "url": "https://www.youtube.com/watch?v=b5WNbPFuBkI",
-          "title": "Episode 249",
-          "episode": 249,
-          "thumbnail": "https://i.ytimg.com/vi/b5WNbPFuBkI/hqdefault.jpg"
-        }
-      ]
-    },
-    {
-      "name": "Kya Shraddha Ko Mangalsootr Pehnayega Sher",
-      "season": 1,
-      "picture": "https://i.ytimg.com/vi/6X-7E1DMCK8/hqdefault.jpg",
-      "episodes": [
-        {
-          "url": "https://www.youtube.com/watch?v=6X-7E1DMCK8",
-          "title": "Episode 48",
-          "episode": 48,
-          "thumbnail": "https://i.ytimg.com/vi/6X-7E1DMCK8/hqdefault.jpg"
-        }
-      ]
-    },
-    {
-      "name": "Kya Suyash Hai Chiku Ka Father Kya Shreya Sach Bol Rahi Hai",
-      "season": 1,
-      "picture": "https://i.ytimg.com/vi/bFNafREtLFQ/hqdefault.jpg",
-      "episodes": [
-        {
-          "url": "https://www.youtube.com/watch?v=bFNafREtLFQ",
-          "title": "Episode 251",
-          "episode": 251,
-          "thumbnail": "https://i.ytimg.com/vi/bFNafREtLFQ/hqdefault.jpg"
         }
       ]
     },
@@ -44711,6 +44857,12 @@
           "title": "Episode 8",
           "episode": 8,
           "thumbnail": "https://i.ytimg.com/vi/z7WHUNhk02U/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=219zrhYasGQ",
+          "title": "Episode 9",
+          "episode": 9,
+          "thumbnail": "https://i.ytimg.com/vi/219zrhYasGQ/hqdefault.jpg"
         }
       ]
     },
@@ -44948,6 +45100,12 @@
           "title": "Episode 73",
           "episode": 73,
           "thumbnail": "https://i.ytimg.com/vi/hzVaZLDeMi8/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Ky-vd1gkTVU",
+          "title": "Episode 74",
+          "episode": 74,
+          "thumbnail": "https://i.ytimg.com/vi/Ky-vd1gkTVU/hqdefault.jpg"
         }
       ]
     },
@@ -47275,6 +47433,18 @@
           "title": "Episode 620",
           "episode": 620,
           "thumbnail": "https://i.ytimg.com/vi/IlSiWseoko0/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=BOdsdAQoLMg",
+          "title": "Episode 621",
+          "episode": 621,
+          "thumbnail": "https://i.ytimg.com/vi/BOdsdAQoLMg/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Uf1T9WH-z9M",
+          "title": "Episode 622",
+          "episode": 622,
+          "thumbnail": "https://i.ytimg.com/vi/Uf1T9WH-z9M/hqdefault.jpg"
         }
       ]
     },
@@ -47366,6 +47536,12 @@
           "title": "Episode 495",
           "episode": 495,
           "thumbnail": "https://i.ytimg.com/vi/qRl9-ecOcJA/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=QC3a__BcoAc",
+          "title": "Episode 496",
+          "episode": 496,
+          "thumbnail": "https://i.ytimg.com/vi/QC3a__BcoAc/hqdefault.jpg"
         }
       ]
     },
@@ -47598,6 +47774,12 @@
           "title": "Episode 427",
           "episode": 427,
           "thumbnail": "https://i.ytimg.com/vi/d1-YBff9rS4/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ks-bnIBffVg",
+          "title": "Episode 428",
+          "episode": 428,
+          "thumbnail": "https://i.ytimg.com/vi/ks-bnIBffVg/hqdefault.jpg"
         }
       ]
     },
@@ -47653,6 +47835,12 @@
           "title": "Episode 8",
           "episode": 8,
           "thumbnail": "https://i.ytimg.com/vi/KYqhTUsX0zw/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=h2t3XFK2lKo",
+          "title": "Episode 9",
+          "episode": 9,
+          "thumbnail": "https://i.ytimg.com/vi/h2t3XFK2lKo/hqdefault.jpg"
         }
       ]
     },
@@ -48122,6 +48310,12 @@
           "title": "Episode 248",
           "episode": 248,
           "thumbnail": "https://i.ytimg.com/vi/korioCSbqi4/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=1Grz7SYcAbo",
+          "title": "Episode 249",
+          "episode": 249,
+          "thumbnail": "https://i.ytimg.com/vi/1Grz7SYcAbo/hqdefault.jpg"
         }
       ]
     },
@@ -49614,6 +49808,12 @@
           "title": "Episode 3170",
           "episode": 3170,
           "thumbnail": "https://i.ytimg.com/vi/Y7n5zeQ4F7k/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=hOXoNA251RQ",
+          "title": "Episode 3171",
+          "episode": 3171,
+          "thumbnail": "https://i.ytimg.com/vi/hOXoNA251RQ/hqdefault.jpg"
         }
       ]
     },
