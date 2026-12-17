@@ -10,34 +10,43 @@
   "supabaseAnonKey": "sb_publishable_pertcz2hPTxYURwIp5dBvw_dj6pk0NI",
   "videos": [
     {
-      "title": "Anjaan Saya Naga Shaurya, Sai Pallavi",
-      "url": "https://www.youtube.com/watch?v=hZqQdbGjYMs",
-      "thumbnail": "https://i.ytimg.com/vi/hZqQdbGjYMs/hqdefault.jpg",
+      "title": "Bhairavam (2025)",
+      "url": "https://www.youtube.com/watch?v=UoRZve5Q3n8",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dT4zhRKIgRLcoSOWbxsA6vMWLxx.jpg",
       "category": "Action",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
-      "claimedYear": 2025,
-      "metadataCheckedAt": "2026-12-17",
-      "metadataCheckedSource": "tmdb",
+      "metadataSource": "tmdb",
+      "metadataId": "1388451",
+      "year": 2025,
+      "hero": "Bellamkonda Srinivas",
+      "heroImage": "https://image.tmdb.org/t/p/w185/8EiUDObdAq4txMfaGVsev28Ss7y.jpg",
+      "cast": [
+        "Bellamkonda Srinivas",
+        "Manchu Manoj",
+        "Aditi Shankar",
+        "Jayasudha",
+        "Nara Rohith"
+      ],
       "subtitles": "auto"
     },
     {
-      "title": "Mahesh Babu (2024)",
-      "url": "https://www.youtube.com/watch?v=UIQAAhMHG3c",
-      "thumbnail": "https://i.ytimg.com/vi/UIQAAhMHG3c/hqdefault.jpg",
+      "title": "Mahesh Babu (2023)",
+      "url": "https://www.youtube.com/watch?v=khUQ0DaV_vc",
+      "thumbnail": "https://i.ytimg.com/vi/khUQ0DaV_vc/hqdefault.jpg",
       "category": "Action",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
-      "year": 2024,
+      "year": 2023,
       "metadataCheckedAt": "2026-12-17",
       "metadataCheckedSource": "wikidata",
       "subtitles": "auto"
     },
     {
       "title": "Upendra (1999)",
-      "url": "https://www.youtube.com/watch?v=yac16NRj2CE",
+      "url": "https://www.youtube.com/watch?v=VFTntoqY3vM",
       "thumbnail": "https://image.tmdb.org/t/p/w500/1ZINEcYPJp8XOlsw2emyFuKgEOb.jpg",
       "category": "Thriller",
       "playlist": "HINDI",
@@ -59,7 +68,7 @@
     },
     {
       "title": "DJ Tillu (2022)",
-      "url": "https://www.youtube.com/watch?v=FUQW_tTNeuk",
+      "url": "https://www.youtube.com/watch?v=BzTFg0m1l_8",
       "thumbnail": "https://image.tmdb.org/t/p/w500/u2PY7lj58h9JngHgoVgSuqswgPH.jpg",
       "category": "Romance",
       "playlist": "HINDI",
@@ -80,25 +89,16 @@
       "subtitles": "auto"
     },
     {
-      "title": "Bhairavam (2025)",
-      "url": "https://www.youtube.com/watch?v=CNa9yHf7fQg",
-      "thumbnail": "https://image.tmdb.org/t/p/w500/dT4zhRKIgRLcoSOWbxsA6vMWLxx.jpg",
+      "title": "Anjaan Saya Naga Shaurya, Sai Pallavi",
+      "url": "https://www.youtube.com/watch?v=hZqQdbGjYMs",
+      "thumbnail": "https://i.ytimg.com/vi/hZqQdbGjYMs/hqdefault.jpg",
       "category": "Action",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
-      "metadataSource": "tmdb",
-      "metadataId": "1388451",
-      "year": 2025,
-      "hero": "Bellamkonda Srinivas",
-      "heroImage": "https://image.tmdb.org/t/p/w185/8EiUDObdAq4txMfaGVsev28Ss7y.jpg",
-      "cast": [
-        "Bellamkonda Srinivas",
-        "Manchu Manoj",
-        "Aditi Shankar",
-        "Jayasudha",
-        "Nara Rohith"
-      ],
+      "claimedYear": 2025,
+      "metadataCheckedAt": "2026-12-17",
+      "metadataCheckedSource": "tmdb",
       "subtitles": "auto"
     },
     {
@@ -13121,7 +13121,7 @@
       "subtitleUrl": "",
       "subtitles": "auto",
       "metadataCheckedAt": "2026-12-17",
-      "metadataCheckedSource": "wikidata"
+      "metadataCheckedSource": "tmdb"
     },
     {
       "title": "2 Dhanush Kajol",
@@ -13562,7 +13562,7 @@
       "subtitleUrl": "",
       "subtitles": "auto",
       "metadataCheckedAt": "2026-12-17",
-      "metadataCheckedSource": "wikidata"
+      "metadataCheckedSource": "tmdb"
     },
     {
       "title": "DJ Allu Arjun Action",
@@ -14554,7 +14554,7 @@
       "subtitleUrl": "",
       "subtitles": "auto",
       "metadataCheckedAt": "2026-12-17",
-      "metadataCheckedSource": "wikidata"
+      "metadataCheckedSource": "tmdb"
     },
     {
       "title": "SHIKAAR (2027)",
@@ -22355,6 +22355,11 @@
   "notifications": [
     {
       "title": "New videos on WatanFlix",
+      "body": "4 new videos added: Bhairavam (2025), Mahesh Babu (2023), Upendra (1999), and 1 more",
+      "date": "2026-12-17T21:39:09Z"
+    },
+    {
+      "title": "New videos on WatanFlix",
       "body": "5 new videos added: Anjaan Saya Naga Shaurya, Sai Pallavi, Mahesh Babu (2024), Upendra (1999), and 2 more",
       "date": "2026-12-17T17:48:09Z"
     },
@@ -22447,11 +22452,6 @@
       "title": "New videos on WatanFlix",
       "body": "10 new videos added: Brahmanandam, Seethakaathi (2022),  (2022), and 7 more",
       "date": "2026-12-13T15:28:37Z"
-    },
-    {
-      "title": "New videos on WatanFlix",
-      "body": "5 new videos added: Nikhil, Kajal Aggarwal, Allu Arjun, Pooja Hegde, Race Gurram, and 2 more",
-      "date": "2026-12-13T15:26:14Z"
     }
   ],
   "animeSeasons": [
@@ -42992,6 +42992,19 @@
       ]
     },
     {
+      "name": "Kajra Ne Haveli Mein Kaam Maanga Apne Parents Ke Liye",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/FAvQ4X64sYM/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=FAvQ4X64sYM",
+          "title": "Episode 89",
+          "episode": 89,
+          "thumbnail": "https://i.ytimg.com/vi/FAvQ4X64sYM/hqdefault.jpg"
+        }
+      ]
+    },
+    {
       "name": "Kanha Ko Aaya Sayuri Ka Mysterious Sapna",
       "season": 1,
       "picture": "https://i.ytimg.com/vi/PN_sgKxiC54/hqdefault.jpg",
@@ -43027,6 +43040,19 @@
           "title": "Episode 233",
           "episode": 233,
           "thumbnail": "https://i.ytimg.com/vi/nHtFAoYDXcI/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kanha Ne Nakli Doctor Ban Ke Bacchi Ka Fever Utaara",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/sqbEUbTRPIs/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=sqbEUbTRPIs",
+          "title": "Episode 256",
+          "episode": 256,
+          "thumbnail": "https://i.ytimg.com/vi/sqbEUbTRPIs/hqdefault.jpg"
         }
       ]
     },
@@ -43800,6 +43826,12 @@
           "title": "Episode 20",
           "episode": 20,
           "thumbnail": "https://i.ytimg.com/vi/AkYiqxhbTbY/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=dSezgv7oVBY",
+          "title": "Episode 21",
+          "episode": 21,
+          "thumbnail": "https://i.ytimg.com/vi/dSezgv7oVBY/hqdefault.jpg"
         }
       ]
     },
@@ -44501,32 +44533,6 @@
           "title": "Episode 175",
           "episode": 175,
           "thumbnail": "https://i.ytimg.com/vi/YDQhzmtTwQo/hqdefault.jpg"
-        }
-      ]
-    },
-    {
-      "name": "Kya Mrityunjay Ke Saamne Ayega Radha Ka Raaz",
-      "season": 1,
-      "picture": "https://i.ytimg.com/vi/6-Ou4CJ4Qsc/hqdefault.jpg",
-      "episodes": [
-        {
-          "url": "https://www.youtube.com/watch?v=6-Ou4CJ4Qsc",
-          "title": "Episode 93",
-          "episode": 93,
-          "thumbnail": "https://i.ytimg.com/vi/6-Ou4CJ4Qsc/hqdefault.jpg"
-        }
-      ]
-    },
-    {
-      "name": "Kya Mrityunjay Ko Ho Raha Hai Tara Se Pyaar",
-      "season": 1,
-      "picture": "https://i.ytimg.com/vi/ujOm1XqSD7o/hqdefault.jpg",
-      "episodes": [
-        {
-          "url": "https://www.youtube.com/watch?v=ujOm1XqSD7o",
-          "title": "Episode 64",
-          "episode": 64,
-          "thumbnail": "https://i.ytimg.com/vi/ujOm1XqSD7o/hqdefault.jpg"
         }
       ]
     },
@@ -47445,6 +47451,18 @@
           "title": "Episode 622",
           "episode": 622,
           "thumbnail": "https://i.ytimg.com/vi/Uf1T9WH-z9M/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=cAhrm2YVJO8",
+          "title": "Episode 623",
+          "episode": 623,
+          "thumbnail": "https://i.ytimg.com/vi/cAhrm2YVJO8/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=xkk5ZInTdtE",
+          "title": "Episode 624",
+          "episode": 624,
+          "thumbnail": "https://i.ytimg.com/vi/xkk5ZInTdtE/hqdefault.jpg"
         }
       ]
     },
@@ -48788,6 +48806,12 @@
           "title": "Episode 4",
           "episode": 4,
           "thumbnail": "https://i.ytimg.com/vi/X2lPuG_cbNQ/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=7w1fM6gbU18",
+          "title": "Episode 5",
+          "episode": 5,
+          "thumbnail": "https://i.ytimg.com/vi/7w1fM6gbU18/hqdefault.jpg"
         }
       ]
     },
