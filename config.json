@@ -10,43 +10,21 @@
   "supabaseAnonKey": "sb_publishable_pertcz2hPTxYURwIp5dBvw_dj6pk0NI",
   "videos": [
     {
-      "title": "Bhairavam (2025)",
-      "url": "https://www.youtube.com/watch?v=UoRZve5Q3n8",
-      "thumbnail": "https://image.tmdb.org/t/p/w500/dT4zhRKIgRLcoSOWbxsA6vMWLxx.jpg",
+      "title": "Mahesh Babu (2024)",
+      "url": "https://www.youtube.com/watch?v=UIQAAhMHG3c",
+      "thumbnail": "https://i.ytimg.com/vi/UIQAAhMHG3c/hqdefault.jpg",
       "category": "Action",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
-      "metadataSource": "tmdb",
-      "metadataId": "1388451",
-      "year": 2025,
-      "hero": "Bellamkonda Srinivas",
-      "heroImage": "https://image.tmdb.org/t/p/w185/8EiUDObdAq4txMfaGVsev28Ss7y.jpg",
-      "cast": [
-        "Bellamkonda Srinivas",
-        "Manchu Manoj",
-        "Aditi Shankar",
-        "Jayasudha",
-        "Nara Rohith"
-      ],
-      "subtitles": "auto"
-    },
-    {
-      "title": "Mahesh Babu (2023)",
-      "url": "https://www.youtube.com/watch?v=khUQ0DaV_vc",
-      "thumbnail": "https://i.ytimg.com/vi/khUQ0DaV_vc/hqdefault.jpg",
-      "category": "Action",
-      "playlist": "HINDI",
-      "featured": false,
-      "subtitleUrl": "",
-      "year": 2023,
-      "metadataCheckedAt": "2026-12-17",
+      "year": 2024,
+      "metadataCheckedAt": "2026-12-18",
       "metadataCheckedSource": "wikidata",
       "subtitles": "auto"
     },
     {
       "title": "Upendra (1999)",
-      "url": "https://www.youtube.com/watch?v=VFTntoqY3vM",
+      "url": "https://www.youtube.com/watch?v=yac16NRj2CE",
       "thumbnail": "https://image.tmdb.org/t/p/w500/1ZINEcYPJp8XOlsw2emyFuKgEOb.jpg",
       "category": "Thriller",
       "playlist": "HINDI",
@@ -67,8 +45,20 @@
       "subtitles": "auto"
     },
     {
+      "title": "Santhanam",
+      "url": "https://www.youtube.com/watch?v=3I40V2-BQlw",
+      "thumbnail": "https://i.ytimg.com/vi/3I40V2-BQlw/hqdefault.jpg",
+      "category": "Comedy",
+      "playlist": "HINDI",
+      "featured": false,
+      "subtitleUrl": "",
+      "metadataCheckedAt": "2026-12-18",
+      "metadataCheckedSource": "tmdb",
+      "subtitles": "auto"
+    },
+    {
       "title": "DJ Tillu (2022)",
-      "url": "https://www.youtube.com/watch?v=BzTFg0m1l_8",
+      "url": "https://www.youtube.com/watch?v=FUQW_tTNeuk",
       "thumbnail": "https://image.tmdb.org/t/p/w500/u2PY7lj58h9JngHgoVgSuqswgPH.jpg",
       "category": "Romance",
       "playlist": "HINDI",
@@ -85,6 +75,28 @@
         "Prince Cecil",
         "Brahmaji",
         "Muralidhar Goud"
+      ],
+      "subtitles": "auto"
+    },
+    {
+      "title": "Bhairavam (2025)",
+      "url": "https://www.youtube.com/watch?v=CNa9yHf7fQg",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dT4zhRKIgRLcoSOWbxsA6vMWLxx.jpg",
+      "category": "Action",
+      "playlist": "HINDI",
+      "featured": false,
+      "subtitleUrl": "",
+      "metadataSource": "tmdb",
+      "metadataId": "1388451",
+      "year": 2025,
+      "hero": "Bellamkonda Srinivas",
+      "heroImage": "https://image.tmdb.org/t/p/w185/8EiUDObdAq4txMfaGVsev28Ss7y.jpg",
+      "cast": [
+        "Bellamkonda Srinivas",
+        "Manchu Manoj",
+        "Aditi Shankar",
+        "Jayasudha",
+        "Nara Rohith"
       ],
       "subtitles": "auto"
     },
@@ -3199,7 +3211,7 @@
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-17",
+      "metadataCheckedAt": "2026-12-18",
       "metadataCheckedSource": "wikidata",
       "claimedYear": 2026
     },
@@ -3282,7 +3294,7 @@
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-17",
+      "metadataCheckedAt": "2026-12-18",
       "metadataCheckedSource": "wikidata",
       "claimedYear": 2026
     },
@@ -3499,7 +3511,7 @@
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-17",
+      "metadataCheckedAt": "2026-12-18",
       "metadataCheckedSource": "wikidata"
     },
     {
@@ -3523,7 +3535,7 @@
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-17",
+      "metadataCheckedAt": "2026-12-18",
       "metadataCheckedSource": "wikidata"
     },
     {
@@ -3648,7 +3660,7 @@
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-17",
+      "metadataCheckedAt": "2026-12-18",
       "metadataCheckedSource": "wikidata"
     },
     {
@@ -4932,7 +4944,7 @@
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-17",
+      "metadataCheckedAt": "2026-12-18",
       "metadataCheckedSource": "wikidata"
     },
     {
@@ -5647,7 +5659,7 @@
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-17",
+      "metadataCheckedAt": "2026-12-18",
       "metadataCheckedSource": "wikidata"
     },
     {
@@ -7055,7 +7067,7 @@
       "subtitleUrl": "",
       "year": 2024,
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-17",
+      "metadataCheckedAt": "2026-12-18",
       "metadataCheckedSource": "wikidata"
     },
     {
@@ -8998,7 +9010,7 @@
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-17",
+      "metadataCheckedAt": "2026-12-18",
       "metadataCheckedSource": "wikidata"
     },
     {
@@ -12490,7 +12502,7 @@
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-17",
+      "metadataCheckedAt": "2026-12-18",
       "metadataCheckedSource": "wikidata"
     },
     {
@@ -12514,8 +12526,8 @@
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-17",
-      "metadataCheckedSource": "wikidata"
+      "metadataCheckedAt": "2026-12-18",
+      "metadataCheckedSource": "tmdb"
     },
     {
       "title": "Betting Raja",
@@ -12734,8 +12746,8 @@
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-17",
-      "metadataCheckedSource": "wikidata"
+      "metadataCheckedAt": "2026-12-18",
+      "metadataCheckedSource": "tmdb"
     },
     {
       "title": "Sai Dharam Tej",
@@ -14907,7 +14919,7 @@
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-17",
+      "metadataCheckedAt": "2026-12-18",
       "metadataCheckedSource": "wikidata"
     },
     {
@@ -16135,7 +16147,7 @@
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2026-12-17",
+      "metadataCheckedAt": "2026-12-18",
       "metadataCheckedSource": "wikidata"
     },
     {
@@ -18437,7 +18449,7 @@
         "Srinidhi Shetty",
         "Ramachandra Raju"
       ],
-      "metadataCheckedAt": "2026-12-17"
+      "metadataCheckedAt": "2026-12-18"
     },
     {
       "title": "Pyar Ka Devta (1990)",
@@ -22355,6 +22367,11 @@
   "notifications": [
     {
       "title": "New videos on WatanFlix",
+      "body": "5 new videos added: Mahesh Babu (2024), Upendra (1999), Santhanam, and 2 more",
+      "date": "2026-12-18T03:01:15Z"
+    },
+    {
+      "title": "New videos on WatanFlix",
       "body": "4 new videos added: Bhairavam (2025), Mahesh Babu (2023), Upendra (1999), and 1 more",
       "date": "2026-12-17T21:39:09Z"
     },
@@ -22447,11 +22464,6 @@
       "title": "New videos on WatanFlix",
       "body": "8 new videos added: Seethakaathi (2018), BAGHEERA Indian Action In (2026), Odela Railway Station (2022), and 5 more",
       "date": "2026-12-14T00:31:24Z"
-    },
-    {
-      "title": "New videos on WatanFlix",
-      "body": "10 new videos added: Brahmanandam, Seethakaathi (2022),  (2022), and 7 more",
-      "date": "2026-12-13T15:28:37Z"
     }
   ],
   "animeSeasons": [
@@ -23788,6 +23800,7 @@
     "356a2JjUqW8",
     "37lE2fcE1tc",
     "3Ctjyhv-3DY",
+    "3I40V2-BQlw",
     "3IUk1LGRHdE",
     "3OZONRDoRUI",
     "3QhyOXEEli8",
@@ -38336,6 +38349,12 @@
           "title": "Episode 242",
           "episode": 242,
           "thumbnail": "https://i.ytimg.com/vi/v13K6PLEl_A/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=wBBnUGyJTRk",
+          "title": "Episode 243",
+          "episode": 243,
+          "thumbnail": "https://i.ytimg.com/vi/wBBnUGyJTRk/hqdefault.jpg"
         }
       ]
     },
@@ -38427,6 +38446,19 @@
           "title": "Episode 91",
           "episode": 91,
           "thumbnail": "https://i.ytimg.com/vi/QnWVDI7b2To/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Agam Ne Amrit Ko Fasane Ke Liye Fake Husband Ka Drama Racha",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/DJZJKVvkTtI/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=DJZJKVvkTtI",
+          "title": "Episode 124",
+          "episode": 124,
+          "thumbnail": "https://i.ytimg.com/vi/DJZJKVvkTtI/hqdefault.jpg"
         }
       ]
     },
@@ -38622,6 +38654,19 @@
           "title": "Episode 158",
           "episode": 158,
           "thumbnail": "https://i.ytimg.com/vi/TRGRWDWE4K0/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Arjun Aur Saumya Ki Car Kharab Hone Par Machi Khalbali",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/Wd8Ni-lk3D0/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=Wd8Ni-lk3D0",
+          "title": "Episode 138",
+          "episode": 138,
+          "thumbnail": "https://i.ytimg.com/vi/Wd8Ni-lk3D0/hqdefault.jpg"
         }
       ]
     },
@@ -39348,6 +39393,19 @@
       ]
     },
     {
+      "name": "Chiku Ke Liye Apni Mamta Ka Balidan Degi Falguni",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/vAQMAITA2x0/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=vAQMAITA2x0",
+          "title": "Episode 259",
+          "episode": 259,
+          "thumbnail": "https://i.ytimg.com/vi/vAQMAITA2x0/hqdefault.jpg"
+        }
+      ]
+    },
+    {
       "name": "Chiku Ke Liye Phalguni Nahi Karegi Apna Baccha",
       "season": 1,
       "picture": "https://i.ytimg.com/vi/cClapHwieHk/hqdefault.jpg",
@@ -39370,6 +39428,19 @@
           "title": "Episode 247",
           "episode": 247,
           "thumbnail": "https://i.ytimg.com/vi/nl59zWbDk9U/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Dadi Ne Devika Ko Diya Ultimatum Sakshi Ke Arrest Case Mein",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/2rusjwhXgDw/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=2rusjwhXgDw",
+          "title": "Episode 126",
+          "episode": 126,
+          "thumbnail": "https://i.ytimg.com/vi/2rusjwhXgDw/hqdefault.jpg"
         }
       ]
     },
@@ -41765,6 +41836,19 @@
       ]
     },
     {
+      "name": "Investors Ne Amrit International Me Invest Karne Se Kiya Mana",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/tkLr7sUvZX0/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=tkLr7sUvZX0",
+          "title": "Episode 130",
+          "episode": 130,
+          "thumbnail": "https://i.ytimg.com/vi/tkLr7sUvZX0/hqdefault.jpg"
+        }
+      ]
+    },
+    {
       "name": "Ishq Junooni",
       "season": 1,
       "picture": "https://i.ytimg.com/vi/k7nsWw-YEjc/hqdefault.jpg",
@@ -42891,6 +42975,12 @@
           "title": "Episode 230",
           "episode": 230,
           "thumbnail": "https://i.ytimg.com/vi/JYkkoqgpK_g/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=xnL3OwlqNrs",
+          "title": "Episode 235",
+          "episode": 235,
+          "thumbnail": "https://i.ytimg.com/vi/xnL3OwlqNrs/hqdefault.jpg"
         }
       ]
     },
@@ -43603,6 +43693,12 @@
           "title": "Episode 244",
           "episode": 244,
           "thumbnail": "https://i.ytimg.com/vi/trDe41iLGQs/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=6WRchSAhl3k",
+          "title": "Episode 246",
+          "episode": 246,
+          "thumbnail": "https://i.ytimg.com/vi/6WRchSAhl3k/hqdefault.jpg"
         }
       ]
     },
@@ -44377,6 +44473,12 @@
           "title": "Episode 219",
           "episode": 219,
           "thumbnail": "https://i.ytimg.com/vi/F4Q6o0E12ZI/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=nz-vyYVw5_M",
+          "title": "Episode 221",
+          "episode": 221,
+          "thumbnail": "https://i.ytimg.com/vi/nz-vyYVw5_M/hqdefault.jpg"
         }
       ]
     },
@@ -44468,71 +44570,6 @@
           "title": "Episode 165",
           "episode": 165,
           "thumbnail": "https://i.ytimg.com/vi/IEAhW0pRIAM/hqdefault.jpg"
-        }
-      ]
-    },
-    {
-      "name": "Kya Devika Ko Saket Ke Trap Se Bacha Payegi Sakshi",
-      "season": 1,
-      "picture": "https://i.ytimg.com/vi/2pwcGVeCOiQ/hqdefault.jpg",
-      "episodes": [
-        {
-          "url": "https://www.youtube.com/watch?v=2pwcGVeCOiQ",
-          "title": "Episode 110",
-          "episode": 110,
-          "thumbnail": "https://i.ytimg.com/vi/2pwcGVeCOiQ/hqdefault.jpg"
-        }
-      ]
-    },
-    {
-      "name": "Kya Hai Aadamkhor Sher Ka Sach Afwaah Ya Koi Badi Saazish",
-      "season": 1,
-      "picture": "https://i.ytimg.com/vi/QhuoNzhdrHw/hqdefault.jpg",
-      "episodes": [
-        {
-          "url": "https://www.youtube.com/watch?v=QhuoNzhdrHw",
-          "title": "Episode 243",
-          "episode": 243,
-          "thumbnail": "https://i.ytimg.com/vi/QhuoNzhdrHw/hqdefault.jpg"
-        }
-      ]
-    },
-    {
-      "name": "Kya Jahnavi Ka Naya Plan Hoga Kaamyaab",
-      "season": 1,
-      "picture": "https://i.ytimg.com/vi/MmOLY-1UEOk/hqdefault.jpg",
-      "episodes": [
-        {
-          "url": "https://www.youtube.com/watch?v=MmOLY-1UEOk",
-          "title": "Episode 106",
-          "episode": 106,
-          "thumbnail": "https://i.ytimg.com/vi/MmOLY-1UEOk/hqdefault.jpg"
-        }
-      ]
-    },
-    {
-      "name": "Kya Kathputli Show Se Waapas Aayegi Phalguni Ki Yaaddasht",
-      "season": 1,
-      "picture": "https://i.ytimg.com/vi/D1hzJV9LQj0/hqdefault.jpg",
-      "episodes": [
-        {
-          "url": "https://www.youtube.com/watch?v=D1hzJV9LQj0",
-          "title": "Episode 222",
-          "episode": 222,
-          "thumbnail": "https://i.ytimg.com/vi/D1hzJV9LQj0/hqdefault.jpg"
-        }
-      ]
-    },
-    {
-      "name": "Kya Mangu Maar Payega Vaishnodevi Ko",
-      "season": 1,
-      "picture": "https://i.ytimg.com/vi/YDQhzmtTwQo/hqdefault.jpg",
-      "episodes": [
-        {
-          "url": "https://www.youtube.com/watch?v=YDQhzmtTwQo",
-          "title": "Episode 175",
-          "episode": 175,
-          "thumbnail": "https://i.ytimg.com/vi/YDQhzmtTwQo/hqdefault.jpg"
         }
       ]
     },
@@ -45112,6 +45149,12 @@
           "title": "Episode 74",
           "episode": 74,
           "thumbnail": "https://i.ytimg.com/vi/Ky-vd1gkTVU/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=YRkstxy1Ejg",
+          "title": "Episode 75",
+          "episode": 75,
+          "thumbnail": "https://i.ytimg.com/vi/YRkstxy1Ejg/hqdefault.jpg"
         }
       ]
     },
@@ -47463,6 +47506,18 @@
           "title": "Episode 624",
           "episode": 624,
           "thumbnail": "https://i.ytimg.com/vi/xkk5ZInTdtE/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Of8G5r_okb0",
+          "title": "Episode 625",
+          "episode": 625,
+          "thumbnail": "https://i.ytimg.com/vi/Of8G5r_okb0/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=4xbRRraV_Ys",
+          "title": "Episode 626",
+          "episode": 626,
+          "thumbnail": "https://i.ytimg.com/vi/4xbRRraV_Ys/hqdefault.jpg"
         }
       ]
     },
@@ -48334,6 +48389,12 @@
           "title": "Episode 249",
           "episode": 249,
           "thumbnail": "https://i.ytimg.com/vi/1Grz7SYcAbo/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=z1dPfb_ma3M",
+          "title": "Episode 250",
+          "episode": 250,
+          "thumbnail": "https://i.ytimg.com/vi/z1dPfb_ma3M/hqdefault.jpg"
         }
       ]
     },
@@ -49838,6 +49899,12 @@
           "title": "Episode 3171",
           "episode": 3171,
           "thumbnail": "https://i.ytimg.com/vi/hOXoNA251RQ/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=sI5Ti5HpghY",
+          "title": "Episode 3172",
+          "episode": 3172,
+          "thumbnail": "https://i.ytimg.com/vi/sI5Ti5HpghY/hqdefault.jpg"
         }
       ]
     },
