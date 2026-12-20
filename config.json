@@ -10,6 +10,50 @@
   "supabaseAnonKey": "sb_publishable_pertcz2hPTxYURwIp5dBvw_dj6pk0NI",
   "videos": [
     {
+      "title": "Bhairavam (2025)",
+      "url": "https://www.youtube.com/watch?v=UoRZve5Q3n8",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dT4zhRKIgRLcoSOWbxsA6vMWLxx.jpg",
+      "category": "Action",
+      "playlist": "HINDI",
+      "featured": false,
+      "subtitleUrl": "",
+      "metadataSource": "tmdb",
+      "metadataId": "1388451",
+      "year": 2025,
+      "hero": "Bellamkonda Srinivas",
+      "heroImage": "https://image.tmdb.org/t/p/w185/8EiUDObdAq4txMfaGVsev28Ss7y.jpg",
+      "cast": [
+        "Bellamkonda Srinivas",
+        "Manchu Manoj",
+        "Aditi Shankar",
+        "Jayasudha",
+        "Nara Rohith"
+      ],
+      "subtitles": "auto"
+    },
+    {
+      "title": "DJ Tillu (2022)",
+      "url": "https://www.youtube.com/watch?v=BzTFg0m1l_8",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/u2PY7lj58h9JngHgoVgSuqswgPH.jpg",
+      "category": "Romance",
+      "playlist": "HINDI",
+      "featured": false,
+      "subtitleUrl": "",
+      "metadataSource": "tmdb",
+      "metadataId": "937036",
+      "year": 2022,
+      "hero": "Siddhu Jonnalagadda",
+      "heroImage": "https://image.tmdb.org/t/p/w185/6B8PzdF7BkyABUoWJZZgn8IuZkn.jpg",
+      "cast": [
+        "Siddhu Jonnalagadda",
+        "Neha Shetty",
+        "Prince Cecil",
+        "Brahmaji",
+        "Muralidhar Goud"
+      ],
+      "subtitles": "auto"
+    },
+    {
       "title": "Mahesh Babu (2024)",
       "url": "https://www.youtube.com/watch?v=UIQAAhMHG3c",
       "thumbnail": "https://i.ytimg.com/vi/UIQAAhMHG3c/hqdefault.jpg",
@@ -45,32 +89,10 @@
       "subtitles": "auto"
     },
     {
-      "title": "DJ Tillu (2022)",
-      "url": "https://www.youtube.com/watch?v=FUQW_tTNeuk",
-      "thumbnail": "https://image.tmdb.org/t/p/w500/u2PY7lj58h9JngHgoVgSuqswgPH.jpg",
-      "category": "Romance",
-      "playlist": "HINDI",
-      "featured": false,
-      "subtitleUrl": "",
-      "metadataSource": "tmdb",
-      "metadataId": "937036",
-      "year": 2022,
-      "hero": "Siddhu Jonnalagadda",
-      "heroImage": "https://image.tmdb.org/t/p/w185/6B8PzdF7BkyABUoWJZZgn8IuZkn.jpg",
-      "cast": [
-        "Siddhu Jonnalagadda",
-        "Neha Shetty",
-        "Prince Cecil",
-        "Brahmaji",
-        "Muralidhar Goud"
-      ],
-      "subtitles": "auto"
-    },
-    {
       "title": "Rakt Nakshatra",
       "url": "https://www.youtube.com/watch?v=t4mGSx0PT7I",
       "thumbnail": "https://i.ytimg.com/vi/t4mGSx0PT7I/hqdefault.jpg",
-      "category": "Thriller",
+      "category": "Action",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
@@ -79,32 +101,10 @@
       "subtitles": "auto"
     },
     {
-      "title": "Bhairavam (2025)",
-      "url": "https://www.youtube.com/watch?v=CNa9yHf7fQg",
-      "thumbnail": "https://image.tmdb.org/t/p/w500/dT4zhRKIgRLcoSOWbxsA6vMWLxx.jpg",
-      "category": "Action",
-      "playlist": "HINDI",
-      "featured": false,
-      "subtitleUrl": "",
-      "metadataSource": "tmdb",
-      "metadataId": "1388451",
-      "year": 2025,
-      "hero": "Bellamkonda Srinivas",
-      "heroImage": "https://image.tmdb.org/t/p/w185/8EiUDObdAq4txMfaGVsev28Ss7y.jpg",
-      "cast": [
-        "Bellamkonda Srinivas",
-        "Manchu Manoj",
-        "Aditi Shankar",
-        "Jayasudha",
-        "Nara Rohith"
-      ],
-      "subtitles": "auto"
-    },
-    {
       "title": "THE TRAIN AFFAIR",
       "url": "https://www.youtube.com/watch?v=bFod6kW12Xs",
       "thumbnail": "https://i.ytimg.com/vi/bFod6kW12Xs/hqdefault.jpg",
-      "category": "Romance",
+      "category": "Action",
       "playlist": "Hollywood Hindi Dubbed",
       "featured": false,
       "subtitleUrl": "",
@@ -22363,6 +22363,25 @@
       "subtitleUrl": "",
       "metadataCheckedAt": "2026-12-19",
       "metadataCheckedSource": "tmdb"
+    },
+    {
+      "id": 1797181285348,
+      "tag": "",
+      "url": "https://www.youtube.com/watch?v=ezgSU5qtocc",
+      "type": "youtube",
+      "title": "Latest",
+      "category": "Action",
+      "featured": false,
+      "playlist": "HINDI",
+      "sourceUrl": "https://www.youtube.com/watch?v=ezgSU5qtocc",
+      "subtitles": "auto",
+      "thumbnail": "https://i.ytimg.com/vi/ezgSU5qtocc/hqdefault.jpg",
+      "sourceType": "youtube",
+      "description": "",
+      "subtitleUrl": "",
+      "metadataCheckedAt": "2026-12-20",
+      "claimedYear": 2025,
+      "metadataCheckedSource": "tmdb"
     }
   ],
   "youtubeChannels": [
@@ -22521,6 +22540,11 @@
   "notifications": [
     {
       "title": "New videos on WatanFlix",
+      "body": "2 new videos added: Bhairavam (2025), DJ Tillu (2022)",
+      "date": "2026-12-20T20:56:40Z"
+    },
+    {
+      "title": "New videos on WatanFlix",
       "body": "6 new videos added: Mahesh Babu (2024), Upendra (1999), DJ Tillu (2022), and 3 more",
       "date": "2026-12-20T16:31:37Z"
     },
@@ -22613,11 +22637,6 @@
       "title": "New videos on WatanFlix",
       "body": "5 new videos added: The Exile (2015), Mahesh Babu (2024), Upendra (1999), and 2 more",
       "date": "2026-12-14T23:48:11Z"
-    },
-    {
-      "title": "New videos on WatanFlix",
-      "body": "120 new videos added: Bagheera (2024), Vivekanandan Hua Viral, Surrender (2026), and 117 more",
-      "date": "2026-12-14T14:23:39Z"
     }
   ],
   "animeSeasons": [
@@ -37162,6 +37181,12 @@
           "title": "Episode 35",
           "episode": 35,
           "thumbnail": "https://i.ytimg.com/vi/EQ99ZiH7Tio/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=SQCuh7bJK_c",
+          "title": "Episode 36",
+          "episode": 36,
+          "thumbnail": "https://i.ytimg.com/vi/SQCuh7bJK_c/hqdefault.jpg"
         }
       ]
     },
@@ -37365,6 +37390,12 @@
           "title": "Episode 206",
           "episode": 206,
           "thumbnail": "https://i.ytimg.com/vi/hd3XoPby8io/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=loJVeAYeVP0",
+          "title": "Episode 207",
+          "episode": 207,
+          "thumbnail": "https://i.ytimg.com/vi/loJVeAYeVP0/hqdefault.jpg"
         }
       ]
     },
@@ -38857,6 +38888,12 @@
           "title": "Episode 254",
           "episode": 254,
           "thumbnail": "https://i.ytimg.com/vi/P1JDcTZ0EuM/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=QgXXn9E0s3Y",
+          "title": "Episode 255",
+          "episode": 255,
+          "thumbnail": "https://i.ytimg.com/vi/QgXXn9E0s3Y/hqdefault.jpg"
         }
       ]
     },
@@ -39364,6 +39401,19 @@
           "title": "Episode 678",
           "episode": 678,
           "thumbnail": "https://i.ytimg.com/vi/Tk91COEAo54/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Armaan Ko Mila Riddhima Ka Clue",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/PPajZkq0FpQ/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=PPajZkq0FpQ",
+          "title": "Episode 711",
+          "episode": 711,
+          "thumbnail": "https://i.ytimg.com/vi/PPajZkq0FpQ/hqdefault.jpg"
         }
       ]
     },
@@ -41197,6 +41247,12 @@
           "title": "Episode 341",
           "episode": 341,
           "thumbnail": "https://i.ytimg.com/vi/61jMNyFeLBg/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=_TeHB_utP1E",
+          "title": "Episode 342",
+          "episode": 342,
+          "thumbnail": "https://i.ytimg.com/vi/_TeHB_utP1E/hqdefault.jpg"
         }
       ]
     },
@@ -43434,32 +43490,6 @@
       ]
     },
     {
-      "name": "Jahnavi Ne Kiya Andhere Ka Saamna Kya Apne Darr Ko Hara Payegi Wo",
-      "season": 1,
-      "picture": "https://i.ytimg.com/vi/G3Rl6vWLAEQ/hqdefault.jpg",
-      "episodes": [
-        {
-          "url": "https://www.youtube.com/watch?v=G3Rl6vWLAEQ",
-          "title": "Episode 132",
-          "episode": 132,
-          "thumbnail": "https://i.ytimg.com/vi/G3Rl6vWLAEQ/hqdefault.jpg"
-        }
-      ]
-    },
-    {
-      "name": "Jahnavi Ne Liya Ek Risky Decision",
-      "season": 1,
-      "picture": "https://i.ytimg.com/vi/kmdb4tHDBM0/hqdefault.jpg",
-      "episodes": [
-        {
-          "url": "https://www.youtube.com/watch?v=kmdb4tHDBM0",
-          "title": "Episode 102",
-          "episode": 102,
-          "thumbnail": "https://i.ytimg.com/vi/kmdb4tHDBM0/hqdefault.jpg"
-        }
-      ]
-    },
-    {
       "name": "Jane Kya Baat Hui",
       "season": 1,
       "picture": "https://i.ytimg.com/vi/VihH-jQY_u4/hqdefault.jpg",
@@ -43493,6 +43523,25 @@
           "title": "Episode 25",
           "episode": 25,
           "thumbnail": "https://i.ytimg.com/vi/V1mfINC6qIs/hqdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Jhanak",
+      "season": 1,
+      "picture": "https://i.ytimg.com/vi/_1K6cmZiH9k/hqdefault.jpg",
+      "episodes": [
+        {
+          "url": "https://www.youtube.com/watch?v=_1K6cmZiH9k",
+          "title": "Episode 1",
+          "episode": 1,
+          "thumbnail": "https://i.ytimg.com/vi/_1K6cmZiH9k/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=-k14NuECjVE",
+          "title": "Episode 2",
+          "episode": 2,
+          "thumbnail": "https://i.ytimg.com/vi/-k14NuECjVE/hqdefault.jpg"
         }
       ]
     },
@@ -44715,6 +44764,12 @@
           "title": "Episode 254",
           "episode": 254,
           "thumbnail": "https://i.ytimg.com/vi/hy2bttzWH4A/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=gyHmHhrJtTc",
+          "title": "Episode 255",
+          "episode": 255,
+          "thumbnail": "https://i.ytimg.com/vi/gyHmHhrJtTc/hqdefault.jpg"
         }
       ]
     },
@@ -48818,6 +48873,24 @@
           "title": "Episode 652",
           "episode": 652,
           "thumbnail": "https://i.ytimg.com/vi/Ez6IlffoNN0/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=GI-kc5ivMeM",
+          "title": "Episode 653",
+          "episode": 653,
+          "thumbnail": "https://i.ytimg.com/vi/GI-kc5ivMeM/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=MVrNdkeEFag",
+          "title": "Episode 654",
+          "episode": 654,
+          "thumbnail": "https://i.ytimg.com/vi/MVrNdkeEFag/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=_usexSm-sRk",
+          "title": "Episode 655",
+          "episode": 655,
+          "thumbnail": "https://i.ytimg.com/vi/_usexSm-sRk/hqdefault.jpg"
         }
       ]
     },
@@ -49809,6 +49882,12 @@
           "title": "Episode 258",
           "episode": 258,
           "thumbnail": "https://i.ytimg.com/vi/5GbWbB74Zx8/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Ae-dcRw66OQ",
+          "title": "Episode 259",
+          "episode": 259,
+          "thumbnail": "https://i.ytimg.com/vi/Ae-dcRw66OQ/hqdefault.jpg"
         }
       ]
     },
