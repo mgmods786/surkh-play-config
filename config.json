@@ -10,8 +10,30 @@
   "supabaseAnonKey": "sb_publishable_pertcz2hPTxYURwIp5dBvw_dj6pk0NI",
   "videos": [
     {
+      "title": "Bhairavam (2025)",
+      "url": "https://www.youtube.com/watch?v=UoRZve5Q3n8",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dT4zhRKIgRLcoSOWbxsA6vMWLxx.jpg",
+      "category": "Action",
+      "playlist": "HINDI",
+      "featured": false,
+      "subtitleUrl": "",
+      "metadataSource": "tmdb",
+      "metadataId": "1388451",
+      "year": 2025,
+      "hero": "Bellamkonda Srinivas",
+      "heroImage": "https://image.tmdb.org/t/p/w185/8EiUDObdAq4txMfaGVsev28Ss7y.jpg",
+      "cast": [
+        "Bellamkonda Srinivas",
+        "Manchu Manoj",
+        "Nara Rohith",
+        "Aditi Shankar",
+        "Jayasudha"
+      ],
+      "subtitles": "auto"
+    },
+    {
       "title": "Odela Railway Station (2022)",
-      "url": "https://www.youtube.com/watch?v=N1LSgJ3DCxI",
+      "url": "https://www.youtube.com/watch?v=C3JR24c0liw",
       "thumbnail": "https://image.tmdb.org/t/p/w500/3gjt6oKDHccysnj30dj5nik8wem.jpg",
       "category": "Action",
       "playlist": "HINDI",
@@ -32,21 +54,21 @@
       "subtitles": "auto"
     },
     {
-      "title": "Mahesh Babu (2023)",
-      "url": "https://www.youtube.com/watch?v=khUQ0DaV_vc",
-      "thumbnail": "https://i.ytimg.com/vi/khUQ0DaV_vc/hqdefault.jpg",
+      "title": "Mahesh Babu (2024)",
+      "url": "https://www.youtube.com/watch?v=UIQAAhMHG3c",
+      "thumbnail": "https://i.ytimg.com/vi/UIQAAhMHG3c/hqdefault.jpg",
       "category": "Action",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
-      "year": 2023,
-      "metadataCheckedAt": "2027-01-01",
+      "year": 2024,
+      "metadataCheckedAt": "2027-01-02",
       "metadataCheckedSource": "wikidata",
       "subtitles": "auto"
     },
     {
       "title": "Upendra (1999)",
-      "url": "https://www.youtube.com/watch?v=VFTntoqY3vM",
+      "url": "https://www.youtube.com/watch?v=yac16NRj2CE",
       "thumbnail": "https://image.tmdb.org/t/p/w500/1ZINEcYPJp8XOlsw2emyFuKgEOb.jpg",
       "category": "Thriller",
       "playlist": "HINDI",
@@ -68,7 +90,7 @@
     },
     {
       "title": "DJ Tillu (2022)",
-      "url": "https://www.youtube.com/watch?v=BzTFg0m1l_8",
+      "url": "https://www.youtube.com/watch?v=FUQW_tTNeuk",
       "thumbnail": "https://image.tmdb.org/t/p/w500/u2PY7lj58h9JngHgoVgSuqswgPH.jpg",
       "category": "Romance",
       "playlist": "HINDI",
@@ -85,28 +107,6 @@
         "Prince Cecil",
         "Brahmaji",
         "Muralidhar Goud"
-      ],
-      "subtitles": "auto"
-    },
-    {
-      "title": "Bhairavam (2025)",
-      "url": "https://www.youtube.com/watch?v=CNa9yHf7fQg",
-      "thumbnail": "https://image.tmdb.org/t/p/w500/dT4zhRKIgRLcoSOWbxsA6vMWLxx.jpg",
-      "category": "Action",
-      "playlist": "HINDI",
-      "featured": false,
-      "subtitleUrl": "",
-      "metadataSource": "tmdb",
-      "metadataId": "1388451",
-      "year": 2025,
-      "hero": "Bellamkonda Srinivas",
-      "heroImage": "https://image.tmdb.org/t/p/w185/8EiUDObdAq4txMfaGVsev28Ss7y.jpg",
-      "cast": [
-        "Bellamkonda Srinivas",
-        "Manchu Manoj",
-        "Nara Rohith",
-        "Aditi Shankar",
-        "Jayasudha"
       ],
       "subtitles": "auto"
     },
@@ -167,7 +167,7 @@
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
-      "metadataCheckedAt": "2027-01-01",
+      "metadataCheckedAt": "2027-01-02",
       "metadataCheckedSource": "wikidata",
       "subtitles": "auto"
     },
@@ -3777,7 +3777,7 @@
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2027-01-01",
+      "metadataCheckedAt": "2027-01-02",
       "metadataCheckedSource": "wikidata",
       "claimedYear": 2026
     },
@@ -3994,7 +3994,7 @@
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2027-01-01",
+      "metadataCheckedAt": "2027-01-02",
       "metadataCheckedSource": "wikidata"
     },
     {
@@ -4018,7 +4018,7 @@
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2027-01-01",
+      "metadataCheckedAt": "2027-01-02",
       "metadataCheckedSource": "wikidata"
     },
     {
@@ -7550,7 +7550,7 @@
       "subtitleUrl": "",
       "year": 2024,
       "subtitles": "auto",
-      "metadataCheckedAt": "2027-01-01",
+      "metadataCheckedAt": "2027-01-02",
       "metadataCheckedSource": "wikidata"
     },
     {
@@ -9481,7 +9481,7 @@
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2027-01-01",
+      "metadataCheckedAt": "2027-01-02",
       "metadataCheckedSource": "wikidata"
     },
     {
@@ -12973,7 +12973,7 @@
       "featured": false,
       "subtitleUrl": "",
       "subtitles": "auto",
-      "metadataCheckedAt": "2027-01-01",
+      "metadataCheckedAt": "2027-01-02",
       "metadataCheckedSource": "wikidata"
     },
     {
@@ -18912,7 +18912,7 @@
         "Srinidhi Shetty",
         "Ramachandra Raju"
       ],
-      "metadataCheckedAt": "2027-01-01"
+      "metadataCheckedAt": "2027-01-02"
     },
     {
       "title": "Pyar Ka Devta (1990)",
@@ -22685,7 +22685,7 @@
       "sourceType": "youtube",
       "description": "",
       "subtitleUrl": "",
-      "metadataCheckedAt": "2027-01-01",
+      "metadataCheckedAt": "2027-01-02",
       "metadataCheckedSource": "wikidata"
     },
     {
@@ -22761,7 +22761,8 @@
       "name": "Hollywood Express",
       "category": "Action",
       "playlist": "Hollywood Hindi Dubbed",
-      "channelId": "UC1jGathiT_Q2u-ka8N4WsuA"
+      "channelId": "UC1jGathiT_Q2u-ka8N4WsuA",
+      "_filteredIds": []
     },
     {
       "url": "https://www.youtube.com/@hollywoodexpressnew",
@@ -22883,6 +22884,11 @@
   "notifications": [
     {
       "title": "New videos on WatanFlix",
+      "body": "5 new videos added: Bhairavam (2025), Odela Railway Station (2022), Mahesh Babu (2024), and 2 more",
+      "date": "2027-01-02T03:58:10Z"
+    },
+    {
+      "title": "New videos on WatanFlix",
       "body": "5 new videos added: Odela Railway Station (2022), Mahesh Babu (2023), Upendra (1999), and 2 more",
       "date": "2027-01-01T23:02:22Z"
     },
@@ -22975,11 +22981,6 @@
       "title": "New videos on WatanFlix",
       "body": "5 new videos added: Brother (2026), Mahesh Babu (2023), Upendra (1999), and 2 more",
       "date": "2026-12-26T12:06:17Z"
-    },
-    {
-      "title": "New videos on WatanFlix",
-      "body": "4 new videos added: Bhairavam (2025), Mahesh Babu (2024), Upendra (1999), and 1 more",
-      "date": "2026-12-26T03:43:23Z"
     }
   ],
   "animeSeasons": [
@@ -46305,6 +46306,12 @@
           "thumbnail": "https://i.ytimg.com/vi/bv6r_E55Ly8/hqdefault.jpg"
         },
         {
+          "url": "https://www.youtube.com/watch?v=PYP4scsxp3s",
+          "title": "Episode 63",
+          "episode": 63,
+          "thumbnail": "https://i.ytimg.com/vi/PYP4scsxp3s/hqdefault.jpg"
+        },
+        {
           "url": "https://www.youtube.com/watch?v=7nQ0Q28jWfU",
           "title": "Episode 352",
           "episode": 352,
@@ -47626,6 +47633,12 @@
           "title": "Episode 287",
           "episode": 287,
           "thumbnail": "https://i.ytimg.com/vi/ZhHxPADNCRM/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=B9oqBY25NwA",
+          "title": "Episode 288",
+          "episode": 288,
+          "thumbnail": "https://i.ytimg.com/vi/B9oqBY25NwA/hqdefault.jpg"
         }
       ]
     },
@@ -48673,6 +48686,12 @@
           "title": "Episode 295",
           "episode": 295,
           "thumbnail": "https://i.ytimg.com/vi/HvNuJ2q9Jvg/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=fkpYj-lZbis",
+          "title": "Episode 296",
+          "episode": 296,
+          "thumbnail": "https://i.ytimg.com/vi/fkpYj-lZbis/hqdefault.jpg"
         }
       ]
     },
@@ -49318,6 +49337,12 @@
           "title": "Episode 69",
           "episode": 69,
           "thumbnail": "https://i.ytimg.com/vi/S1AiXYglsUI/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=7BUBIdemW4g",
+          "title": "Episode 70",
+          "episode": 70,
+          "thumbnail": "https://i.ytimg.com/vi/7BUBIdemW4g/hqdefault.jpg"
         }
       ]
     },
@@ -50051,6 +50076,12 @@
           "title": "Episode 263",
           "episode": 263,
           "thumbnail": "https://i.ytimg.com/vi/jjJyUm0vwJ0/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=mbPt22FcTJc",
+          "title": "Episode 264",
+          "episode": 264,
+          "thumbnail": "https://i.ytimg.com/vi/mbPt22FcTJc/hqdefault.jpg"
         }
       ]
     },
@@ -51042,6 +51073,12 @@
           "title": "Episode 61",
           "episode": 61,
           "thumbnail": "https://i.ytimg.com/vi/TrEVONc74tE/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=iFTwMElNlUY",
+          "title": "Episode 62",
+          "episode": 62,
+          "thumbnail": "https://i.ytimg.com/vi/iFTwMElNlUY/hqdefault.jpg"
         }
       ]
     },
@@ -51663,6 +51700,12 @@
           "title": "Episode 126",
           "episode": 126,
           "thumbnail": "https://i.ytimg.com/vi/6OGSozEHnOY/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=N-aW-pBODN0",
+          "title": "Episode 127",
+          "episode": 127,
+          "thumbnail": "https://i.ytimg.com/vi/N-aW-pBODN0/hqdefault.jpg"
         }
       ]
     },
@@ -55298,6 +55341,12 @@
           "title": "Episode 778",
           "episode": 778,
           "thumbnail": "https://i.ytimg.com/vi/Bxrh6lJ_PwA/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=eC0LARUDu3c",
+          "title": "Episode 779",
+          "episode": 779,
+          "thumbnail": "https://i.ytimg.com/vi/eC0LARUDu3c/hqdefault.jpg"
         }
       ]
     },
