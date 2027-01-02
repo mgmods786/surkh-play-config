@@ -10,30 +10,8 @@
   "supabaseAnonKey": "sb_publishable_pertcz2hPTxYURwIp5dBvw_dj6pk0NI",
   "videos": [
     {
-      "title": "Bhairavam (2025)",
-      "url": "https://www.youtube.com/watch?v=UoRZve5Q3n8",
-      "thumbnail": "https://image.tmdb.org/t/p/w500/dT4zhRKIgRLcoSOWbxsA6vMWLxx.jpg",
-      "category": "Action",
-      "playlist": "HINDI",
-      "featured": false,
-      "subtitleUrl": "",
-      "metadataSource": "tmdb",
-      "metadataId": "1388451",
-      "year": 2025,
-      "hero": "Bellamkonda Srinivas",
-      "heroImage": "https://image.tmdb.org/t/p/w185/8EiUDObdAq4txMfaGVsev28Ss7y.jpg",
-      "cast": [
-        "Bellamkonda Srinivas",
-        "Manchu Manoj",
-        "Nara Rohith",
-        "Aditi Shankar",
-        "Jayasudha"
-      ],
-      "subtitles": "auto"
-    },
-    {
       "title": "Odela Railway Station (2022)",
-      "url": "https://www.youtube.com/watch?v=C3JR24c0liw",
+      "url": "https://www.youtube.com/watch?v=N1LSgJ3DCxI",
       "thumbnail": "https://image.tmdb.org/t/p/w500/3gjt6oKDHccysnj30dj5nik8wem.jpg",
       "category": "Action",
       "playlist": "HINDI",
@@ -54,21 +32,21 @@
       "subtitles": "auto"
     },
     {
-      "title": "Mahesh Babu (2024)",
-      "url": "https://www.youtube.com/watch?v=UIQAAhMHG3c",
-      "thumbnail": "https://i.ytimg.com/vi/UIQAAhMHG3c/hqdefault.jpg",
+      "title": "Mahesh Babu (2023)",
+      "url": "https://www.youtube.com/watch?v=khUQ0DaV_vc",
+      "thumbnail": "https://i.ytimg.com/vi/khUQ0DaV_vc/hqdefault.jpg",
       "category": "Action",
       "playlist": "HINDI",
       "featured": false,
       "subtitleUrl": "",
-      "year": 2024,
+      "year": 2023,
       "metadataCheckedAt": "2027-01-02",
       "metadataCheckedSource": "wikidata",
       "subtitles": "auto"
     },
     {
       "title": "Upendra (1999)",
-      "url": "https://www.youtube.com/watch?v=yac16NRj2CE",
+      "url": "https://www.youtube.com/watch?v=VFTntoqY3vM",
       "thumbnail": "https://image.tmdb.org/t/p/w500/1ZINEcYPJp8XOlsw2emyFuKgEOb.jpg",
       "category": "Thriller",
       "playlist": "HINDI",
@@ -90,7 +68,7 @@
     },
     {
       "title": "DJ Tillu (2022)",
-      "url": "https://www.youtube.com/watch?v=FUQW_tTNeuk",
+      "url": "https://www.youtube.com/watch?v=BzTFg0m1l_8",
       "thumbnail": "https://image.tmdb.org/t/p/w500/u2PY7lj58h9JngHgoVgSuqswgPH.jpg",
       "category": "Romance",
       "playlist": "HINDI",
@@ -108,6 +86,52 @@
         "Brahmaji",
         "Muralidhar Goud"
       ],
+      "subtitles": "auto"
+    },
+    {
+      "title": "Nandamuri Kalyan Ram's ATTACK 118",
+      "url": "https://www.youtube.com/watch?v=JHxGxXL05do",
+      "thumbnail": "https://i.ytimg.com/vi/JHxGxXL05do/hqdefault.jpg",
+      "category": "Action",
+      "playlist": "HINDI",
+      "featured": false,
+      "subtitleUrl": "",
+      "metadataCheckedAt": "2027-01-02",
+      "metadataCheckedSource": "tmdb",
+      "subtitles": "auto"
+    },
+    {
+      "title": "Bhairavam (2025)",
+      "url": "https://www.youtube.com/watch?v=CNa9yHf7fQg",
+      "thumbnail": "https://image.tmdb.org/t/p/w500/dT4zhRKIgRLcoSOWbxsA6vMWLxx.jpg",
+      "category": "Action",
+      "playlist": "HINDI",
+      "featured": false,
+      "subtitleUrl": "",
+      "metadataSource": "tmdb",
+      "metadataId": "1388451",
+      "year": 2025,
+      "hero": "Bellamkonda Srinivas",
+      "heroImage": "https://image.tmdb.org/t/p/w185/8EiUDObdAq4txMfaGVsev28Ss7y.jpg",
+      "cast": [
+        "Bellamkonda Srinivas",
+        "Manchu Manoj",
+        "Nara Rohith",
+        "Aditi Shankar",
+        "Jayasudha"
+      ],
+      "subtitles": "auto"
+    },
+    {
+      "title": "Rafe Maddox",
+      "url": "https://www.youtube.com/watch?v=vAlClt680bU",
+      "thumbnail": "https://i.ytimg.com/vi/vAlClt680bU/hqdefault.jpg",
+      "category": "Thriller",
+      "playlist": "Hollywood Hindi Dubbed",
+      "featured": false,
+      "subtitleUrl": "",
+      "metadataCheckedAt": "2027-01-02",
+      "metadataCheckedSource": "tmdb",
       "subtitles": "auto"
     },
     {
@@ -372,18 +396,6 @@
       "featured": false,
       "subtitleUrl": "",
       "claimedYear": 2026,
-      "metadataCheckedAt": "2026-12-25",
-      "metadataCheckedSource": "tmdb",
-      "subtitles": "auto"
-    },
-    {
-      "title": "One Man Against Hell",
-      "url": "https://www.youtube.com/watch?v=5OECWBqgAzw",
-      "thumbnail": "https://i.ytimg.com/vi/5OECWBqgAzw/hqdefault.jpg",
-      "category": "Action",
-      "playlist": "Hollywood Hindi Dubbed",
-      "featured": false,
-      "subtitleUrl": "",
       "metadataCheckedAt": "2026-12-25",
       "metadataCheckedSource": "tmdb",
       "subtitles": "auto"
@@ -22761,8 +22773,7 @@
       "name": "Hollywood Express",
       "category": "Action",
       "playlist": "Hollywood Hindi Dubbed",
-      "channelId": "UC1jGathiT_Q2u-ka8N4WsuA",
-      "_filteredIds": []
+      "channelId": "UC1jGathiT_Q2u-ka8N4WsuA"
     },
     {
       "url": "https://www.youtube.com/@hollywoodexpressnew",
@@ -22884,6 +22895,11 @@
   "notifications": [
     {
       "title": "New videos on WatanFlix",
+      "body": "7 new videos added: Odela Railway Station (2022), Mahesh Babu (2023), Upendra (1999), and 4 more",
+      "date": "2027-01-02T12:47:23Z"
+    },
+    {
+      "title": "New videos on WatanFlix",
       "body": "5 new videos added: Bhairavam (2025), Odela Railway Station (2022), Mahesh Babu (2024), and 2 more",
       "date": "2027-01-02T03:58:10Z"
     },
@@ -22976,11 +22992,6 @@
       "title": "New videos on WatanFlix",
       "body": "5 new videos added: Bhairavam (2025), Mahesh Babu (2024), Upendra (1999), and 2 more",
       "date": "2026-12-26T21:12:54Z"
-    },
-    {
-      "title": "New videos on WatanFlix",
-      "body": "5 new videos added: Brother (2026), Mahesh Babu (2023), Upendra (1999), and 2 more",
-      "date": "2026-12-26T12:06:17Z"
     }
   ],
   "animeSeasons": [
@@ -24706,6 +24717,7 @@
     "JCjGbd2e12Y",
     "JDDDmUUrIj0",
     "JGizSzsSioI",
+    "JHxGxXL05do",
     "JI3Gr-DNzTo",
     "JJglrlK4lUo",
     "JOao3JPf_bo",
@@ -25533,6 +25545,7 @@
     "v9QpKYed3f4",
     "v9b0UoI8xZM",
     "v9fNXDIfhxE",
+    "vAlClt680bU",
     "vB2m1uRF30c",
     "vGAlyVISGdY",
     "vGS4z_1rdCI",
@@ -40201,6 +40214,12 @@
           "title": "Episode 186",
           "episode": 186,
           "thumbnail": "https://i.ytimg.com/vi/BxRvCqASk1c/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=hUl8Hwl92ts",
+          "title": "Episode 187",
+          "episode": 187,
+          "thumbnail": "https://i.ytimg.com/vi/hUl8Hwl92ts/hqdefault.jpg"
         }
       ]
     }
@@ -40704,6 +40723,12 @@
           "title": "Episode 302",
           "episode": 302,
           "thumbnail": "https://i.ytimg.com/vi/pW7sXLVveUw/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=VVWVRK8ptm0",
+          "title": "Episode 303",
+          "episode": 303,
+          "thumbnail": "https://i.ytimg.com/vi/VVWVRK8ptm0/hqdefault.jpg"
         }
       ]
     },
@@ -41400,6 +41425,12 @@
           "title": "Episode 39",
           "episode": 39,
           "thumbnail": "https://i.ytimg.com/vi/rtb2nnoDM0w/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=KsiUAzi8LuA",
+          "title": "Episode 40",
+          "episode": 40,
+          "thumbnail": "https://i.ytimg.com/vi/KsiUAzi8LuA/hqdefault.jpg"
         }
       ]
     },
@@ -43996,6 +44027,12 @@
           "title": "Episode 403",
           "episode": 403,
           "thumbnail": "https://i.ytimg.com/vi/tipEBGY78J0/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=0PPHOj_uErc",
+          "title": "Episode 404",
+          "episode": 404,
+          "thumbnail": "https://i.ytimg.com/vi/0PPHOj_uErc/hqdefault.jpg"
         }
       ]
     },
@@ -46312,6 +46349,12 @@
           "thumbnail": "https://i.ytimg.com/vi/PYP4scsxp3s/hqdefault.jpg"
         },
         {
+          "url": "https://www.youtube.com/watch?v=0e1Z8k6vzEY",
+          "title": "Episode 64",
+          "episode": 64,
+          "thumbnail": "https://i.ytimg.com/vi/0e1Z8k6vzEY/hqdefault.jpg"
+        },
+        {
           "url": "https://www.youtube.com/watch?v=7nQ0Q28jWfU",
           "title": "Episode 352",
           "episode": 352,
@@ -46876,6 +46919,12 @@
           "title": "Episode 39",
           "episode": 39,
           "thumbnail": "https://i.ytimg.com/vi/jStxc4HVDog/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=UZpGaeHoARE",
+          "title": "Episode 40",
+          "episode": 40,
+          "thumbnail": "https://i.ytimg.com/vi/UZpGaeHoARE/hqdefault.jpg"
         }
       ]
     },
@@ -48692,6 +48741,12 @@
           "title": "Episode 296",
           "episode": 296,
           "thumbnail": "https://i.ytimg.com/vi/fkpYj-lZbis/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=yoFBtLol9JA",
+          "title": "Episode 297",
+          "episode": 297,
+          "thumbnail": "https://i.ytimg.com/vi/yoFBtLol9JA/hqdefault.jpg"
         }
       ]
     },
@@ -48885,6 +48940,12 @@
           "title": "Episode 43",
           "episode": 43,
           "thumbnail": "https://i.ytimg.com/vi/ldAzCZijhJg/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=bc40DRHYNYs",
+          "title": "Episode 44",
+          "episode": 44,
+          "thumbnail": "https://i.ytimg.com/vi/bc40DRHYNYs/hqdefault.jpg"
         }
       ]
     },
@@ -49343,6 +49404,12 @@
           "title": "Episode 70",
           "episode": 70,
           "thumbnail": "https://i.ytimg.com/vi/7BUBIdemW4g/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=2jYTNi3nOZQ",
+          "title": "Episode 71",
+          "episode": 71,
+          "thumbnail": "https://i.ytimg.com/vi/2jYTNi3nOZQ/hqdefault.jpg"
         }
       ]
     },
@@ -50082,6 +50149,12 @@
           "title": "Episode 264",
           "episode": 264,
           "thumbnail": "https://i.ytimg.com/vi/mbPt22FcTJc/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=2RN1O17XFic",
+          "title": "Episode 265",
+          "episode": 265,
+          "thumbnail": "https://i.ytimg.com/vi/2RN1O17XFic/hqdefault.jpg"
         }
       ]
     },
@@ -51079,6 +51152,12 @@
           "title": "Episode 62",
           "episode": 62,
           "thumbnail": "https://i.ytimg.com/vi/iFTwMElNlUY/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ybYi0FMuITk",
+          "title": "Episode 63",
+          "episode": 63,
+          "thumbnail": "https://i.ytimg.com/vi/ybYi0FMuITk/hqdefault.jpg"
         }
       ]
     },
@@ -51706,6 +51785,12 @@
           "title": "Episode 127",
           "episode": 127,
           "thumbnail": "https://i.ytimg.com/vi/N-aW-pBODN0/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=U0vYmTVILgs",
+          "title": "Episode 128",
+          "episode": 128,
+          "thumbnail": "https://i.ytimg.com/vi/U0vYmTVILgs/hqdefault.jpg"
         }
       ]
     },
@@ -55347,6 +55432,24 @@
           "title": "Episode 779",
           "episode": 779,
           "thumbnail": "https://i.ytimg.com/vi/eC0LARUDu3c/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ZSHq74zqWKo",
+          "title": "Episode 780",
+          "episode": 780,
+          "thumbnail": "https://i.ytimg.com/vi/ZSHq74zqWKo/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=OvyWzfC7z3g",
+          "title": "Episode 781",
+          "episode": 781,
+          "thumbnail": "https://i.ytimg.com/vi/OvyWzfC7z3g/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=zttBStxgudA",
+          "title": "Episode 782",
+          "episode": 782,
+          "thumbnail": "https://i.ytimg.com/vi/zttBStxgudA/hqdefault.jpg"
         }
       ]
     },
@@ -56247,6 +56350,12 @@
           "title": "Episode 61",
           "episode": 61,
           "thumbnail": "https://i.ytimg.com/vi/72roM7eT40o/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=PpXgALfHHCs",
+          "title": "Episode 62",
+          "episode": 62,
+          "thumbnail": "https://i.ytimg.com/vi/PpXgALfHHCs/hqdefault.jpg"
         }
       ]
     },
@@ -56986,6 +57095,12 @@
           "title": "Episode 295",
           "episode": 295,
           "thumbnail": "https://i.ytimg.com/vi/iuPPPj6r43Y/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=DIRQgYDaxBk",
+          "title": "Episode 296",
+          "episode": 296,
+          "thumbnail": "https://i.ytimg.com/vi/DIRQgYDaxBk/hqdefault.jpg"
         }
       ]
     },
@@ -57849,6 +57964,12 @@
           "title": "Episode 40",
           "episode": 40,
           "thumbnail": "https://i.ytimg.com/vi/YaKWU9NGAtA/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=nFaRUmjp3YU",
+          "title": "Episode 41",
+          "episode": 41,
+          "thumbnail": "https://i.ytimg.com/vi/nFaRUmjp3YU/hqdefault.jpg"
         }
       ]
     },
@@ -59956,6 +60077,12 @@
           "title": "Episode 3220",
           "episode": 3220,
           "thumbnail": "https://i.ytimg.com/vi/FpHu4JrKD8E/hqdefault.jpg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=lBQm3Jq71KU",
+          "title": "Episode 3221",
+          "episode": 3221,
+          "thumbnail": "https://i.ytimg.com/vi/lBQm3Jq71KU/hqdefault.jpg"
         }
       ]
     },
